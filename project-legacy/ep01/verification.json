@@ -1,0 +1,43 @@
+{
+  "video": {
+    "sha256": "9a4b141d0167f2b43e17f9c3655a89ac474fdbb9a7aef718283f1487e048929c",
+    "width": 1080,
+    "height": 1920,
+    "codec": "h264",
+    "fps": 60.0,
+    "frames": 720,
+    "video_seconds": 12.0,
+    "container_seconds": 12.0,
+    "audio": "aac",
+    "sample_rate": 48000,
+    "channels": 2,
+    "integrated_lufs": -13.7,
+    "true_peak_dbtp": -2.0,
+    "decode_seconds": 0.417,
+    "ai_audio": false,
+    "paid_promotion": false
+  },
+  "making": {
+    "sha256": "05ca82d425928d8ffde116a431de1ff6dfbe0433d42ad5138229374160a46537",
+    "width": 1080,
+    "height": 1920,
+    "codec": "h264",
+    "fps": 30.0,
+    "frames": 720,
+    "video_seconds": 24.0,
+    "container_seconds": 24.0,
+    "audio": "aac",
+    "sample_rate": 48000,
+    "channels": 2,
+    "integrated_lufs": -13.9,
+    "true_peak_dbtp": -2.0,
+    "decode_seconds": 0.465,
+    "ai_audio": false,
+    "paid_promotion": false
+  },
+  "extract_seconds": 0.691,
+  "original_movie": "piyo.mp4",
+  "original_sha256": "9a4b141d0167f2b43e17f9c3655a89ac474fdbb9a7aef718283f1487e048929c",
+  "original_making": "making.mp4",
+  "frames_zero_based": true
+}

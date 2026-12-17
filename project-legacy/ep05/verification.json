@@ -1,0 +1,43 @@
+{
+  "video": {
+    "sha256": "9a0dbadf9d16851087a6df9033e7d48b4a09965be741061275b2733c168e7729",
+    "width": 1080,
+    "height": 1920,
+    "codec": "h264",
+    "fps": 30.0,
+    "frames": 600,
+    "video_seconds": 20.0,
+    "container_seconds": 20.0,
+    "audio": "aac",
+    "sample_rate": 48000,
+    "channels": 2,
+    "integrated_lufs": -15.1,
+    "true_peak_dbtp": -3.4,
+    "decode_seconds": 0.865,
+    "ai_audio": false,
+    "paid_promotion": false
+  },
+  "making": {
+    "sha256": "aa5c906edeb2218a3f7bf6fca8cce69eaebc07bde37ffe392d2b3917b1235694",
+    "width": 1080,
+    "height": 1920,
+    "codec": "h264",
+    "fps": 30.0,
+    "frames": 1800,
+    "video_seconds": 60.0,
+    "container_seconds": 60.0,
+    "audio": "aac",
+    "sample_rate": 48000,
+    "channels": 2,
+    "integrated_lufs": -15.0,
+    "true_peak_dbtp": -1.7,
+    "decode_seconds": 1.506,
+    "ai_audio": true,
+    "paid_promotion": false
+  },
+  "extract_seconds": 1.232,
+  "original_movie": "BlueArc_20s.mp4",
+  "original_sha256": "4d0be70cb7189818547d55a374df51f1ead5dd4d0ffb19b84bf4d70b8da21ad5",
+  "original_making": "BlueArc_Irodori_M_60s.mp4",
+  "frames_zero_based": true
+}

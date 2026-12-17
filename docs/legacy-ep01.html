@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>初期作品 01｜「ぴよ鍵盤」の作り方</title>
+<meta name="description" content="ひよこが鍵盤を跳ぶ12秒のループの作り方を、24秒にまとめました。<br>スロー映像と波形で、着地と音が重なる瞬間を追います。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; margin-top: 24px; }
+  .card { background: #11161f; border: 1px solid #2a3444; border-radius: 12px; overflow: hidden; }
+  .card img { width: 100%; display: block; }
+  .card .body { padding: 12px 16px 16px; }
+  .card .no { color: #57c7ff; font-size: .8rem; margin: 0; letter-spacing: .08em; }
+  .card h3 { margin: 4px 0 8px; font-size: 1.05rem; line-height: 1.5; }
+  .card p { font-size: .88rem; color: #9fb0c3; }
+  .btn { display: inline-block; color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; margin-top: 8px; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="legacy.html">← 初期5作品の一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>初期作品 01　「ぴよ鍵盤」の作り方</h1>
+  <p class="sub">ひよこが鍵盤を跳ぶ12秒のループの作り方を、24秒にまとめました。<br>スロー映像と波形で、着地と音が重なる瞬間を追います。</p>
+  <p class="sub">制作: Codex。ここの番号は初期作品集内の仮番号で、公開回（第01回・第02回）とは別扱いです。音楽と効果音のみ（AI音声なし）。有料プロモーションはありません。</p>
+
+  <h2>本編</h2>
+  <div class="player-wrap"><div class="player"><video controls playsinline preload="none" poster="assets/legacy/cover-ep01.jpg" src="https://github.com/oflight-inc/reel-research-lab/releases/download/legacy-v1/legacy-ep01-video.mp4"></video></div></div>
+  <p class="sub" style="text-align:center">本編 12秒／1080×1920。動画本体はGitHub Releasesから配信しています。</p>
+
+  <h2>解説動画（作り方）</h2>
+  <div class="player-wrap"><div class="player"><video controls playsinline preload="none" poster="assets/legacy/cover-ep01.jpg" src="https://github.com/oflight-inc/reel-research-lab/releases/download/legacy-v1/legacy-ep01-making.mp4"></video></div></div>
+  <p class="sub" style="text-align:center">解説動画 24秒／1080×1920。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/legacy-v1">動画ファイル（Release）</a>
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-legacy/ep01">制作データ</a>
+  </div>
+
+  <h2>前作からの変更</h2>
+  <p>最初の実験では、映像と音を合わせる基準を決めました。音名、着地時刻、左右の位置を1枚の楽譜にまとめ、比較用に音だけを遅らせた版も作りました。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><th>楽譜を作る</th><td>120 BPMで24音を並べます。最初の着地は0.1秒。そこから30フレームごとに左右の鍵盤を交替させます。</td></tr><tr><th>ひよこを組む</th><td>Blenderで丸い体にくちばしや羽を付け、回転や着地のポーズを透過素材にします。</td></tr><tr><th>音を合わせる</th><td>Pythonで同じ楽譜からメロディーと伴奏を合成します。着地で鍵盤を沈め、音符を出します。</td></tr><tr><th>ループを確かめる</th><td>FFmpegで映像と音声を合わせます。書き出した24音の周波数を楽譜と照合し、次の1コマが冒頭につながるかを確かめます。</td></tr>
+  </table>
+
+  <h2>実測</h2>
+  <table>
+    <tr><th>項目</th><th>時間</th></tr>
+    <tr><th>Blender起動からひよこの透過素材120枚目の保存まで</th><td>1分05.125秒</td></tr><tr><th>納品時の本編全編デコード検査</th><td>0.417秒</td></tr><tr><th>納品時の手順編全編デコード検査</th><td>0.465秒</td></tr><tr><th>納品時の代表フレーム5枚の抽出</th><td>0.691秒</td></tr>
+  </table>
+  <p class="sub">解説動画の仕様: 1080×1920 / 24秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ</p>
+
+  <h2>まだ届いていない点</h2>
+  <ul><li>比較動画では遅延量と提示順の両方を変更しています。音のずれの感じ方を比較するには、提示順だけを入れ替えた検証も必要です。</li></ul>
+
+  <footer>出典・素材: ひよこ、鍵盤、音楽、効果音は本作のために制作しました。<br>制作データ一式（ソース、検証値、SHA-256）は納品パッケージに収録しています。このページには主要ファイルのみ掲載しています。</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,51 @@
+{
+  "episode": 5,
+  "title": "「20秒で地球一周」の作り方",
+  "youtube_title": "宇宙から海面すれすれへ！「20秒で地球一周」の作り方【Blender】｜リール動画作成研究 初期作品 05",
+  "youtube_description": "宇宙から一気に谷へ。場面を切り替えるのは、雲で画面が真っ白になる一瞬です。\n\n20秒の飛行映像をどう作ったのか、1分で解説します。Blenderでカメラの動きを決め、PythonとOpenGLで景色を描きました。海面のしぶきの有無を見比べたら、最後に地球の向きと大きさをそろえてループをつなぎます。\n\n山・海・街と飛行経路は架空のCG表現です。\n日本語ナレーション　Irodori-TTS 男性声（AI合成音声、Aratako / Irodori-TTS-500M-v3）\n地球画像提供　NASA Earth Observatory\n地表　Blue Marble Next Generation（2004年7月）\nhttps://science.nasa.gov/earth/earth-observatory/blue-marble-next-generation/base-topography/\n雲と夜景　The Blue Marble（2002年）\nhttps://science.nasa.gov/earth/earth-observatory/the-blue-marble-true-color-global-imagery-at-1km-resolution/\n\n#Blender #地球一周 #3DCG #メイキング #Shorts",
+  "summary": "20秒の飛行映像の作り方を、60秒の日本語ナレーションで解説します。\n雲の中で場面をつなぎ、谷での傾きや水しぶき、ビルの流れで速さを表す工夫を紹介します。",
+  "specs": "1080×1920 / 60秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ",
+  "changes": "前作は蝶が観客の方へ向かってくる構図でした。今回は観客自身が飛ぶ視点に変え、谷での傾き、海面のしぶき、ビルが流れる速さを組み合わせました。",
+  "how": [
+    [
+      "地球を組み立てる",
+      "NASA Earth Observatoryの地表、雲、夜景を分けて配置します。雲は地球より少し大きな球に重ねます。"
+    ],
+    [
+      "カメラを設計する",
+      "Blenderで地球、谷、海、街の構図を決め、位置と向き、画角を600フレーム分保存します。雲で画面が白くなる約4.57秒に谷へ切り替えます。"
+    ],
+    [
+      "地上を描く",
+      "PythonとOpenGLで木々、水面、高層ビルを描きます。手前の物が速く流れる視差を使い、カーブでカメラを傾けます。"
+    ],
+    [
+      "音とループを仕上げる",
+      "加速に合わせて風と低い衝撃音を足し、最後は地球の向きと大きさを先頭に合わせます。解説動画では冒頭と末尾の地球を並べて確認します。"
+    ]
+  ],
+  "timings": [
+    [
+      "Blender起動から手順編の解説用画像4枚目の保存まで",
+      "15.266秒"
+    ],
+    [
+      "納品時の本編全編デコード検査",
+      "0.865秒"
+    ],
+    [
+      "納品時の手順編全編デコード検査",
+      "1.506秒"
+    ],
+    [
+      "納品時の代表フレーム5枚の抽出",
+      "1.232秒"
+    ]
+  ],
+  "issues": [
+    "山、海、都市は別々に構成した架空の風景です。実際の地形や飛行経路に対応する地理シミュレーションには使えません。"
+  ],
+  "sources_note": "地球画像提供　NASA Earth Observatory。地表はBlue Marble Next Generation（2004年7月） https://science.nasa.gov/earth/earth-observatory/blue-marble-next-generation/base-topography/ 、雲と夜景はThe Blue Marble（2002年） https://science.nasa.gov/earth/earth-observatory/the-blue-marble-true-color-global-imagery-at-1km-resolution/ 。地上の景観は架空の3DCGです。音楽と効果音は本作のために制作しました。解説動画の日本語ナレーションにAratako / Irodori-TTS-500M-v3の男性声（B）を使用しています。",
+  "ai_audio": true,
+  "paid_promotion": false
+}

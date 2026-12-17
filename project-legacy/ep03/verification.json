@@ -1,0 +1,43 @@
+{
+  "video": {
+    "sha256": "e8211ab6c79f73221ba2159855f924338140bfc1bdaf78309380ca50e3db58b1",
+    "width": 1080,
+    "height": 1920,
+    "codec": "h264",
+    "fps": 30.0,
+    "frames": 360,
+    "video_seconds": 12.0,
+    "container_seconds": 12.0,
+    "audio": "aac",
+    "sample_rate": 48000,
+    "channels": 2,
+    "integrated_lufs": -15.7,
+    "true_peak_dbtp": -1.4,
+    "decode_seconds": 0.512,
+    "ai_audio": false,
+    "paid_promotion": false
+  },
+  "making": {
+    "sha256": "be8df531e233d302c7da766d2cc15a8534996258e1a5923d986bcd9146e73f86",
+    "width": 1080,
+    "height": 1920,
+    "codec": "h264",
+    "fps": 30.0,
+    "frames": 1080,
+    "video_seconds": 36.0,
+    "container_seconds": 36.0,
+    "audio": "aac",
+    "sample_rate": 48000,
+    "channels": 2,
+    "integrated_lufs": -16.6,
+    "true_peak_dbtp": -1.4,
+    "decode_seconds": 0.708,
+    "ai_audio": false,
+    "paid_promotion": false
+  },
+  "extract_seconds": 0.937,
+  "original_movie": "StarFloat_12s.mp4",
+  "original_sha256": "e8211ab6c79f73221ba2159855f924338140bfc1bdaf78309380ca50e3db58b1",
+  "original_making": "StarFloat_Making_36s.mp4",
+  "frames_zero_based": true
+}

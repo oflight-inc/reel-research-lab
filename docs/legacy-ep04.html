@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>初期作品 04｜「額縁をこえて」の作り方</title>
+<meta name="description" content="4枚の羽の動かし方と、絵から手前に飛び出す3匹の経路を横から見せます。<br>影とピントの変化を解説した後、最後の9秒で完成映像を通して再生します。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; margin-top: 24px; }
+  .card { background: #11161f; border: 1px solid #2a3444; border-radius: 12px; overflow: hidden; }
+  .card img { width: 100%; display: block; }
+  .card .body { padding: 12px 16px 16px; }
+  .card .no { color: #57c7ff; font-size: .8rem; margin: 0; letter-spacing: .08em; }
+  .card h3 { margin: 4px 0 8px; font-size: 1.05rem; line-height: 1.5; }
+  .card p { font-size: .88rem; color: #9fb0c3; }
+  .btn { display: inline-block; color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; margin-top: 8px; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="legacy.html">← 初期5作品の一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>初期作品 04　「額縁をこえて」の作り方</h1>
+  <p class="sub">4枚の羽の動かし方と、絵から手前に飛び出す3匹の経路を横から見せます。<br>影とピントの変化を解説した後、最後の9秒で完成映像を通して再生します。</p>
+  <p class="sub">制作: Codex。ここの番号は初期作品集内の仮番号で、公開回（第01回・第02回）とは別扱いです。音楽と効果音のみ（AI音声なし）。原画に画像生成AIを使用。有料プロモーションはありません。</p>
+
+  <h2>本編</h2>
+  <div class="player-wrap"><div class="player"><video controls playsinline preload="none" poster="assets/legacy/cover-ep04.jpg" src="https://github.com/oflight-inc/reel-research-lab/releases/download/legacy-v1/legacy-ep04-video.mp4"></video></div></div>
+  <p class="sub" style="text-align:center">本編 9秒／1080×1920。動画本体はGitHub Releasesから配信しています。</p>
+
+  <h2>解説動画（作り方）</h2>
+  <p>解説動画のファイルは転送上限（50MB）を超えるため未収録です。48MB以下の版が用意でき次第、追加します。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/legacy-v1">動画ファイル（Release）</a>
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-legacy/ep04">制作データ</a>
+  </div>
+
+  <h2>前作からの変更</h2>
+  <p>グラスの周りを動いた前作のカメラを、今回は額の正面に置きました。蝶が手前へ近づくほど、絵に落ちる影を薄くし、背景のピントを外しています。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><th>原画と額を作る</th><td>蝶のいない月夜の湖を画像生成AIで描き、Blenderで金色の額とキャンバスを組み合わせます。</td></tr><tr><th>羽を動かす</th><td>胴体と前後左右の羽を別々に作ります。付け根を軸にして、後ろの羽が少し遅れて開くようにします。</td></tr><tr><th>奥行きをつける</th><td>3匹の出発時刻と飛行経路を変えます。Cyclesで背景と、透明な背景に蝶だけを描いた連番を出力します。</td></tr><tr><th>影と音を仕上げる</th><td>蝶が絵から離れるほど影をずらしてぼかし、飛んだ跡に光の粒を足します。羽音の後、1秒かけて絵にピントを戻します。</td></tr>
+  </table>
+
+  <h2>実測</h2>
+  <table>
+    <tr><th>項目</th><th>時間</th></tr>
+    <tr><th>Blender起動から飛行の最終フレーム（240番）保存まで</th><td>4分52.734秒</td></tr><tr><th>納品時の本編全編デコード検査</th><td>0.568秒</td></tr><tr><th>納品時の手順編全編デコード検査</th><td>1.674秒</td></tr><tr><th>納品時の代表フレーム5枚の抽出</th><td>1.264秒</td></tr>
+  </table>
+  <p class="sub">解説動画の仕様: 1080×1920 / 48秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ</p>
+
+  <h2>まだ届いていない点</h2>
+  <ul><li>影とピントは合成時に調整しています。額を斜めから見る構図を試すときは、影の向きとぼかしの範囲を再調整する必要があります。</li></ul>
+
+  <footer>出典・素材: 月夜の湖と花の原画は画像生成AIで新規に制作しました。生成時の指示文は制作データに収録しています。額と蝶の3Dモデル、音楽、羽音は本作用に制作しました。<br>制作データ一式（ソース、検証値、SHA-256）は納品パッケージに収録しています。このページには主要ファイルのみ掲載しています。</footer>
+</main>
+</body>
+</html>

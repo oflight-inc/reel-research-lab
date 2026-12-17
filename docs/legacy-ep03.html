@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>初期作品 03｜「星空クリームソーダ 3D」の作り方</title>
+<meta name="description" content="平面のソーダを立体に作り直す手順を36秒で紹介します。<br>グラスの断面を回す工程と、カメラがグラスの周りを回る工程を見比べられます。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; margin-top: 24px; }
+  .card { background: #11161f; border: 1px solid #2a3444; border-radius: 12px; overflow: hidden; }
+  .card img { width: 100%; display: block; }
+  .card .body { padding: 12px 16px 16px; }
+  .card .no { color: #57c7ff; font-size: .8rem; margin: 0; letter-spacing: .08em; }
+  .card h3 { margin: 4px 0 8px; font-size: 1.05rem; line-height: 1.5; }
+  .card p { font-size: .88rem; color: #9fb0c3; }
+  .btn { display: inline-block; color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; margin-top: 8px; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="legacy.html">← 初期5作品の一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>初期作品 03　「星空クリームソーダ 3D」の作り方</h1>
+  <p class="sub">平面のソーダを立体に作り直す手順を36秒で紹介します。<br>グラスの断面を回す工程と、カメラがグラスの周りを回る工程を見比べられます。</p>
+  <p class="sub">制作: Codex。ここの番号は初期作品集内の仮番号で、公開回（第01回・第02回）とは別扱いです。音楽と効果音のみ（AI音声なし）。有料プロモーションはありません。</p>
+
+  <h2>本編</h2>
+  <div class="player-wrap"><div class="player"><video controls playsinline preload="none" poster="assets/legacy/cover-ep03.jpg" src="https://github.com/oflight-inc/reel-research-lab/releases/download/legacy-v1/legacy-ep03-video.mp4"></video></div></div>
+  <p class="sub" style="text-align:center">本編 12秒／1080×1920。動画本体はGitHub Releasesから配信しています。</p>
+
+  <h2>解説動画（作り方）</h2>
+  <div class="player-wrap"><div class="player"><video controls playsinline preload="none" poster="assets/legacy/cover-ep03.jpg" src="https://github.com/oflight-inc/reel-research-lab/releases/download/legacy-v1/legacy-ep03-making.mp4"></video></div></div>
+  <p class="sub" style="text-align:center">解説動画 36秒／1080×1920。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/legacy-v1">動画ファイル（Release）</a>
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-legacy/ep03">制作データ</a>
+  </div>
+
+  <h2>前作からの変更</h2>
+  <p>前作ではパーツを平面上で動かしました。今回はグラスとトッピングを立体にし、カメラの角度でストローの位置や氷の重なり方が変わるようにしました。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><th>グラスを成形する</th><td>内壁と外壁を含む断面を縦軸の周りに128分割で回転させます。アイスは球の表面に凹凸をつけ、下の縁に小さな球を26個並べます。</td></tr><tr><th>カメラを回す</th><td>4秒間で約90度回り込みます。透明背景の121枚のうち120枚を使い、最後の1枚は終点の確認用に残します。</td></tr><tr><th>夜景と重ねる</th><td>Illustratorで5層の背景を作り、Photoshopで7 pxぼかします。月とストローが重ならないように背景を左右反転し、泡と星を合成します。</td></tr><tr><th>接写を挟む</th><td>Premiere Proで回り込みから泡、さくらんぼ、全景の順に切り替えます。音楽と効果音は別々に調整します。</td></tr>
+  </table>
+
+  <h2>実測</h2>
+  <table>
+    <tr><th>項目</th><th>時間</th></tr>
+    <tr><th>Blender起動から回り込み連番121枚目の保存まで</th><td>5分55.688秒</td></tr><tr><th>納品時の本編全編デコード検査</th><td>0.512秒</td></tr><tr><th>納品時の手順編全編デコード検査</th><td>0.708秒</td></tr><tr><th>納品時の代表フレーム5枚の抽出</th><td>0.937秒</td></tr>
+  </table>
+  <p class="sub">解説動画の仕様: 1080×1920 / 36秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ</p>
+
+  <h2>まだ届いていない点</h2>
+  <ul><li>回り込みの素材は540×960、6サンプルで計算しました。1080×1920で描いた静止カットと比べると、グラスの縁の細部がやや甘くなります。</li></ul>
+
+  <footer>出典・素材: 前作「星空クリームソーダ」の自作イラストを参照しました。3Dモデル、背景、音楽、効果音は本作のために制作しました。手順編に制作中のAdobeアプリの画面を使用しています。<br>制作データ一式（ソース、検証値、SHA-256）は納品パッケージに収録しています。このページには主要ファイルのみ掲載しています。</footer>
+</main>
+</body>
+</html>
