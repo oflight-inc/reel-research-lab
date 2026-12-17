@@ -18,7 +18,7 @@
     "paid_promotion": false
   },
   "making": {
-    "sha256": "bd3f25bcd1df3f57226973c2cad51e51e00c73cdeb0c8026d7048febc882faa4",
+    "sha256": "6383e689015ae94ce04596f1937412b19e52658ad8da0881af147541bf0b8477",
     "width": 1080,
     "height": 1920,
     "codec": "h264",
@@ -33,7 +33,13 @@
     "true_peak_dbtp": -2.0,
     "decode_seconds": 1.674,
     "ai_audio": false,
-    "paid_promotion": false
+    "paid_promotion": false,
+    "bytes": 46410840,
+    "master_bytes": 62429569,
+    "master_sha256": "bd3f25bcd1df3f57226973c2cad51e51e00c73cdeb0c8026d7048febc882faa4",
+    "aac_sha256": "b63c3b4d35b28c7bac37619688654f46860e274119476975ac88c102f9cc60ad",
+    "vmaf_mean": 98.211,
+    "transfer_decode_seconds": 1.203
   },
   "extract_seconds": 1.264,
   "original_movie": "Nocturne_9s.mp4",

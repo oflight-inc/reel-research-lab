@@ -1,6 +1,6 @@
 {
   "video": {
-    "sha256": "9a0dbadf9d16851087a6df9033e7d48b4a09965be741061275b2733c168e7729",
+    "sha256": "e72713092b1151a06a617b91ca0b38c40164c1ab03242ca5c9d1b2373e6e7c84",
     "width": 1080,
     "height": 1920,
     "codec": "h264",
@@ -15,10 +15,16 @@
     "true_peak_dbtp": -3.4,
     "decode_seconds": 0.865,
     "ai_audio": false,
-    "paid_promotion": false
+    "paid_promotion": false,
+    "bytes": 47424043,
+    "master_bytes": 71949600,
+    "master_sha256": "9a0dbadf9d16851087a6df9033e7d48b4a09965be741061275b2733c168e7729",
+    "aac_sha256": "fb2fd7bb2fe7774736371db0fbf4428d89a5ece428079d4fb2dc45eff2e5d403",
+    "vmaf_mean": 99.043,
+    "transfer_decode_seconds": 0.679
   },
   "making": {
-    "sha256": "aa5c906edeb2218a3f7bf6fca8cce69eaebc07bde37ffe392d2b3917b1235694",
+    "sha256": "4cafa859e26851f0d83800ac4ef49fe108a50365d6b87c27bad585cbf9e26490",
     "width": 1080,
     "height": 1920,
     "codec": "h264",
@@ -33,7 +39,13 @@
     "true_peak_dbtp": -1.7,
     "decode_seconds": 1.506,
     "ai_audio": true,
-    "paid_promotion": false
+    "paid_promotion": false,
+    "bytes": 47508742,
+    "master_bytes": 89132559,
+    "master_sha256": "aa5c906edeb2218a3f7bf6fca8cce69eaebc07bde37ffe392d2b3917b1235694",
+    "aac_sha256": "61adced07ea9cdebd86ad882db3220b76531ac071e6d3ab44a58988f48052f7a",
+    "vmaf_mean": 97.672,
+    "transfer_decode_seconds": 1.146
   },
   "extract_seconds": 1.232,
   "original_movie": "BlueArc_20s.mp4",

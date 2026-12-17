@@ -33,8 +33,8 @@
 - 制作過程: [project-02/](project-02/) に台本、設定、エンジン、データ取得スクリプト、データ出典（data/SOURCES.md）、検証フレームを収録
 - 建物データは国土交通省 Project PLATEAU（2020年度）を加工して使用。道路・鉄道等は © OpenStreetMap contributors（ODbL 1.0）
 
-## 初期5作品（Codex制作）
+## 初期5作品
 
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/legacy.html
-- 動画: [Release legacy-v1](https://github.com/oflight-inc/reel-research-lab/releases/tag/legacy-v1)（ep04の解説動画とep05の本編・解説動画は転送上限50MB超のため未収録）
+- 動画: [Release legacy-v1](https://github.com/oflight-inc/reel-research-lab/releases/tag/legacy-v1)（全5作品の本編・解説動画の計10本。ep04解説とep05本編・解説はWeb配信用に48MB以下へ圧縮した版）
 - 制作過程: [project-legacy/](project-legacy/) に各作品の台本、公開文、制作ノート、検証値を収録。番号は作品集内の仮番号で、公開回番号とは別扱い
