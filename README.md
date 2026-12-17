@@ -12,7 +12,6 @@
 
 - 完成動画: [Release v0.1.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.1.0)（1080×1920／45秒／30fps／約66MB）
 - YouTube Shorts: https://youtube.com/shorts/EkDSMWMqvvQ
-- Vimeo: https://vimeo.com/1256250163
 - 制作過程: [project/](project/) に台本（script.md）、設定（config.json）、エンジン（src/engine.js）、書き出し（render.mjs）、制作記録（PROJECT_README.md）、検証フレーム（frames-check/）を収録
 
 ## 構成
