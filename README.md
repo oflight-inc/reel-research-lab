@@ -1,0 +1,30 @@
+# リール動画作成研究ラボ
+
+動画生成AIを使わず、コードと3Dで縦型リールを作る研究の置き場です。
+完成動画だけでなく、台本・設定・ソースコード・制作時間・検証結果まで含めて公開します。
+
+## 公開サイト
+
+- GitHub Pages: https://oflight-inc.github.io/reel-research-lab/
+  （プレイヤーページ。動画本体は Releases から配信）
+
+## 第01回　動画生成AIなしで3Dリールを作ってみた
+
+- 完成動画: [Release v0.1.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.1.0)（1080×1920／45秒／30fps／約66MB）
+- YouTube Shorts: https://youtube.com/shorts/EkDSMWMqvvQ
+- Vimeo: https://vimeo.com/1256250163
+- 制作過程: [project/](project/) に台本（script.md）、設定（config.json）、エンジン（src/engine.js）、書き出し（render.mjs）、制作記録（PROJECT_README.md）、検証フレーム（frames-check/）を収録
+
+## 構成
+
+| 置き場所 | 役割 |
+|---|---|
+| リポジトリ（project/） | 制作過程：台本、設定、コード、検証フレーム、音声素材 |
+| docs/ → GitHub Pages | 紹介サイトと9:16プレイヤー |
+| Releases | 完成動画ファイルの配布 |
+
+## メモ
+
+- ナレーションはAI音声です。BGMはサンプルを使わない自作シンセです。
+- 題材の元記事はデジトレンド「年末年始の帰省と旅行でフリーWi-Fiを使う前に」です。
+- 第02回（PLATEAU実データ版）は別リポジトリ化を検討中です。

@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=1080,height=1920">
+<title>Degitrend route trace prototype</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#02050a}
+body{font-family:"Noto Sans CJK JP",sans-serif;color:#e8f1f7;-webkit-font-smoothing:antialiased}
+#gl{position:absolute;inset:0}
+#grade{position:absolute;inset:0;pointer-events:none;background:
+ linear-gradient(180deg,rgba(0,2,6,.52),transparent 22%,transparent 68%,rgba(0,2,6,.66)),
+ radial-gradient(ellipse at 50% 46%,transparent 42%,rgba(0,0,0,.52) 100%)}
+#scan{position:absolute;inset:0;pointer-events:none;opacity:.13;background:repeating-linear-gradient(180deg,transparent 0 5px,rgba(190,225,240,.12) 6px)}
+#labels{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+.node-label{position:absolute;left:0;top:0;transform:translate(-50%,-100%);white-space:nowrap;text-align:center;filter:drop-shadow(0 3px 10px #000)}
+.node-label .pin{width:1px;height:42px;background:linear-gradient(#20e3c2,transparent);margin:8px auto 0}
+.node-label .name{display:inline-block;padding:9px 15px 8px;border:1px solid rgba(190,225,240,.58);background:rgba(2,8,14,.78);font-size:29px;font-weight:800;letter-spacing:.04em}
+.node-label .sub{margin-top:5px;color:#20e3c2;font-size:15px;font-weight:700;letter-spacing:.22em}
+.hud{position:absolute;font-size:18px;font-weight:700;letter-spacing:.24em;color:rgba(205,225,238,.76)}
+.hud small{display:block;margin-top:7px;font-size:13px;letter-spacing:.2em;color:rgba(145,170,190,.66)}
+#hudTL{left:54px;top:58px}#hudTR{right:54px;top:58px;text-align:right}
+#hudBL{left:54px;bottom:58px}#hudBR{right:54px;bottom:58px;text-align:right}
+.corner{position:absolute;width:54px;height:54px;border-color:rgba(170,200,220,.42);border-style:solid}
+#c1{left:34px;top:34px;border-width:1px 0 0 1px}#c2{right:34px;top:34px;border-width:1px 1px 0 0}
+#c3{left:34px;bottom:34px;border-width:0 0 1px 1px}#c4{right:34px;bottom:34px;border-width:0 1px 1px 0}
+#safeTop{position:absolute;left:64px;right:64px;top:316px;display:flex;align-items:center;gap:18px}
+#pr{border:2px solid #20e3c2;color:#06110f;background:#20e3c2;padding:6px 15px 5px;font-size:24px;font-weight:900;letter-spacing:.12em}
+#sim{font-size:17px;font-weight:700;letter-spacing:.2em;color:rgba(210,230,242,.82)}
+#sceneNo{margin-left:auto;font-size:20px;font-weight:800;letter-spacing:.18em;color:#20e3c2}
+#titleBlock{position:absolute;left:68px;top:386px;max-width:900px;text-shadow:0 5px 28px rgba(0,0,0,.92),0 1px 3px #000}
+#kicker{display:flex;align-items:center;gap:16px;color:#20e3c2;font-size:24px;font-weight:900;letter-spacing:.18em;margin-bottom:20px}
+#kicker:before{content:"";width:58px;height:3px;background:#20e3c2}
+#title{font-size:76px;line-height:1.14;font-weight:900;letter-spacing:-.035em}
+#title .line{display:block}
+#checklist{position:absolute;right:68px;top:760px;width:310px;border-top:1px solid rgba(190,225,240,.55);background:linear-gradient(90deg,transparent,rgba(2,9,15,.72));padding:20px 4px 8px 28px;opacity:0}
+#checklist .head{font-size:15px;letter-spacing:.24em;color:#20e3c2;font-weight:900;margin-bottom:14px}
+#checklist .item{display:flex;gap:14px;align-items:center;font-size:30px;font-weight:800;padding:10px 0;border-bottom:1px solid rgba(160,190,210,.18)}
+#checklist .box{width:22px;height:22px;border:2px solid #20e3c2;position:relative;flex:0 0 auto}
+#checklist .box:after{content:"";position:absolute;left:4px;top:-4px;width:9px;height:18px;border-right:4px solid #20e3c2;border-bottom:4px solid #20e3c2;transform:rotate(42deg)}
+#subtitle{position:absolute;left:72px;right:72px;top:1372px;text-align:center;padding:24px 26px 26px;background:linear-gradient(90deg,transparent,rgba(1,5,10,.82) 12%,rgba(1,5,10,.82) 88%,transparent);border-top:1px solid rgba(32,227,194,.42);border-bottom:1px solid rgba(160,190,210,.2)}
+#subtitle div{font-size:43px;line-height:1.42;font-weight:900;letter-spacing:.01em;text-shadow:0 3px 12px #000;white-space:nowrap}
+#progress{position:absolute;left:68px;right:68px;top:1572px;height:2px;background:rgba(160,190,210,.24)}
+#bar{height:100%;width:0;background:#20e3c2;box-shadow:0 0 14px rgba(32,227,194,.85)}
+#ticks{position:absolute;inset:-5px 0 auto;height:12px;background:repeating-linear-gradient(90deg,rgba(190,220,238,.55) 0 1px,transparent 1px 118px)}
+#reticle{position:absolute;width:74px;height:74px;margin:-37px 0 0 -37px;border:1px solid rgba(32,227,194,.58);border-radius:50%;pointer-events:none}
+#reticle:before,#reticle:after{content:"";position:absolute;background:rgba(32,227,194,.72)}
+#reticle:before{left:50%;top:-14px;width:1px;height:100px}
+#reticle:after{top:50%;left:-14px;height:1px;width:100px}
+</style></head><body>
+<canvas id="gl"></canvas><div id="grade"></div><div id="labels"></div><div id="reticle"></div><div id="scan"></div>
+<div class="corner" id="c1"></div><div class="corner" id="c2"></div><div class="corner" id="c3"></div><div class="corner" id="c4"></div>
+<div class="hud" id="hudTL">DEGITREND<small>ROUTE TRACE / 01</small></div>
+<div class="hud" id="hudTR">VERTICAL CITY<small>DETERMINISTIC RENDER</small></div>
+<div class="hud" id="hudBL">PATH <span id="pathPct">00</span>%<small>PACKET POSITION</small></div>
+<div class="hud" id="hudBR">ALT <span id="alt">000</span><small>CAMERA / SIMULATION</small></div>
+<div id="safeTop"><div id="pr">PR</div><div id="sim">概念図 / SIMULATION</div><div id="sceneNo">01 / 09</div></div>
+<div id="titleBlock"><div id="kicker"></div><div id="title"></div></div>
+<div id="checklist"><div class="head">BEFORE DEPARTURE</div><div id="checkItems"></div></div>
+<div id="subtitle"></div><div id="progress"><div id="ticks"></div><div id="bar"></div></div>
+<script type="importmap">{"imports":{"three":"/three.module.js"}}</script>
+<script type="module" src="/src/engine.js"></script>
+</body></html>

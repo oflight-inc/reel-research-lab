@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 01｜動画生成AIなしで3Dリールを作ってみた</title>
+<meta name="description" content="動画生成AIを使わず、three.jsとコードだけで縦型3Dリールを作る研究記録。完成動画、台本、設定、制作時間、検証結果を公開しています。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub">株式会社オブライト｜リール動画作成研究</p>
+  <h1>第01回　動画生成AIなしで3Dリールを作ってみた</h1>
+  <p class="sub">three.js＋コード生成だけで作る、縦型3Dリールの試作記録です。完成動画と制作過程をまとめて公開しています。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.1.0/degitrend-route-trace-01.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">1080×1920／45秒／30fps。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a href="https://youtube.com/shorts/EkDSMWMqvvQ">YouTube Shortsで見る</a>
+    <a href="https://vimeo.com/1256250163">Vimeoで見る</a>
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.1.0">動画ファイル（Release）</a>
+  </div>
+
+  <h2>この動画について</h2>
+  <p>題材は「年末の移動中に、会社のデータがどこを通るのか」。端末から新幹線、空港、ホテル、フリーWi-Fi、暗号化された経路を経て仕事の接続先まで、データの流れを3D空間で追いかけます。VPNが守るのは回線の部分で、接続先の安全性、端末の対策、パスワード管理は別に必要、という線引きまでが内容です。</p>
+  <p>動画生成AIは使っていません。都市、経路、HUD、字幕はすべてコードで生成し、ナレーションのみAI音声です。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>台本</td><td>9場面構成。<a href="https://github.com/oflight-inc/reel-research-lab/blob/main/project/script.md">台本と記事との照合メモ</a>を公開</td></tr>
+    <tr><td>設定</td><td>文言、経路、ノード、カメラ、効果区間を <code>config.json</code> に分離し、題材が変わっても差し替えられる形に</td></tr>
+    <tr><td>3Dエンジン</td><td>three.js。建物2,106棟、窓19,736点、交通粒子850点を手続き生成。疑似ワンテイクのカメラで追跡</td></tr>
+    <tr><td>書き出し</td><td>Headless Chromeで1フレームずつ時刻を指定して取得し、ffmpegへ直接パイプ。Remotionは不使用</td></tr>
+    <tr><td>音</td><td>BGMはサンプルを使わない自作シンセ。ナレーションはAI音声</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project">リポジトリの project フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>台本開始から検証フレーム確認まで</td><td>34分20秒</td></tr>
+    <tr><td>ナレーション生成</td><td>13.8秒（音声44.1秒）</td></tr>
+    <tr><td>全編書き出し（1,350フレーム）</td><td>20分56秒</td></tr>
+    <tr><td>最終エンコード</td><td>3分37秒</td></tr>
+  </table>
+  <p>ボトルネックは描画そのものではなく、ブラウザのスクリーンショット取得でした。詳しい内訳は<a href="https://github.com/oflight-inc/reel-research-lab/blob/main/project/PROJECT_README.md">制作記録</a>に残しています。</p>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/cover.jpg" alt="カバー"><figcaption>カバー</figcaption></figure>
+    <figure><img src="assets/frame-13s.jpg" alt="13秒時点"><figcaption>13秒：経路の追跡</figcaption></figure>
+    <figure><img src="assets/frame-32s.jpg" alt="32秒時点"><figcaption>32秒：暗号化トンネル</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>都市は手続き生成で、実在の街並みの固有性と密度には届いていない</li>
+    <li>発光はスプライト表現で、本物のブルームではない</li>
+    <li>建物の間を縫うような近接飛行は未達</li>
+    <li>通信経路やマーカーは概念図</li>
+  </ul>
+  <p>第02回では、同じ台本のまま実データ（国土交通省PLATEAUの品川駅周辺8,802棟）で作り直しました。<a href="https://vimeo.com/1256250567">Vimeoで見る</a></p>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。<br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>
