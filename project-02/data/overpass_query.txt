@@ -1,0 +1,11 @@
+[out:json][timeout:90];
+(
+  way["highway"](35.617,139.7245,35.64,139.7531);
+  way["railway"~"^(rail|subway|light_rail|monorail|tram)$"](35.617,139.7245,35.64,139.7531);
+  way["natural"="water"](35.617,139.7245,35.64,139.7531);
+  way["waterway"~"^(riverbank|dock)$"](35.617,139.7245,35.64,139.7531);
+  way["landuse"~"^(reservoir|basin)$"](35.617,139.7245,35.64,139.7531);
+  relation["natural"="water"](35.617,139.7245,35.64,139.7531);
+  node["railway"~"^(station|halt)$"](35.617,139.7245,35.64,139.7531);
+);
+out geom;

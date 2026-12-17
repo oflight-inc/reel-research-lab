@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 02｜品川8,802棟の実データで3Dリールを作り直した</title>
+<meta name="description" content="第01回の手続き生成都市を、国土交通省PLATEAUとOpenStreetMapの実データで作り直した縦型3Dリールの研究記録。完成動画、データ出典、制作時間、検証結果を公開しています。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第02回　品川8,802棟の実データで3Dリールを作り直した</h1>
+  <p class="sub">第01回の手続き生成都市を、実際の都市データに置き換えた作り直し版です。台本、AI音声、BGMは01と同一です。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover02.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.2.0/degitrend-route-trace-02-real-data.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">1080×1920／45秒／30fps。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.2.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep01.html">第01回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>01では建物2,106棟を手続き生成していました。02では国土交通省の3D都市モデル「PLATEAU」から品川駅周辺 約2.6km四方の建物8,802棟（実測の高さ付き）を使い、OpenStreetMapの道路3,159、鉄道388、水面38を重ねています。品川駅の線路回廊や港南側の高層群など、街区の固有性が映像で分かるようになりました。</p>
+  <p>建物データは2020年度整備のため、その後の再開発は反映されていません。「現在の品川そのまま」ではありません。出典とライセンスの詳細は<a href="https://github.com/oflight-inc/reel-research-lab/blob/main/project-02/data/SOURCES.md">データ出典メモ</a>にあります。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>データ取得</td><td>PLATEAU全体ZIPは約5.3GBあるため、HTTP Rangeで対象地域の12メッシュ分だけを取得。OSMはOverpassで1クエリ</td></tr>
+    <tr><td>変換</td><td>建物の外周と実測高さを押し出し用データへ変換し、検証スクリプトで確認</td></tr>
+    <tr><td>3Dエンジン</td><td>実フットプリントを1ジオメトリへ統合。道路は種別別ライン、鉄道は明るいライン、水面はポリゴン。高さは読みやすさのため水平比1.86倍に強調</td></tr>
+    <tr><td>発光</td><td>加算合成のグロウスプライトで経路とパケットを発光させ、建物越しでも追えるよう深度テストを調整</td></tr>
+    <tr><td>書き出し</td><td>01と同じ方式（Headless Chromeでフレーム取得→ffmpeg）</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-02">リポジトリの project-02 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>全編書き出し（1,350フレーム）</td><td>33分24秒（01の20分56秒から約12分半増）</td></tr>
+    <tr><td>最終エンコード</td><td>1分40秒</td></tr>
+  </table>
+  <p>増えた理由は、建物が2,106棟から8,802棟へ増え、道路と鉄道のライン描画が加わったためです。</p>
+
+  <h2>01との比較</h2>
+  <div class="frames">
+    <figure><img src="assets/comparison-01-02.jpg" alt="01と02の比較フレーム"><figcaption>左：01（手続き生成）／右：02（実データ）</figcaption></figure>
+    <figure><img src="assets/cover02.jpg" alt="02のカバー"><figcaption>02のカバー</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>建物はLOD0の押し出しで、屋根形状やテクスチャはない</li>
+    <li>高さは1.86倍に強調しており、正確な縮尺ではない</li>
+    <li>発光はスプライトで、本物のブルームではない</li>
+    <li>建物の間を縫う近接飛行にはなっていない</li>
+    <li>窓の点灯は装飾で、実在の窓ではない</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。<br>
+    建物データ：国土交通省 Project PLATEAU（2020年度、東京都23区）を加工して使用。道路・鉄道等：© OpenStreetMap contributors（ODbL 1.0）<br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>
