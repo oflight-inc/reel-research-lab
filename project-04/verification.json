@@ -1,0 +1,40 @@
+{
+  "video": {
+    "sha256": "2ba79ea45e571198b1e340150d509fada43a1e69b638c7b515a92c60c334ddfb",
+    "width": 1080,
+    "height": 1920,
+    "codec": "h264",
+    "fps": 30.0,
+    "frames": 360,
+    "video_seconds": 12.0,
+    "container_seconds": 12.0,
+    "audio": "aac",
+    "sample_rate": 48000,
+    "channels": 2,
+    "integrated_lufs": -16.0,
+    "true_peak_dbtp": -3.8,
+    "decode_seconds": 0.552,
+    "bytes": 20112971,
+    "ai_audio": false,
+    "paid_promotion": false
+  },
+  "making": {
+    "sha256": "47cae7758f50ec98e30ec81d7726605dcc0a7c28e951c5352dae2f9972021406",
+    "width": 1080,
+    "height": 1920,
+    "codec": "h264",
+    "fps": 30.0,
+    "frames": 1380,
+    "video_seconds": 46.0,
+    "container_seconds": 46.0,
+    "audio": "aac",
+    "sample_rate": 48000,
+    "channels": 2,
+    "integrated_lufs": -15.8,
+    "true_peak_dbtp": -3.7,
+    "decode_seconds": 1.578,
+    "bytes": 34064848,
+    "ai_audio": true,
+    "paid_promotion": false
+  }
+}

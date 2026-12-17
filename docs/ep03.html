@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 03｜残り体力1からの大逆転をドット絵で作る</title>
+<meta name="description" content="同じパンチを、止めずに流す場合と、人物だけを3コマ止める場合で比べます。
+火花や体力ゲージ、打撃音を重ね、残り体力1からの逆転を描きます。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第03回　残り体力1からの大逆転をドット絵で作る</h1>
+  <p class="sub">同じパンチを、止めずに流す場合と、人物だけを3コマ止める場合で比べます。
+火花や体力ゲージ、打撃音を重ね、残り体力1からの逆転を描きます。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover03.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.3.0/video-ep03.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">1080×1920 / 56秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.3.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep02.html">第02回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>第02回の品川では実在の街を3Dで組みました。今回は架空の夜景と二人の動きを360×640のドット絵で描き、同じ一撃の時間配分を変えて比較しました。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>夜景</td><td>カメラの横移動に対して、月は6%、手前の看板は58%だけ動かす。</td></tr>
+    <tr><td>人物</td><td>肩、ひじ、手首の位置から腕を描き、輪郭と陰影を重ねる。</td></tr>
+    <tr><td>予備動作</td><td>打つ前にこぶしを引き、接触に向かって加速する。</td></tr>
+    <tr><td>ヒットストップ</td><td>接触直後の3コマで人物の姿勢を固定。火花と画面の揺れは進める。</td></tr>
+    <tr><td>体力表示</td><td>色のついたバーをすぐに減らし、白いバーは5コマ待って9コマかけて追いつかせる。</td></tr>
+    <tr><td>音</td><td>接触するコマに鋭い音と低音をそろえる。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-03">リポジトリの project-03 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>日本語音声10区間の初回一括生成</td><td>107.169秒</td></tr>
+    <tr><td>2本の音楽・効果音・整音</td><td>2.609秒</td></tr>
+    <tr><td>本編450コマの描画と映像圧縮</td><td>8.714秒</td></tr>
+    <tr><td>解説1680コマの描画と映像圧縮</td><td>28.777秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep03-video_f0008_fight.jpg" alt="第03回の検証フレーム"><figcaption>ep03-video_f0008_fight</figcaption></figure>
+    <figure><img src="assets/ep03-video_f0206_1hp.jpg" alt="第03回の検証フレーム"><figcaption>ep03-video_f0206_1hp</figcaption></figure>
+    <figure><img src="assets/ep03-video_f0268_foxfire.jpg" alt="第03回の検証フレーム"><figcaption>ep03-video_f0268_foxfire</figcaption></figure>
+    <figure><img src="assets/ep03-video_f0368_5hit.jpg" alt="第03回の検証フレーム"><figcaption>ep03-video_f0368_5hit</figcaption></figure>
+    <figure><img src="assets/ep03-video_f0397_ko.jpg" alt="第03回の検証フレーム"><figcaption>ep03-video_f0397_ko</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>攻撃の接触位置と時刻は演出に合わせて指定したため、動きを変えると火花の位置も調整する必要があります。</li>
+    <li>比較はパンチ1種類です。蹴りや空中攻撃で何コマ止めると自然かは次の検証課題です。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    登場人物、背景、画面表示、動き、音楽、効果音は本作のために制作。既存ゲームの映像や音源は使用していません。解説の日本語音声にはAratakoのIrodori-TTS-500M-v3（noguchisによるONNX版）を使用しました。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>

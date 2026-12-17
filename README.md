@@ -38,3 +38,15 @@
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/legacy.html
 - 動画: [Release legacy-v1](https://github.com/oflight-inc/reel-research-lab/releases/tag/legacy-v1)（全5作品の本編・解説動画の計10本。ep04解説とep05本編・解説はWeb配信用に48MB以下へ圧縮した版）
 - 制作過程: [project-legacy/](project-legacy/) に各作品の台本、公開文、制作ノート、検証値を収録。番号は作品集内の仮番号で、公開回番号とは別扱い
+
+## 第03回　残り体力1からの大逆転をドット絵で作る
+
+- 完成動画: [Release v0.3.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.3.0)（1080×1920 / 56秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep03.html
+- 制作過程: [project-03/](project-03/)
+
+## 第04回　墨から吹く風　書道アニメの作り方
+
+- 完成動画: [Release v0.4.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.4.0)（1080×1920 / 46秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep04.html
+- 制作過程: [project-04/](project-04/)

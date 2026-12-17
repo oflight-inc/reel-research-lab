@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 04｜墨から吹く風　書道アニメの作り方</title>
+<meta name="description" content="「風」の一字を書き終えると、墨の飛沫が弧を描き、紅葉が舞います。
+一画目を拡大し、筆圧による線の太さと、毛先の間に残るかすれの作り方を見ていきます。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第04回　墨から吹く風　書道アニメの作り方</h1>
+  <p class="sub">「風」の一字を書き終えると、墨の飛沫が弧を描き、紅葉が舞います。
+一画目を拡大し、筆圧による線の太さと、毛先の間に残るかすれの作り方を見ていきます。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover04.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.4.0/video-ep04.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">1080×1920 / 46秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.4.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep03.html">第03回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>第03回では接触の瞬間に人物の動きを止めました。今回は一画ずつ速度と筆幅を変え、線の流れがそのまま飛沫と紅葉の動きにつながるようにしました。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>字の設計</td><td>「風」の九画それぞれに、紙の上の座標、太さ、かすれの強さを指定。点の間を滑らかな曲線で結ぶ。</td></tr>
+    <tr><td>筆圧</td><td>筆を押す部分は太く、抜く部分は細く描く。太いところほど時間をかけて進める。</td></tr>
+    <tr><td>かすれ</td><td>筆先を97本の線に分け、払いでは一部の線を途切れさせる。</td></tr>
+    <tr><td>紙と背景</td><td>色むらと短い繊維を重ねた紙に朱色の日と五層の山を重ねる。</td></tr>
+    <tr><td>風の動き</td><td>二画目のはねを起点に弧を描く。飛沫に初速を与え、もみじは一枚ずつ角度と速さを変える。</td></tr>
+    <tr><td>音</td><td>筆の速度と太さから紙をこする音の強さを決める。書き終えるころに風の音を広げる。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-04">リポジトリの project-04 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>日本語音声8区間の一括生成（モデル読込後）</td><td>74.608秒</td></tr>
+    <tr><td>2本の音楽・効果音・整音</td><td>4.215秒</td></tr>
+    <tr><td>本編360コマの描画と映像圧縮</td><td>26.852秒</td></tr>
+    <tr><td>解説1380コマの描画と映像圧縮</td><td>39.017秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep04-video_f0022_first.jpg" alt="第04回の検証フレーム"><figcaption>ep04-video_f0022_first</figcaption></figure>
+    <figure><img src="assets/ep04-video_f0088_hook.jpg" alt="第04回の検証フレーム"><figcaption>ep04-video_f0088_hook</figcaption></figure>
+    <figure><img src="assets/ep04-video_f0201_ink.jpg" alt="第04回の検証フレーム"><figcaption>ep04-video_f0201_ink</figcaption></figure>
+    <figure><img src="assets/ep04-video_f0254_wind.jpg" alt="第04回の検証フレーム"><figcaption>ep04-video_f0254_wind</figcaption></figure>
+    <figure><img src="assets/ep04-video_f0325_stamp.jpg" alt="第04回の検証フレーム"><figcaption>ep04-video_f0325_stamp</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>筆圧は描画用の設定値です。実際に筆を握ったときの力や速度との違いは未検証です。</li>
+    <li>かすれの細い線は縮小すると一部が重なって見えます。解説で見分けやすいように拡大しました。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    中央の「風」は本作用に設計した筆跡です。和紙、風景、紅葉、音楽、効果音もプログラムで制作。朱印と見出しにはNoto Serif JP、字幕などにはNoto Sans JPを使用。解説音声はAratakoのIrodori-TTS-500M-v3（noguchisによるONNX版）で合成しました。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>
