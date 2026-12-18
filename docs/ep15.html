@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 15｜理想のデスクツアー「After Hours」</title>
+<meta name="description" content="暖色の机で編集を終えたら、照明を青に。縦置きモニターで前回のドラムMVが始まります。
+４本の実写を使い、縦画面への切り出しとモニター合成を紹介します。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第15回　理想のデスクツアー「After Hours」</h1>
+  <p class="sub">暖色の机で編集を終えたら、照明を青に。縦置きモニターで前回のドラムMVが始まります。
+４本の実写を使い、縦画面への切り出しとモニター合成を紹介します。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover15.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.15.0/video-ep15.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">1080×1920 / 58.0秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 28.32 MB。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.15.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep14.html">第14回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>前回はロボットドラマーの演奏を3DCGで作りました。今回はそのMVを実写のモニターで再生するカットを作り、動画を作る机から観る机へと場面をつなぎました。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>机を選ぶ</td><td>撮影者をそろえ、正面の縦長モニター、両脇のスピーカー、左のノートPCを目印に４本の実写を選びました。</td></tr>
+    <tr><td>縦に切り出す</td><td>4Kの横長映像からモニター、台本用ノート、ヘッドホンを順に切り出しました。左右のスピーカーは上下２段に並べています。</td></tr>
+    <tr><td>モニターの合成</td><td>液晶の四隅を指定して中間位置を補間し、台本と前回のMVを透視変換で実写に重ねました。</td></tr>
+    <tr><td>照明を切り替える</td><td>モニターの横位置を合わせ、本編の20秒で暖色の素材から青い素材へカット。スイッチ音を重ねました。</td></tr>
+    <tr><td>音と解説</td><td>エレピを中心に８小節の曲を制作。作成手順は６工程で30秒、その後に28秒の本編を収録しました。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-15">リポジトリの project-15 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>実写４本と前回MVから作業用連番を作成</td><td>15.46秒</td></tr>
+    <tr><td>日本語音声14本の合成</td><td>1分53.25秒</td></tr>
+    <tr><td>作曲・効果音・２本のミックス</td><td>3.09秒</td></tr>
+    <tr><td>本編の合成と映像圧縮</td><td>42.58秒</td></tr>
+    <tr><td>解説の合成と映像圧縮</td><td>40.15秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep15-video_f0050_desk.jpg" alt="第15回の検証フレーム"><figcaption>ep15-video_f0050_desk</figcaption></figure>
+    <figure><img src="assets/ep15-video_f0278_script.jpg" alt="第15回の検証フレーム"><figcaption>ep15-video_f0278_script</figcaption></figure>
+    <figure><img src="assets/ep15-video_f0389_stereo.jpg" alt="第15回の検証フレーム"><figcaption>ep15-video_f0389_stereo</figcaption></figure>
+    <figure><img src="assets/ep15-video_f0686_monitor.jpg" alt="第15回の検証フレーム"><figcaption>ep15-video_f0686_monitor</figcaption></figure>
+    <figure><img src="assets/ep15-video_f0783_playback.jpg" alt="第15回の検証フレーム"><figcaption>ep15-video_f0783_playback</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>別収録の映像をつないでおり、切り替えの前後でキーボードや小物の位置に差があります。</li>
+    <li>照明の変化は素材の切り替えで表現しました。ノートとモニターの画面は合成で、実機の操作や映り込みを完全には再現していません。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    実写撮影はAtahan Demir（Pexels）。素材IDは29065071、28399999、28400001、28400000。出典とライセンスは制作ノートに記載。PC画面には第14回「PULSE DRIVER」のカット表とMVを合成。音楽と効果音は今回制作。両動画の声はIrodori-TTS（男性声B）。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>

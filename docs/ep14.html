@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 14｜ロボットドラマーのMV「PULSE DRIVER」</title>
+<meta name="description" content="ロボットドラマーの両手と足で297打。音と動きのもとになった譜面を公開します。
+スティックの軌跡とシンバルの揺れをスローで見て、最後はドラムソロへ。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第14回　ロボットドラマーのMV「PULSE DRIVER」</h1>
+  <p class="sub">ロボットドラマーの両手と足で297打。音と動きのもとになった譜面を公開します。
+スティックの軌跡とシンバルの揺れをスローで見て、最後はドラムソロへ。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover14.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.14.0/video-ep14.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">1080×1920 / 58.0秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 30.88 MB。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.14.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep13.html">第13回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>前回のゆずソーダのCMでは、ひとつの開缶音を映像に合わせました。今回は演奏の全297打を譜面に置き、腕やペダル、舞台照明のタイミングを合わせました。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>楽曲</td><td>150 BPM、４拍子の16小節と最後の一打。正弦波やノイズから打楽器、ベース、シンセを作り、19.2秒から４小節だけドラムを残しました。</td></tr>
+    <tr><td>両手と足</td><td>１拍12コマの譜面に、楽器、担当する手足、強さ、打点を記録。左右のスティックが交互に落ちる連打を組みました。</td></tr>
+    <tr><td>腕の動き</td><td>打点からグリップ位置を決め、上腕と前腕の長さを保ってひじの位置を計算。頭と肩にも拍に合わせた動きを加えました。</td></tr>
+    <tr><td>余韻と光</td><td>打ったシンバルを徐々に小さく揺らし、キックとスネアで赤と青の照明の強さを変えました。</td></tr>
+    <tr><td>カメラ</td><td>17カットでヘルメット、スティック、ドラムセット全体を行き来します。解説用にシンバルを横から撮り直しました。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-14">リポジトリの project-14 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>シーン構築と保存（初回）</td><td>3.16秒</td></tr>
+    <tr><td>本編840コマの初回描画</td><td>7分9.79秒</td></tr>
+    <tr><td>照明の支柱を避けて42コマ再描画</td><td>39.23秒</td></tr>
+    <tr><td>シンバルの別カメラ45コマ</td><td>21.70秒</td></tr>
+    <tr><td>楽曲の合成とミックス</td><td>5.54秒</td></tr>
+    <tr><td>日本語音声10本の合成</td><td>1分41.69秒</td></tr>
+    <tr><td>解説の音声編集</td><td>1.81秒</td></tr>
+    <tr><td>本編の合成と映像圧縮（修正後）</td><td>1分9.06秒</td></tr>
+    <tr><td>解説の合成と映像圧縮</td><td>28.37秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep14-video_f0024_title.jpg" alt="第14回の検証フレーム"><figcaption>ep14-video_f0024_title</figcaption></figure>
+    <figure><img src="assets/ep14-video_f0067_kit.jpg" alt="第14回の検証フレーム"><figcaption>ep14-video_f0067_kit</figcaption></figure>
+    <figure><img src="assets/ep14-video_f0312_profile.jpg" alt="第14回の検証フレーム"><figcaption>ep14-video_f0312_profile</figcaption></figure>
+    <figure><img src="assets/ep14-video_f0603_solo.jpg" alt="第14回の検証フレーム"><figcaption>ep14-video_f0603_solo</figcaption></figure>
+    <figure><img src="assets/ep14-video_f0784_coda.jpg" alt="第14回の検証フレーム"><figcaption>ep14-video_f0784_coda</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>腕とスティックの動きは打点から計算し、指の握り直しや打面の変形は省略しました。</li>
+    <li>キックはビーターを動かし、足首と靴の動きは省略しています。</li>
+    <li>シンバルは支点を中心とした揺れで表現し、金属そのもののたわみは再現していません。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    キャラクター、ステージ、演奏の動き、楽曲はこの回のために制作。既成の曲やドラムの録音素材は使っていません。解説のみIrodori-TTS（男性声B）を使用。音声関連の出典は project/source/voice/LICENSES に収録。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>

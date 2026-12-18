@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 18｜ゲームソフトは全部で何本？ 伸びるグラフの作り方</title>
+<meta name="description" content="ゲームソフトの発売本数は、どんな勢いで増えてきた？
+Steamの20年分を折れ線にし、参考記事の約59万本を色分けした棒で見せます。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第18回　ゲームソフトは全部で何本？ 伸びるグラフの作り方</h1>
+  <p class="sub">ゲームソフトの発売本数は、どんな勢いで増えてきた？
+Steamの20年分を折れ線にし、参考記事の約59万本を色分けした棒で見せます。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover18.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.18.0/video-ep18.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">1080×1920 / 60秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 6.66 MB。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.18.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep17.html">第17回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>前回は腕の動きを図解しました。今回は数値の変化に合わせ、グラフの点、カウンター、電子音が同じタイミングで進むようにしました。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>表を作る</td><td>SteamDBの年別発売数を20年分、G2A Newsの概算を10項目、別々のCSVに記録。</td></tr>
+    <tr><td>累計を計算</td><td>前年の累計に当年分を加算。20年分の合計と各行の累計をPythonで照合。</td></tr>
+    <tr><td>折れ線を描く</td><td>横軸は1年ずつ、縦軸は0〜13万本で固定。年末の値を点で示し、点と点を0.67秒刻みで結ぶ。</td></tr>
+    <tr><td>内訳を足す</td><td>20秒でカウンターをリセット。現在の行を明るくして棒を伸ばし、加算のたびに音を鳴らす。</td></tr>
+    <tr><td>重複を描く</td><td>架空の作品を機種AとBに並べ、1つの作品が2本と数えられる例を示す。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-18">リポジトリの project-18 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>ナレーション初回一括合成</td><td>205.786秒</td></tr>
+    <tr><td>作曲・効果音・音声ミックス</td><td>4.825秒</td></tr>
+    <tr><td>本編の映像合成と圧縮</td><td>19.052秒</td></tr>
+    <tr><td>手順編の映像合成と圧縮</td><td>23.292秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep18-video_f0045_title.jpg" alt="第18回の検証フレーム"><figcaption>ep18-video_f0045_title</figcaption></figure>
+    <figure><img src="assets/ep18-video_f0340_steam.jpg" alt="第18回の検証フレーム"><figcaption>ep18-video_f0340_steam</figcaption></figure>
+    <figure><img src="assets/ep18-video_f0541_total.jpg" alt="第18回の検証フレーム"><figcaption>ep18-video_f0541_total</figcaption></figure>
+    <figure><img src="assets/ep18-video_f1016_stores.jpg" alt="第18回の検証フレーム"><figcaption>ep18-video_f1016_stores</figcaption></figure>
+    <figure><img src="assets/ep18-video_f1276_estimate.jpg" alt="第18回の検証フレーム"><figcaption>ep18-video_f1276_estimate</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>参考記事は対象の範囲や集計時点がそろっておらず、重複を取り除ける作品別の情報もありません。</li>
+    <li>SteamDBの過去年の数字は、登録情報の更新により変わることがあります。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    数値の出典はSteamDBとG2A News。グラフ、コントローラーの絵、架空のゲーム「ORBIT 07」は今回のために制作しました。 SteamDBの2006〜2025年分は計122,341本。G2A Newsの2025年3月6日付記事は10項目で計591,484本。後者には概数や機種をまたぐ重複があり、集計されていない作品もあります。世界の正確な作品数は不明です。2つの値は足していません。 日本語ナレーションはAI音声のIrodori-TTS（男性声B）です。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>

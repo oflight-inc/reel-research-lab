@@ -1,0 +1,56 @@
+{
+  "episode": 17,
+  "title": "筋トレの仕組みを骨から描く｜力こぶが動く図解アニメ",
+  "youtube_title": "筋トレの仕組みを骨から描く｜力こぶが動く図解アニメ｜リール動画作成研究 17",
+  "youtube_description": "ダンベルを上げ下げするとき、腕の中では何が起きている？\n骨と腱から筋線維の中までを、動く図にする手順を紹介します。\nPythonでひじを回転の中心に置き、骨の動きに合わせて筋肉を変形させました。拡大図では、細い糸と太い糸の重なりがどう変わるかを描きます。35秒からは本編の一部です。\n\n00:00 骨格の下描き\n00:05 関節を動かす\n00:10 筋肉の形を変える\n00:15 筋肉の中を描く\n00:20 滑る動きを作る\n00:25 時間の違いを見せる\n00:30 完成映像\n00:35 完成例・筋束から伸張性収縮まで\n\n上腕二頭筋に注目した学習用の模式図です。腕を動かしている間の収縮と、時間をかけて筋線維が太くなる筋肥大を分けて描きました。大きさや変化の速さは説明用です。\n\n制作ツール　Python、NumPy、Pillow、OpenCV、FFmpeg\n日本語ナレーションはAI音声のIrodori-TTS（男性声B）です。\n音楽と効果音は自作です。有料プロモーションはありません。\n\nCleveland Clinic、StatPearls、OpenStaxと筋肥大の研究論文を参照。図はすべて本作用に作成し、資料の画像は使用していません。\nCleveland Clinic / ひじの骨と関節\nhttps://my.clevelandclinic.org/health/body/elbow-joint\nStatPearls / 上腕二頭筋の付着部と働き\nhttps://www.ncbi.nlm.nih.gov/sites/books/NBK519538/\nStatPearls / 筋収縮と伸張性収縮\nhttps://www.ncbi.nlm.nih.gov/books/NBK537140/\nOpenStax / 骨格筋の構造\nhttps://openstax.org/books/anatomy-and-physiology-2e/pages/10-2-skeletal-muscle\nOpenStax / 筋線維の収縮と弛緩\nhttps://openstax.org/books/anatomy-and-physiology/pages/10-3-muscle-fiber-contraction-and-relaxation\nMcGlory ほか / 運動後の筋たんぱく質合成\nhttps://pubmed.ncbi.nlm.nih.gov/27742803/\nStokes ほか / 筋たんぱく質の合成と分解\nhttps://pubmed.ncbi.nlm.nih.gov/29414855/\n筋肥大とたんぱく質収支に関する総説\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC7043134/\n\n#筋トレ #解剖学 #アニメーション #Shorts",
+  "summary": "ダンベルを上げ下げするとき、腕の中では何が起きている？\n骨と腱から筋線維の中までを、動く図にする手順を紹介します。",
+  "specs": "1080×1920 / 55秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 8.71 MB",
+  "changes": "実写を参考にした3Dツアーから、動く解剖図へ。骨格の動き、筋節で起きる変化、筋肥大を別々の縮尺と時間で描きました。",
+  "how": [
+    [
+      "骨格",
+      "肩甲骨、上腕骨、前腕の橈骨と尺骨を描く。ひじを支点に前腕とダンベルを回す。"
+    ],
+    [
+      "腱と筋肉",
+      "肩と前腕に付着点を置き、ひじの角度に応じて上腕二頭筋の輪郭を変える。"
+    ],
+    [
+      "断面",
+      "筋肉、筋束、筋線維を丸い断面でつなぎ、次に筋原線維を横から描く。"
+    ],
+    [
+      "収縮",
+      "アクチンとミオシンを色分け。糸の長さを一定に保ち、筋節が短くなる過程を示す。"
+    ],
+    [
+      "長期の変化",
+      "ダンベルを下ろす場面の後に、たんぱく質の合成と分解、筋線維の断面を置く。"
+    ]
+  ],
+  "timings": [
+    [
+      "ナレーション初回一括合成",
+      "221.585秒"
+    ],
+    [
+      "作曲・効果音・音声ミックス",
+      "4.345秒"
+    ],
+    [
+      "本編の映像合成と圧縮",
+      "20.624秒"
+    ],
+    [
+      "手順編の映像合成と圧縮",
+      "21.892秒"
+    ]
+  ],
+  "issues": [
+    "上腕筋など、ひじを曲げる他の筋肉は図から省略しました。",
+    "断面の大きさや粒の個数は、実測値や筋肥大の予測量を表していません。"
+  ],
+  "sources_note": "Cleveland Clinic、StatPearls、OpenStaxと筋肥大の研究論文を参照。図はすべて本作用に作成し、資料の画像は使用していません。 上腕二頭筋に注目した学習用の模式図です。腕を動かしている間の収縮と、時間をかけて筋線維が太くなる筋肥大を分けて描きました。大きさや変化の速さは説明用です。 日本語ナレーションはAI音声のIrodori-TTS（男性声B）です。",
+  "ai_audio": true,
+  "paid_promotion": false
+}

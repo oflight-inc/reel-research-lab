@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 17｜筋トレの仕組みを骨から描く｜力こぶが動く図解アニメ</title>
+<meta name="description" content="ダンベルを上げ下げするとき、腕の中では何が起きている？
+骨と腱から筋線維の中までを、動く図にする手順を紹介します。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第17回　筋トレの仕組みを骨から描く｜力こぶが動く図解アニメ</h1>
+  <p class="sub">ダンベルを上げ下げするとき、腕の中では何が起きている？
+骨と腱から筋線維の中までを、動く図にする手順を紹介します。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover17.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.17.0/video-ep17.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">1080×1920 / 55秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 8.71 MB。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.17.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep16.html">第16回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>実写を参考にした3Dツアーから、動く解剖図へ。骨格の動き、筋節で起きる変化、筋肥大を別々の縮尺と時間で描きました。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>骨格</td><td>肩甲骨、上腕骨、前腕の橈骨と尺骨を描く。ひじを支点に前腕とダンベルを回す。</td></tr>
+    <tr><td>腱と筋肉</td><td>肩と前腕に付着点を置き、ひじの角度に応じて上腕二頭筋の輪郭を変える。</td></tr>
+    <tr><td>断面</td><td>筋肉、筋束、筋線維を丸い断面でつなぎ、次に筋原線維を横から描く。</td></tr>
+    <tr><td>収縮</td><td>アクチンとミオシンを色分け。糸の長さを一定に保ち、筋節が短くなる過程を示す。</td></tr>
+    <tr><td>長期の変化</td><td>ダンベルを下ろす場面の後に、たんぱく質の合成と分解、筋線維の断面を置く。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-17">リポジトリの project-17 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>ナレーション初回一括合成</td><td>221.585秒</td></tr>
+    <tr><td>作曲・効果音・音声ミックス</td><td>4.345秒</td></tr>
+    <tr><td>本編の映像合成と圧縮</td><td>20.624秒</td></tr>
+    <tr><td>手順編の映像合成と圧縮</td><td>21.892秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep17-video_f0181_bones.jpg" alt="第17回の検証フレーム"><figcaption>ep17-video_f0181_bones</figcaption></figure>
+    <figure><img src="assets/ep17-video_f0525_biceps.jpg" alt="第17回の検証フレーム"><figcaption>ep17-video_f0525_biceps</figcaption></figure>
+    <figure><img src="assets/ep17-video_f0691_fibres.jpg" alt="第17回の検証フレーム"><figcaption>ep17-video_f0691_fibres</figcaption></figure>
+    <figure><img src="assets/ep17-video_f0981_filaments.jpg" alt="第17回の検証フレーム"><figcaption>ep17-video_f0981_filaments</figcaption></figure>
+    <figure><img src="assets/ep17-video_f1446_size.jpg" alt="第17回の検証フレーム"><figcaption>ep17-video_f1446_size</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>上腕筋など、ひじを曲げる他の筋肉は図から省略しました。</li>
+    <li>断面の大きさや粒の個数は、実測値や筋肥大の予測量を表していません。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    Cleveland Clinic、StatPearls、OpenStaxと筋肥大の研究論文を参照。図はすべて本作用に作成し、資料の画像は使用していません。 上腕二頭筋に注目した学習用の模式図です。腕を動かしている間の収縮と、時間をかけて筋線維が太くなる筋肥大を分けて描きました。大きさや変化の速さは説明用です。 日本語ナレーションはAI音声のIrodori-TTS（男性声B）です。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>

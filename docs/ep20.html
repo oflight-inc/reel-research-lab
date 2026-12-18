@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 20｜犯人は誰？ トゥーン調の推理PV『零時投票』の作り方</title>
+<meta name="description" content="３人の首輪に、犯人を見抜く手掛かりを隠しました。
+オリジナルの推理アニメ『零時投票』を、線画と影から組み立てます。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第20回　犯人は誰？ トゥーン調の推理PV『零時投票』の作り方</h1>
+  <p class="sub">３人の首輪に、犯人を見抜く手掛かりを隠しました。
+オリジナルの推理アニメ『零時投票』を、線画と影から組み立てます。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover20.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.20.0/video-ep20.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">1080×1920 / 60秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 23.34 MB。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.20.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep19.html">第19回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>前回は数値を3Dのグラフにしました。今回は、数字の変化を推理の手掛かりにしました。輪郭と影を描き分けた人物に、透視投影した部屋と３つのタイマーを重ねています。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>推理のルール</td><td>本物の首輪の動作を決めてから、違う動きをする首輪を１つ用意する。</td></tr>
+    <tr><td>キャラクター</td><td>３人の髪型、目の色、首輪、衣装を描き分ける。影と輪郭を少ない色数で仕上げる。</td></tr>
+    <tr><td>表情</td><td>まぶたのカーブで白目の形を決め、その内側に瞳を描く。目線、髪、口元は別々に動かす。</td></tr>
+    <tr><td>舞台</td><td>九角形の部屋の壁と床に光る線を置き、カメラの角度に合わせてスクリーン上の座標を計算。</td></tr>
+    <tr><td>投票</td><td>３人の映像と数字を同期。顔を並べて３秒間カウントし、音を止めてから記録を巻き戻す。</td></tr>
+    <tr><td>音</td><td>毎分144拍の曲に低音、金属音、タイマー音を重ねる。決めぜりふは文字だけで見せる。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-20">リポジトリの project-20 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>ナレーション初回一括合成</td><td>148.557秒</td></tr>
+    <tr><td>作曲・効果音・音声ミックス</td><td>6.068秒</td></tr>
+    <tr><td>本編の映像合成と圧縮</td><td>32.468秒</td></tr>
+    <tr><td>手順編の映像合成と圧縮</td><td>30.618秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep20-video_f0023_eye.jpg" alt="第20回の検証フレーム"><figcaption>ep20-video_f0023_eye</figcaption></figure>
+    <figure><img src="assets/ep20-video_f0235_profile.jpg" alt="第20回の検証フレーム"><figcaption>ep20-video_f0235_profile</figcaption></figure>
+    <figure><img src="assets/ep20-video_f0497_clocks.jpg" alt="第20回の検証フレーム"><figcaption>ep20-video_f0497_clocks</figcaption></figure>
+    <figure><img src="assets/ep20-video_f0690_vote.jpg" alt="第20回の検証フレーム"><figcaption>ep20-video_f0690_vote</figcaption></figure>
+    <figure><img src="assets/ep20-video_f1146_title.jpg" alt="第20回の検証フレーム"><figcaption>ep20-video_f1146_title</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>動画中の投票は演出です。視聴者の操作や票の集計には対応していません。</li>
+    <li>表情と目線の芝居に絞った短編で、全身を使うアクションやキャラクター別の音声はありません。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    本作はフィクションです。物語、人物、舞台、ロゴ、音楽、効果音はシリーズのために制作しました。 ゲームを仕掛けた犯人だけが、偽物の首輪をつけています。本物は１秒ごとに残り時間が減ります。３人の数字を見比べて、心の中で投票してみてください。後半に結末を含みます。 日本語ナレーションはAI音声のIrodori-TTS（男性声B）です。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>

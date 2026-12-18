@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 16｜あの机を3Dに。Blenderで作る夜のデスクツアー</title>
+<meta name="description" content="前回のデスクを、今度はキーの高さから眺めます。
+Blenderで机と道具を組み立て、暖色の編集机を青い試写室に変えました。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第16回　あの机を3Dに。Blenderで作る夜のデスクツアー</h1>
+  <p class="sub">前回のデスクを、今度はキーの高さから眺めます。
+Blenderで机と道具を組み立て、暖色の編集机を青い試写室に変えました。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover16.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.16.0/video-ep16.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">1080×1920 / 59秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 26.89 MB。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.16.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep15.html">第15回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>前回は実写の画面にはめ込み合成をしました。今回は机や機材を一つずつ3Dで作り、キーボードのすぐ上と真上の両方から撮影しました。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>実写と比べる</td><td>前回の映像を止め、縦置きのモニターを基準に机の幅と小物の位置を見積もる。</td></tr>
+    <tr><td>机と道具を作る</td><td>BlenderのPythonで板の角を丸め、キーボード、時計、スピーカー、ヘッドホン、鉢植えを配置。</td></tr>
+    <tr><td>質感を分ける</td><td>木目は引き伸ばしたノイズで作り、金属は反射の粗さを調整。単色のレンダーと同じ位置から比較。</td></tr>
+    <tr><td>カメラを動かす</td><td>3秒ずつ8カット。キーから奥のモニターへピントを送り、最後に全景へ戻す。</td></tr>
+    <tr><td>夜に切り替える</td><td>間接光を青く変え、画面の画像を第14回のMVに切り替える。EEVEEで720フレームを描画。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-16">リポジトリの project-16 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>Blenderでのシーン構築と保存</td><td>0.380秒</td></tr>
+    <tr><td>比較用の4枚を描画</td><td>17.102秒</td></tr>
+    <tr><td>本編720フレームの描画</td><td>497.195秒</td></tr>
+    <tr><td>ナレーション初回一括合成</td><td>111.555秒</td></tr>
+    <tr><td>作曲・効果音・音声ミックス</td><td>9.546秒</td></tr>
+    <tr><td>本編の映像合成と圧縮（描画の待ち時間を含む）</td><td>127.409秒</td></tr>
+    <tr><td>手順編の映像合成と圧縮</td><td>97.203秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep16-video_f0048_desk.jpg" alt="第16回の検証フレーム"><figcaption>ep16-video_f0048_desk</figcaption></figure>
+    <figure><img src="assets/ep16-video_f0104_key.jpg" alt="第16回の検証フレーム"><figcaption>ep16-video_f0104_key</figcaption></figure>
+    <figure><img src="assets/ep16-video_f0233_laptop.jpg" alt="第16回の検証フレーム"><figcaption>ep16-video_f0233_laptop</figcaption></figure>
+    <figure><img src="assets/ep16-video_f0478_overhead.jpg" alt="第16回の検証フレーム"><figcaption>ep16-video_f0478_overhead</figcaption></figure>
+    <figure><img src="assets/ep16-video_f0684_blue.jpg" alt="第16回の検証フレーム"><figcaption>ep16-video_f0684_blue</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>寸法や奥行きは映像からの推定です。実物と小物の形や配置が異なります。</li>
+    <li>画面内の動画は外部参照です。編集時はBlenderファイルと一緒にassetsフォルダーを移動してください。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    実写参考と比較映像はAtahan Demir（Pexels）。モニター内のMVは本シリーズ第14回「PULSE DRIVER」。3Dシーン、壁紙、カット表は今回制作しました。 モニターを基準に寸法を推定し、机や小物の形をアレンジしています。 日本語ナレーションはAI音声のIrodori-TTS（男性声B）です。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>

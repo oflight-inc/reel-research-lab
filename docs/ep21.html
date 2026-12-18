@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 21｜Blenderで『零時投票』を3Dに。トゥーンアニメの作り方</title>
+<meta name="description" content="前回の推理アニメ『零時投票』の３人を、Blenderで立体にしました。
+カメラが横顔に回り込んでも、アニメらしい線と影を保つには？">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第21回　Blenderで『零時投票』を3Dに。トゥーンアニメの作り方</h1>
+  <p class="sub">前回の推理アニメ『零時投票』の３人を、Blenderで立体にしました。
+カメラが横顔に回り込んでも、アニメらしい線と影を保つには？</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover21.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.21.0/video-ep21.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">1080×1920 / 60秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 21.11 MB。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.21.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep20.html">第20回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>第20回で平面に描いた３人を、今回は頭部、髪、衣装、首輪まで立体にしました。投票室の中をカメラが移動し、目元の接写から３つの投票台を見渡す構図へ切り替わります。前回と同じ筋書きと語りで、表情の見え方を比べられます。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>平面と立体を比べる</td><td>前回の白瀬ユイと、今回の３Dモデルを同じ大きさの画面に配置し、ワイプで切り替える。</td></tr>
+    <tr><td>輪郭を作る</td><td>あごから頭頂まで頂点の輪を重ねる。横顔で鼻先が前に出るように、顔の中心付近の奥行きを変える。</td></tr>
+    <tr><td>髪を重ねる</td><td>頭の丸みに沿って髪の土台を作る。根元から先端に向かって細くなる束を前髪と両脇に置く。</td></tr>
+    <tr><td>影と輪郭線を入れる</td><td>面の向きと光の方向から明るい色と影の色を選ぶ。外側に少し膨らませた面の裏側を使い、輪郭を暗い線で縁取る。</td></tr>
+    <tr><td>表情をつける</td><td>シェイプキーで目を開いた形と閉じた形をつなぐ。カメラを動かしながら目線や口元の変化を確かめる。</td></tr>
+    <tr><td>タイマーを動かす</td><td>首輪の数字１桁に７本の発光パーツを使い、１秒ごとに点灯する組み合わせを変える。</td></tr>
+    <tr><td>投票の間を作る</td><td>３人の目元とタイマーを縦に並べる。投票の締め切りで１秒音を止め、記録を巻き戻してから首輪の接写に切り替える。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-21">リポジトリの project-21 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>Blenderでのシーン構築と保存</td><td>0.991秒</td></tr>
+    <tr><td>手順用の13枚と輪郭の座標を出力</td><td>16.796秒</td></tr>
+    <tr><td>本編用の869枚を描画</td><td>348.704秒</td></tr>
+    <tr><td>手順編の新規ナレーション7本</td><td>73.915秒</td></tr>
+    <tr><td>作曲・効果音・音声ミックス</td><td>8.732秒</td></tr>
+    <tr><td>本編の映像合成と圧縮（描画の待ち時間を含む）</td><td>82.610秒</td></tr>
+    <tr><td>手順編の映像合成と圧縮</td><td>36.171秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep21-video_f0024_eye.jpg" alt="第21回の検証フレーム"><figcaption>ep21-video_f0024_eye</figcaption></figure>
+    <figure><img src="assets/ep21-video_f0112_chamber.jpg" alt="第21回の検証フレーム"><figcaption>ep21-video_f0112_chamber</figcaption></figure>
+    <figure><img src="assets/ep21-video_f0228_profile.jpg" alt="第21回の検証フレーム"><figcaption>ep21-video_f0228_profile</figcaption></figure>
+    <figure><img src="assets/ep21-video_f0499_clocks.jpg" alt="第21回の検証フレーム"><figcaption>ep21-video_f0499_clocks</figcaption></figure>
+    <figure><img src="assets/ep21-video_f0664_vote.jpg" alt="第21回の検証フレーム"><figcaption>ep21-video_f0664_vote</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>登場人物は投票台から上を見せる胸像です。全身のモデルや歩行用のリグはありません。</li>
+    <li>監視画面の３分割、字幕、タイトル、音声はレンダリング後に合成しています。Blender単体では合成前の映像を確認できます。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    物語、キャラクター、舞台、ロゴはこのシリーズのオリジナルです。第20回『零時投票』の映像を冒頭の比較に使用。本編の語りと曲の主題を引き継ぎ、解説音声とカメラ移動に合わせた効果音を新たに作りました。 本物の首輪は１秒ごとに残り時間が減ります。偽物をつけているのは、ゲームを仕掛けた犯人だけ。投票は劇中の演出です。動画の後半に結末を含みます。 日本語ナレーションはAI音声のIrodori-TTS（男性声B）です。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>
