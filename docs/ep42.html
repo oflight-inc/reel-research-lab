@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 42｜かしく、春の袖</title>
+<meta name="description" content="葛飾北斎の役者絵「かしく」が花びらを追って顔を上げ、袖を広げます。
+墨線をたどって原画を分け、まばたきと、手より遅れて揺れる布を作る工程を解説します。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第42回　かしく、春の袖</h1>
+  <p class="sub">葛飾北斎の役者絵「かしく」が花びらを追って顔を上げ、袖を広げます。
+墨線をたどって原画を分け、まばたきと、手より遅れて揺れる布を作る工程を解説します。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover42.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.42.0/video-ep42.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">1080×1920、79.375秒、24 fps、H.264＋AAC（48 kHz・ステレオ）、40,659,786バイト。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.42.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep41.html">第41回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>第41回では二人が手を握る動きをLive2Dで表現。今回は一枚の浮世絵から頭と袖を切り出し、Node.jsのCanvasでまぶたと布の動きを描いた。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>原画の切り分け</td><td>墨線に沿って頭、左右の袖、帯、胴、布を別々に切り出す。壁と柱は原画の紙の質感を使って補う。</td></tr>
+    <tr><td>役者の表情</td><td>首の付け根、腰、肩、肘に支点を置く。まぶたを閉じる間は白目と瞳を縮めて線を重ねる。</td></tr>
+    <tr><td>手元の布</td><td>布を横に77分割し、手元からの距離に応じて袖の動きを最大約0.55秒さかのぼって揺れに反映する。</td></tr>
+    <tr><td>花びらと灯り</td><td>最初の一枚は視線に合わせて軌道を指定。袖を上げる頃に前景と背景の花びらを増やし、提灯を照らす。</td></tr>
+    <tr><td>仕上げ</td><td>弦と打音を合成して動きに合わせる。解説では切り分けや支点を図解し、男性声Bで説明したあとに本編を収録する。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-42">リポジトリの project-42 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>本編映像の描画・H.264圧縮（音声合成と多重化を除く）</td><td>56.42秒</td></tr>
+    <tr><td>解説部分の描画・H.264圧縮（本編の連結と多重化を除く）</td><td>91.00秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep42-0s00_print.jpg" alt="第42回の検証フレーム"><figcaption>ep42-0s00_print</figcaption></figure>
+    <figure><img src="assets/ep42-18s70_credit.jpg" alt="第42回の検証フレーム"><figcaption>ep42-18s70_credit</figcaption></figure>
+    <figure><img src="assets/ep42-3s53_blink.jpg" alt="第42回の検証フレーム"><figcaption>ep42-3s53_blink</figcaption></figure>
+    <figure><img src="assets/ep42-4s86_petal.jpg" alt="第42回の検証フレーム"><figcaption>ep42-4s86_petal</figcaption></figure>
+    <figure><img src="assets/ep42-8s79_sleeve.jpg" alt="第42回の検証フレーム"><figcaption>ep42-8s79_sleeve</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>原画は275×572ピクセル。顔の寄りでは原画の細部にぼけが残り、描き足した墨線との違いが見える。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    原画は葛飾北斎（春朗）「四代目岩井半四郎 かしく」。Wikimedia Commons 掲載画像（Public Domain、提供元表記 Musubi.it）を加工。https://commons.wikimedia.org/wiki/File:Kashiku_Iwai_Hanshiro_-_Shunro_%28Hokusai%29.jpg 音声合成はIrodori-TTS-500M-v3のONNX版。モデルのクレジットはproject/source/voice/LICENSES/NOTICEに収録。音楽と効果音は本作用に合成。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>

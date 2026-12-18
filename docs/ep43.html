@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 43｜花火のせいにして。遊園地デート編｜肩が寄るまで。</title>
+<meta name="description" content="澪が握り返したあと、律の肩が少し前に出ます。
+指先の力を腕と上体に伝え、同じ握力で姿勢がどう変わるかを実際のEditor画面で比べます。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第43回　花火のせいにして。遊園地デート編｜肩が寄るまで。</h1>
+  <p class="sub">澪が握り返したあと、律の肩が少し前に出ます。
+指先の力を腕と上体に伝え、同じ握力で姿勢がどう変わるかを実際のEditor画面で比べます。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover43.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.43.0/video-ep43.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">1080×1920 / 85秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 36.88 MB。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.43.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep42.html">第42回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>前回は北斎の浮世絵の袖を動かしました。今回は第41回の遊園地デート編に戻り、直接連携の対象を手元から二人の全身に拡張。肩と肘を動かし、腰を支点に相手のほうへ傾く動作を加えました。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>二人の全身をまとめる</td><td>両者の衣装、表情、手足を一つのモデルに配置。指10本に加え、二人の手首、体の傾き、髪と衣装の揺れ、表情を合わせて24項目を制御します。</td></tr>
+    <tr><td>力を計算する</td><td>毎秒120回、指の節と手のひらの接触を計算。負荷に応じて手を持ち上げ、少し遅れて上体が前傾するようにばねの強さと減衰を調整します。</td></tr>
+    <tr><td>腕をつなぐ</td><td>手首の高さから肘の位置を決め、上腕は肩から肘、前腕は肘から手首へつなぎました。姿勢を変えても靴がずれないように脚の変形を分離しました。</td></tr>
+    <tr><td>実機で比較する</td><td>Cubism Editor 5.3 FREEへ380回連続送信。別途5つの姿勢を確認し、強く握った場合と、同じ入力で反応を止めた場合も並べています。</td></tr>
+    <tr><td>本編に反映する</td><td>手首と上体の演技を全身のタイムラインに反映し、表情と声を合わせました。人物900枚に遊園地の夜景と音楽を合成しました。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-43">リポジトリの project-43 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>連続送信の初回応答から最終応答まで（380回）</td><td>12.628秒</td></tr>
+    <tr><td>EditorのAPI応答時間（画面の描画を除く）</td><td>平均2.361ミリ秒</td></tr>
+    <tr><td>日本語解説9本の音声合成</td><td>113.39秒</td></tr>
+    <tr><td>本編の合成・圧縮（連番出力後）</td><td>102.018秒</td></tr>
+    <tr><td>解説の描画、音声ミックス、本編接続</td><td>60.692秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep43-video_f0055.jpg" alt="第43回の検証フレーム"><figcaption>ep43-video_f0055</figcaption></figure>
+    <figure><img src="assets/ep43-video_f0535.jpg" alt="第43回の検証フレーム"><figcaption>ep43-video_f0535</figcaption></figure>
+    <figure><img src="assets/ep43-video_f0557.jpg" alt="第43回の検証フレーム"><figcaption>ep43-video_f0557</figcaption></figure>
+    <figure><img src="assets/ep43-video_f0595.jpg" alt="第43回の検証フレーム"><figcaption>ep43-video_f0595</figcaption></figure>
+    <figure><img src="assets/ep43-video_f0741.jpg" alt="第43回の検証フレーム"><figcaption>ep43-video_f0741</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>連携用モデルでは足を固定し、指は1本につき1軸で近似。歩行や台詞に合わせた口の動きは本編用の別シーンで作っています。</li>
+    <li>握力は相対値です。肘の位置は手首に合わせた近似で、腕の長さを厳密には固定していません。</li>
+    <li>実機への接続はNode.jsで確認。ブラウザーからの実機接続は未検証です。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    澪と律の原画と遊園地はシリーズ既存素材を使用。初期の澪はComfyUIとIllustrious-XL-v0.1、人物原画と背景にはOpenAIの画像生成を使用。台詞・笑い声・日本語解説はIrodori-TTS。音楽と効果音はシリーズ用に制作。第39回の手の原画と第40回の握力シミュレーターをもとに、第41回の直接連携を全身に拡張。解説にLive2D Cubism Editor 5.3の操作画面を使用。 公式の外部連携API一覧と第41回の手元モデルを参照。制作データと出典はproject/README.mdに記載。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>

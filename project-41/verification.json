@@ -1,0 +1,26 @@
+[
+  {
+    "file": "video.mp4",
+    "bytes": 25593108,
+    "seconds": 30,
+    "frames": 900,
+    "codec": [
+      "h264",
+      "aac"
+    ],
+    "specs": "1080×1920 / 30秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 25.59 MB",
+    "sha256": "614bf69ee8669a1408099ae68ff7a039969da3da2f937eac935c1c0e390309de"
+  },
+  {
+    "file": "project/making.mp4",
+    "bytes": 33416769,
+    "seconds": 85,
+    "frames": 2550,
+    "codec": [
+      "h264",
+      "aac"
+    ],
+    "specs": "1080×1920 / 85秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 33.42 MB",
+    "sha256": "a4fec97ce295e4a07f5fa2cef4c316b607930464dbe57ab1208f5131f035c072"
+  }
+]

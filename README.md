@@ -249,3 +249,45 @@
 - 完成動画: [Release v0.37.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.37.0)（1080×1920 / 75秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 41.80 MB）
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep37.html
 - 制作過程: [project-37/](project-37/)
+
+## 第38回　花火のせいにして。遊園地デート編｜手をつなぐまで
+
+- 完成動画: [Release v0.38.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.38.0)（1080×1920 / 79秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 34.46 MB）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep38.html
+- 制作過程: [project-38/](project-38/)
+
+## 第39回　花火のせいにして。遊園地デート編｜指先の返事。
+
+- 完成動画: [Release v0.39.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.39.0)（1080×1920 / 85秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 33.03 MB）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep39.html
+- 制作過程: [project-39/](project-39/)
+
+## 第40回　花火のせいにして。遊園地デート編｜伝わるぬくもり。
+
+- 完成動画: [Release v0.40.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.40.0)（1080×1920 / 85秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 33.64 MB）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep40.html
+- 制作過程: [project-40/](project-40/)
+
+## 第41回　花火のせいにして。遊園地デート編｜手と手の合図。
+
+- 完成動画: [Release v0.41.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.41.0)（1080×1920 / 85秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 33.42 MB）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep41.html
+- 制作過程: [project-41/](project-41/)
+
+## 第42回　かしく、春の袖
+
+- 完成動画: [Release v0.42.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.42.0)（1080×1920、79.375秒、24 fps、H.264＋AAC（48 kHz・ステレオ）、40,659,786バイト）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep42.html
+- 制作過程: [project-42/](project-42/)
+
+## 第43回　花火のせいにして。遊園地デート編｜肩が寄るまで。
+
+- 完成動画: [Release v0.43.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.43.0)（1080×1920 / 85秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 36.88 MB）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep43.html
+- 制作過程: [project-43/](project-43/)
+
+## 第44回　あと１本だけ。
+
+- 完成動画: [Release v0.44.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.44.0)（1080×1920 / 77秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 38.08 MB）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep44.html
+- 制作過程: [project-44/](project-44/)

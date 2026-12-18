@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 44｜あと１本だけ。</title>
+<meta name="description" content="格闘、ドラム、雨の夜、浮世絵。スワイプする指が止まったら、今度は澪の番。
+５本の過去作から、最後が最初につながる22秒のショートを作ります。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第44回　あと１本だけ。</h1>
+  <p class="sub">格闘、ドラム、雨の夜、浮世絵。スワイプする指が止まったら、今度は澪の番。
+５本の過去作から、最後が最初につながる22秒のショートを作ります。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover44.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.44.0/video-ep44.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">1080×1920 / 77秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 38.08 MB。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.44.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep43.html">第43回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>第43回で手を握り返した澪が、今回は見る人のほうへ手を伸ばします。５本の映像を架空のアプリに並べ、操作する側とされる側が入れ替わる瞬間を作りました。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>５本から選ぶ</td><td>第03・14・12・42・43回の本編から、パンチが当たる瞬間やスティックが跳ねるところなどを無音で切り出しました。</td></tr>
+    <tr><td>上下に２本置く</td><td>表示枠の高さ1,696 pxに、間隔26 pxを足します。手前の動画が上がる間、次の動画を下から同じ量だけ引き上げます。</td></tr>
+    <tr><td>画面の勢いを作る</td><td>移動量の最大値を約101.9%に設定。止まる直前に約33 px分戻すと、小さな弾みが付きます。</td></tr>
+    <tr><td>間を詰める</td><td>最初は３秒間隔で送り、最後は0.5秒間隔に。澪が現れたら手袋の指を引っ込め、音楽のキックも抜きます。</td></tr>
+    <tr><td>澪に番を渡す</td><td>第43回で動かした腕を利用して、指先の軌道に光の輪を重ねます。上向きの動作に合わせて、今度は画面の中からスワイプ。</td></tr>
+    <tr><td>１周目と２周目をつなぐ</td><td>小さな画面の中に格闘シーンをもう一度描き、枠ごと拡大。第03回の224コマ目から225コマ目へ連続するよう、終端と冒頭を決めました。フレーム番号は０始まりです。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-44">リポジトリの project-44 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>解説９区間の音声合成</td><td>2分5.43秒</td></tr>
+    <tr><td>本編の描画・書き出し</td><td>1分16.82秒</td></tr>
+    <tr><td>解説の描画・音声合成済み素材のミックス・本編との連結</td><td>46.02秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep44-video_f0019.jpg" alt="第44回の検証フレーム"><figcaption>ep44-video_f0019</figcaption></figure>
+    <figure><img src="assets/ep44-video_f0194.jpg" alt="第44回の検証フレーム"><figcaption>ep44-video_f0194</figcaption></figure>
+    <figure><img src="assets/ep44-video_f0300.jpg" alt="第44回の検証フレーム"><figcaption>ep44-video_f0300</figcaption></figure>
+    <figure><img src="assets/ep44-video_f0572.jpg" alt="第44回の検証フレーム"><figcaption>ep44-video_f0572</figcaption></figure>
+    <figure><img src="assets/ep44-video_f0609.jpg" alt="第44回の検証フレーム"><figcaption>ep44-video_f0609</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>澪の口元は第43回の演技を流用。新しいせりふの一音ずつに合わせた口の作り直しはしていません。</li>
+    <li>後半は最短0.5秒で次の動画に移るため、画面下の短いコメントも一度で読み切れない場合があります。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    映像はシリーズの第03・14・12・42・43回から抜粋。第42回の原画は葛飾北斎（春朗）「四代目岩井半四郎 かしく」。Wikimedia Commons（Public Domain、Musubi.it）を加工。https://commons.wikimedia.org/wiki/File:Kashiku_Iwai_Hanshiro_-_Shunro_%28Hokusai%29.jpg 第43回の人物と背景に画像生成AIを使用。台詞と日本語解説はIrodori-TTS-500M-v3のONNX版。音楽と効果音は新規に合成。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>

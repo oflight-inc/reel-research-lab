@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 40｜花火のせいにして。遊園地デート編｜伝わるぬくもり。</title>
+<meta name="description" content="手を強く握ったら、相手の指や手首はどう動く？　澪と律の手を動かしながら、その場で接触と握りの強さを計算します。
+握力と手首の反力を変えた例を見比べ、55秒からは本編を全編再生します。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第40回　花火のせいにして。遊園地デート編｜伝わるぬくもり。</h1>
+  <p class="sub">手を強く握ったら、相手の指や手首はどう動く？　澪と律の手を動かしながら、その場で接触と握りの強さを計算します。
+握力と手首の反力を変えた例を見比べ、55秒からは本編を全編再生します。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover40.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.40.0/video-ep40.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">1080×1920 / 85秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 33.64 MB。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.40.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep39.html">第39回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>第39回では、指の動きを先に計算して保存しました。今回は手を動かしながら二人の握力、距離、上下のずれを調整できる操作版を制作。接触した指の負荷を相手の手首にも伝え、握られて少し引く動きと、力が抜けて戻る動きを付けました。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>手のパーツを取り出す</td><td>二人のモデルから、つなぐ側の指10本、手のひら2枚、腕時計のメッシュと原画を取り出しました。</td></tr>
+    <tr><td>握力を入力する</td><td>律と澪の強さを別々に入力。指ごとにばねと減衰を変え、曲がり始めの時間をずらします。</td></tr>
+    <tr><td>衝突判定</td><td>1秒を120回に分け、各指の3節と手のひらの接触、摩擦、押し戻しを計算します。</td></tr>
+    <tr><td>手首の反応</td><td>接触時に生じた負荷を平滑化し、相手の手首を引く距離と回転に反映。解説では反力の有無を同じ条件で比較します。</td></tr>
+    <tr><td>記録と仕上げ</td><td>本編用に指定した入力から指と手首の軌道を記録してキーに変換。Cubism Editorから900枚の透過PNGを出力し、遊園地の夜景、字幕、声を重ねました。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-40">リポジトリの project-40 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>本編用の接触計算と待ち時間（474コマ）</td><td>15.79秒</td></tr>
+    <tr><td>1コマの物理計算（描画を除く）</td><td>平均2.06ミリ秒、最大6.23ミリ秒</td></tr>
+    <tr><td>男性ナレーション9本の合成</td><td>112.07秒</td></tr>
+    <tr><td>本編の合成・圧縮（連番出力後）</td><td>99.578秒</td></tr>
+    <tr><td>解説の描画・音声ミックス・本編接続</td><td>57.198秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep40-video_f0055.jpg" alt="第40回の検証フレーム"><figcaption>ep40-video_f0055</figcaption></figure>
+    <figure><img src="assets/ep40-video_f0535.jpg" alt="第40回の検証フレーム"><figcaption>ep40-video_f0535</figcaption></figure>
+    <figure><img src="assets/ep40-video_f0556.jpg" alt="第40回の検証フレーム"><figcaption>ep40-video_f0556</figcaption></figure>
+    <figure><img src="assets/ep40-video_f0581.jpg" alt="第40回の検証フレーム"><figcaption>ep40-video_f0581</figcaption></figure>
+    <figure><img src="assets/ep40-video_f0732.jpg" alt="第40回の検証フレーム"><figcaption>ep40-video_f0732</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>リアルタイム操作は二人の手元に対応。Cubismシーンでは記録した動きを再生します。</li>
+    <li>握力と負荷は作画用の相対値です。簡略化した立体形状と絵の輪郭には差があります。</li>
+    <li>腕と背景は操作版と本編で描画が異なります。端末によって操作版の表示速度も変わります。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    澪と律の原画と遊園地はシリーズ既存素材を使用。初期の澪はComfyUIとIllustrious-XL-v0.1、人物原画と背景にはOpenAIの画像生成を使用。台詞・笑い声・日本語解説はIrodori-TTS。音楽と効果音はシリーズ用に制作。手の原画は第39回から引き継ぎ、物理計算の図と操作用の画面を新たに作成。 Live2D公式チュートリアルと「Beyond Creation」を参考にしました。制作データ、計測条件と各ツールの出典はproject/README.mdに記載。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>

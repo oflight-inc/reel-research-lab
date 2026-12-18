@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 38｜花火のせいにして。遊園地デート編｜手をつなぐまで</title>
+<meta name="description" content="澪が「帰り道も」と言う前後、口はいつ閉じる？　まばたきと口の開閉をスローで追います。
+手を重ねた初稿と握り直した原画を比較し、49秒からは遊園地デート編の本編を全編収録。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第38回　花火のせいにして。遊園地デート編｜手をつなぐまで</h1>
+  <p class="sub">澪が「帰り道も」と言う前後、口はいつ閉じる？　まばたきと口の開閉をスローで追います。
+手を重ねた初稿と握り直した原画を比較し、49秒からは遊園地デート編の本編を全編収録。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover38.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.38.0/video-ep38.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">1080×1920 / 79秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 34.46 MB。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.38.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep37.html">第37回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>第37回ではモデルに顔の傾き、視線、呼吸を設定し、歩行や会話を外部で描画しました。今回は目の開閉、口、頬、髪、手前と奥の腕、脚もモデルに設定。二人を同じCubismシーンに置き、全30秒の人物をEditorから書き出しました。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>まばたき</td><td>開いた目から白目と瞳を縦に縮め、閉じ目の線へ切り替えます。左右の開閉は別のパラメータです。</td></tr>
+    <tr><td>口の開閉</td><td>セリフのモーラごとに口を開く量を変えます。「帰り道も」の「み」の前は3コマ、「も」の前は2コマ、口を閉じます。</td></tr>
+    <tr><td>腕と指</td><td>上腕と前腕を関節に合わせて動かし、袖と手首を追従させます。566フレームからは握った手の原画を両手首の間に置きます。</td></tr>
+    <tr><td>歩行</td><td>靴の着地位置を先に決め、足を上げた量に合わせてひざを前に出します。</td></tr>
+    <tr><td>タイムライン</td><td>スクリプトでキーを作成。Editorで二人の動きと接触を確認し、720×1280の透過PNGを900枚出力します。</td></tr>
+    <tr><td>撮影と音</td><td>観覧車、光、影、字幕を縦1080×1920で合成。セリフとBGMを合わせ、解説には調整前後の比較と編集画面を入れます。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-38">リポジトリの project-38 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>男性ナレーション9本の合成</td><td>105.26秒</td></tr>
+    <tr><td>本編の合成・圧縮（連番出力後）</td><td>101.583秒</td></tr>
+    <tr><td>解説の描画・音声ミックス・本編接続</td><td>37.749秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep38-video_f0055.jpg" alt="第38回の検証フレーム"><figcaption>ep38-video_f0055</figcaption></figure>
+    <figure><img src="assets/ep38-video_f0177.jpg" alt="第38回の検証フレーム"><figcaption>ep38-video_f0177</figcaption></figure>
+    <figure><img src="assets/ep38-video_f0257.jpg" alt="第38回の検証フレーム"><figcaption>ep38-video_f0257</figcaption></figure>
+    <figure><img src="assets/ep38-video_f0584.jpg" alt="第38回の検証フレーム"><figcaption>ep38-video_f0584</figcaption></figure>
+    <figure><img src="assets/ep38-video_f0811.jpg" alt="第38回の検証フレーム"><figcaption>ep38-video_f0811</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>モデルは向き合う構図用です。背中を向ける動きには別の原画が必要です。</li>
+    <li>握った後は両手を一枚の原画として動かすため、個々の指を独立して曲げることはできません。</li>
+    <li>Cubismシーンには人物のみを収録。背景、字幕、音は後工程で加えています。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    澪と律の原画と遊園地はシリーズ既存素材を使用。初期の澪はComfyUIとIllustrious-XL-v0.1、人物原画と背景にはOpenAIの画像生成を使用。台詞・笑い声・日本語解説はIrodori-TTS。音楽と効果音はシリーズ用に制作。新規の握った手は自作のベクター作画。 Live2D公式チュートリアルおよび「Beyond Creation」を参考にしました。制作画面は本作の編集時に記録。制作データと各ツールの出典はproject/README.mdに記載。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>
