@@ -29,6 +29,7 @@
 ## 第02回　品川8,802棟の実データで3Dリールを作り直した
 
 - 完成動画: [Release v0.2.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.2.0)（1080×1920／45秒／30fps／約66MB）
+- YouTube Shorts: https://youtube.com/shorts/mZ88btm3NaQ
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep02.html
 - 制作過程: [project-02/](project-02/) に台本、設定、エンジン、データ取得スクリプト、データ出典（data/SOURCES.md）、検証フレームを収録
 - 建物データは国土交通省 Project PLATEAU（2020年度）を加工して使用。道路・鉄道等は © OpenStreetMap contributors（ODbL 1.0）
