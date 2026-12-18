@@ -1,0 +1,56 @@
+[
+  {
+    "file": "video.mp4",
+    "bytes": 31713145,
+    "sha256": "4e6efdc7daa1005ff7ca8814cbcf1d60df04d955be80f9abe296b71731d3eb66",
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 1080,
+        "height": 1920,
+        "pix_fmt": "yuv420p",
+        "color_space": "bt709",
+        "avg_frame_rate": "30/1",
+        "start_time": "0.000000",
+        "duration": "30.000000",
+        "nb_frames": "900"
+      },
+      {
+        "codec_name": "aac",
+        "sample_rate": "48000",
+        "channels": 2,
+        "avg_frame_rate": "0/0",
+        "start_time": "0.000000",
+        "duration": "30.000000",
+        "nb_frames": "1408"
+      }
+    ]
+  },
+  {
+    "file": "project/making.mp4",
+    "bytes": 44703778,
+    "sha256": "c56579e69390dbc6ac40e364c9bdb4bd02da663026d2b01453bd802b234fe658",
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 1080,
+        "height": 1920,
+        "pix_fmt": "yuv420p",
+        "color_space": "bt709",
+        "avg_frame_rate": "30/1",
+        "start_time": "0.000000",
+        "duration": "60.000000",
+        "nb_frames": "1800"
+      },
+      {
+        "codec_name": "aac",
+        "sample_rate": "48000",
+        "channels": 2,
+        "avg_frame_rate": "0/0",
+        "start_time": "0.000000",
+        "duration": "60.000000",
+        "nb_frames": "2814"
+      }
+    ]
+  }
+]

@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 35｜花火のせいにして。｜遊園地デート編　握り返す、指先の演技</title>
+<meta name="description" content="律が包んだ手を、澪が少し遅れて握り返す。夕暮れの遊園地で交わす、二人の小さな約束。
+指が触れる瞬間をスローで見ながら、衝突判定、握る強さ、視線と前髪の動きを解説します。後半は声付きの短編です。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第35回　花火のせいにして。｜遊園地デート編　握り返す、指先の演技</h1>
+  <p class="sub">律が包んだ手を、澪が少し遅れて握り返す。夕暮れの遊園地で交わす、二人の小さな約束。
+指が触れる瞬間をスローで見ながら、衝突判定、握る強さ、視線と前髪の動きを解説します。後半は声付きの短編です。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover35.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.35.0/video-ep35.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">1080×1920 / 60秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 39.98 MB。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.35.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep34.html">第34回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>第34回の私服、台詞、音楽を引き継ぎ、二人の指の押し合いと摩擦を計算しました。手元のアップを２回に増やし、最初は律、次は澪が先に力を込めます。顔の向きと視線に時間差をつけ、前髪にはCubismPhysicsの２段の振り子を加えました。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>手の演技を２回に分ける</td><td>「いいよ。」で律が手を包み、澪が少し遅れて応えます。「帰り道も。」のあとは澪が先に力を込め、律が握り返します。</td></tr>
+    <tr><td>指を１本ずつ分ける</td><td>片手を手のひらと５本の指に分けます。手元のアップでは、爪の光、関節のしわ、親指が落とす影も描き込みました。</td></tr>
+    <tr><td>指の接触を計算する</td><td>指10本を３区間ずつに分け、それぞれを先の丸い棒で包みます。相手の指との225通りを調べ、重なった指を押し戻します。摩擦を加え、横滑りも抑えました。</td></tr>
+    <tr><td>握り返す間をつくる</td><td>指を曲げる力を二人それぞれに指定し、ばねと減衰を使って毎秒180回、指の位置を求めます。最初の握りでは、強さのピークを律から澪へ６コマずらしました。</td></tr>
+    <tr><td>目から顔へ動きをつなぐ</td><td>澪の視線を二人の手から律の顔へ移し、少し遅れて頭を傾けます。まぶたの内側に瞳を収め、眉、まぶた、口元にも別々の動きをつけました。</td></tr>
+    <tr><td>前髪の揺れを残す</td><td>Live2D Cubism SDK for Webの物理演算で、頭の動きから前髪の根元側と毛先側の揺れを計算します。解説の最後に澪の顔と振り子の動きを並べました。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-35">リポジトリの project-35 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>男性ナレーション６本の初回合成</td><td>56.8秒</td></tr>
+    <tr><td>前髪の説明の再合成</td><td>12.412秒</td></tr>
+    <tr><td>髪・衣装・バッグの計算と保存</td><td>1.174秒</td></tr>
+    <tr><td>指の動き３条件の計算と保存</td><td>1.285秒</td></tr>
+    <tr><td>本編900コマの描画と書き出し</td><td>100.706秒</td></tr>
+    <tr><td>手元の比較用の描画</td><td>20.514秒</td></tr>
+    <tr><td>解説の描画・音声ミックス・本編の結合</td><td>12.894秒</td></tr>
+    <tr><td>音量・同期・口形の検査</td><td>1.197秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep35-video_f0462.jpg" alt="第35回の検証フレーム"><figcaption>ep35-video_f0462</figcaption></figure>
+    <figure><img src="assets/ep35-video_f0545.jpg" alt="第35回の検証フレーム"><figcaption>ep35-video_f0545</figcaption></figure>
+    <figure><img src="assets/ep35-video_f0578.jpg" alt="第35回の検証フレーム"><figcaption>ep35-video_f0578</figcaption></figure>
+    <figure><img src="assets/ep35-video_f0735.jpg" alt="第35回の検証フレーム"><figcaption>ep35-video_f0735</figcaption></figure>
+    <figure><img src="assets/ep35-video_f0850.jpg" alt="第35回の検証フレーム"><figcaption>ep35-video_f0850</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>衝突判定は向かい合う二人の指が対象です。同じ手の指同士や手のひらは判定に含めていません。</li>
+    <li>指の奥行きはこの画角に合わせた近似です。握る強さはアニメーション用の相対値で、実際の握力との対応は未検証です。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    第27回の顔、第33回の浴衣の回想、第34回の遊園地、私服、台詞、音楽と効果音を使用。新規の解説はIrodori-TTS。Live2D公式の短編紹介とチュートリアルを参考に、Cubism Web Framework 5-r.5を使用しました。SDKと音声モデルの配布元・利用条件は制作ノートに記載。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>

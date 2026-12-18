@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 37｜花火のせいにして。遊園地デート編｜目が合う、その少し前。</title>
+<meta name="description" content="澪が手を引く一瞬と、律が少し遅れて返す笑顔。二人の演技を見比べます。
+Cubism Editorで全身モデルを作る手順と、目や手を動かすタイミングを解説。最後に30秒の本編を収録しました。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第37回　花火のせいにして。遊園地デート編｜目が合う、その少し前。</h1>
+  <p class="sub">澪が手を引く一瞬と、律が少し遅れて返す笑顔。二人の演技を見比べます。
+Cubism Editorで全身モデルを作る手順と、目や手を動かすタイミングを解説。最後に30秒の本編を収録しました。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover37.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.37.0/video-ep37.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">1080×1920 / 75秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 41.80 MB。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.37.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep36.html">第36回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>前回の作画タイムラプスから、二人の芝居に戻りました。第35回の手つなぎに、踏み出す前の腰の移動、肩の反動、視線とうなずきの時間差を加えました。今回は二人の全身モデルを実際にCubism Editorで作成し、制作画面と書き出したポーズも映像に取り入れました。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>原画を分ける</td><td>同じ原画から澪30枚、律28枚のレイヤーを切り出し、目、髪、上腕、前腕、指先、靴などの位置をそろえてPSDにします。</td></tr>
+    <tr><td>Cubism Editorに読み込む</td><td>FREE版で一人ずつ開き、表示中のパーツに標準メッシュを張ります。デフォーマの自動生成後に親子関係を点検し、律の後ろ髪は左腕から顔の回転へ移しました。</td></tr>
+    <tr><td>顔と上体を動かす</td><td>二人の角度Ｚに３点、呼吸に２点のキーを打ちます。二人とも両目の瞳を上下させるキーを追加。Editorで作ったポーズをPNGに書き出し、最後のペアチケットに使いました。</td></tr>
+    <tr><td>ひと呼吸おく</td><td>本編では共通の原画を使い、Cubism SDKで動きの値を計算。片足を運ぶ前に腰を移し、澪が手を引くときは手首の返しを４コマ遅らせます。指先が触れたら、互いに押し戻しながら握ります。</td></tr>
+    <tr><td>目元と声を合わせる</td><td>まぶたを閉じる時間を開く時間より短く取り、笑い始める時刻をずらしました。声に合わせて口の開き、幅、丸みを変え、Canvasで作画・合成しました。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-37">リポジトリの project-37 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>ナレーション６区間の合成</td><td>65.46秒</td></tr>
+    <tr><td>Editor解説３区間の追加合成</td><td>37.695秒</td></tr>
+    <tr><td>髪と衣装の計算</td><td>1.173秒</td></tr>
+    <tr><td>指の接触計算</td><td>1.314秒</td></tr>
+    <tr><td>本編900コマの描画と書き出し</td><td>129.865秒</td></tr>
+    <tr><td>解説の描画・音声編集と本編の連結</td><td>38.286秒</td></tr>
+    <tr><td>音声同期と口形の照合</td><td>1.612秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep37-video_f0258.jpg" alt="第37回の検証フレーム"><figcaption>ep37-video_f0258</figcaption></figure>
+    <figure><img src="assets/ep37-video_f0465.jpg" alt="第37回の検証フレーム"><figcaption>ep37-video_f0465</figcaption></figure>
+    <figure><img src="assets/ep37-video_f0578.jpg" alt="第37回の検証フレーム"><figcaption>ep37-video_f0578</figcaption></figure>
+    <figure><img src="assets/ep37-video_f0770.jpg" alt="第37回の検証フレーム"><figcaption>ep37-video_f0770</figcaption></figure>
+    <figure><img src="assets/ep37-video_f0875.jpg" alt="第37回の検証フレーム"><figcaption>ep37-video_f0875</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>二人のモデルはこのカメラから見た横向きのポーズが基準です。正面や背面への大きな振り向きは未対応です。</li>
+    <li>編集モデルで動くのは顔の傾き、呼吸、上下の視線です。まばたき、口パク、歩行、指の接触は別のプログラムで制御しており、モデルを開くだけでは全編を再生できません。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    第27回の顔、第33回の回想、第34回の私服、背景、音楽、台詞、第35回の手の動きを使用。Live2D公式チュートリアルと『Beyond Creation』を参考にしました。Editorの画像は本作の制作画面です。Cubism Web Framework 5-r.5とIrodori-TTSの出典・ライセンスは制作ノートに記載しています。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>

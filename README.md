@@ -207,3 +207,45 @@
 - 完成動画: [Release v0.30.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.30.0)（1080×1920 / 60秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 47.63 MB）
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep30.html
 - 制作過程: [project-30/](project-30/)
+
+## 第31回　花火のせいにして。｜澪と律の全身アニメーション
+
+- 完成動画: [Release v0.31.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.31.0)（1080×1920 / 60秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 44.70 MB）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep31.html
+- 制作過程: [project-31/](project-31/)
+
+## 第32回　花火のせいにして。｜髪と浴衣に、夏の風を
+
+- 完成動画: [Release v0.32.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.32.0)（1080×1920 / 60秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 45.78 MB）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep32.html
+- 制作過程: [project-32/](project-32/)
+
+## 第33回　花火のせいにして。｜澪が律の袖をつまむまで
+
+- 完成動画: [Release v0.33.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.33.0)（1080×1920 / 60秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 45.41 MB）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep33.html
+- 制作過程: [project-33/](project-33/)
+
+## 第34回　花火のせいにして。｜遊園地デート編
+
+- 完成動画: [Release v0.34.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.34.0)（1080×1920 / 60秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 43.94 MB）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep34.html
+- 制作過程: [project-34/](project-34/)
+
+## 第35回　花火のせいにして。｜遊園地デート編　握り返す、指先の演技
+
+- 完成動画: [Release v0.35.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.35.0)（1080×1920 / 60秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 39.98 MB）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep35.html
+- 制作過程: [project-35/](project-35/)
+
+## 第36回　夕暮れのふたりを描く｜遊園地デート編
+
+- 完成動画: [Release v0.36.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.36.0)（1080×1920 / 60秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 31.06 MB）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep36.html
+- 制作過程: [project-36/](project-36/)
+
+## 第37回　花火のせいにして。遊園地デート編｜目が合う、その少し前。
+
+- 完成動画: [Release v0.37.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.37.0)（1080×1920 / 75秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 41.80 MB）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep37.html
+- 制作過程: [project-37/](project-37/)

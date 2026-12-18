@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 36｜夕暮れのふたりを描く｜遊園地デート編</title>
+<meta name="description" content="丸と線だけのラフに、澪と律の表情が浮かび上がります。最後に二人の間で光るのは夕暮れの観覧車。
+前半は作画の６工程を解説し、後半はプログラムで再現した30秒のタイムラプスを収録しました。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第36回　夕暮れのふたりを描く｜遊園地デート編</h1>
+  <p class="sub">丸と線だけのラフに、澪と律の表情が浮かび上がります。最後に二人の間で光るのは夕暮れの観覧車。
+前半は作画の６工程を解説し、後半はプログラムで再現した30秒のタイムラプスを収録しました。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover36.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.36.0/video-ep36.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">1080×1920 / 60秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 31.06 MB。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.36.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep35.html">第35回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>前回の「遠回りしよっか。」の手つなぎを一枚絵に描き起こしました。顔や服を描く線と筆の動きを時間順に並べ、音楽に鉛筆とブラシの音を加えました。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>手をつないだ一瞬を選ぶ</td><td>第35回の793コマ目をもとに、二人の目の開きや口元を変え、顔と手の間に観覧車が収まる構図にしました。</td></tr>
+    <tr><td>ラフを描く</td><td>頭、肩、ひじに丸を置きます。右下がりの線で二人の目をつなぎ、手首の向きは短い線で確かめます。</td></tr>
+    <tr><td>輪郭を清書する</td><td>髪、目元、服、指先を描く順に線の開始・終了を指定。下描きを薄くしながら211本の線を引きます。</td></tr>
+    <tr><td>色を置く</td><td>服や肌を７組に分け、斜めに何度も筆を往復させて色を重ねます。袖の奥に隠れる肌は塗りの対象から除きました。</td></tr>
+    <tr><td>表情を仕上げる</td><td>頬に赤みを差し、白目、瞳、まぶたを重ねます。瞳には観覧車の灯りを映しました。</td></tr>
+    <tr><td>日暮れを描く</td><td>空を紫から橙へ塗り、24台のゴンドラを描いた観覧車を重ねます。最後に時計や空に小さな光を加えます。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-36">リポジトリの project-36 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>男性ナレーション６本の音声合成</td><td>55.11秒</td></tr>
+    <tr><td>本編の筆音と音楽のミックス</td><td>0.35秒</td></tr>
+    <tr><td>本編900コマの描画・書き出し</td><td>38.297秒</td></tr>
+    <tr><td>解説の描画・音声ミックス・本編の結合</td><td>13.851秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep36-video_f0109.jpg" alt="第36回の検証フレーム"><figcaption>ep36-video_f0109</figcaption></figure>
+    <figure><img src="assets/ep36-video_f0195.jpg" alt="第36回の検証フレーム"><figcaption>ep36-video_f0195</figcaption></figure>
+    <figure><img src="assets/ep36-video_f0338.jpg" alt="第36回の検証フレーム"><figcaption>ep36-video_f0338</figcaption></figure>
+    <figure><img src="assets/ep36-video_f0494.jpg" alt="第36回の検証フレーム"><figcaption>ep36-video_f0494</figcaption></figure>
+    <figure><img src="assets/ep36-video_f0893.jpg" alt="第36回の検証フレーム"><figcaption>ep36-video_f0893</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>作画工程はプログラムで演出しており、実際のペン入力や制作にかかった時間は記録していません。</li>
+    <li>線画から下塗りに移る途中で、服の補助線が腕と交差して見える箇所があります。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    第27回の原画、第34回のオリジナル楽曲、第35回の人物データを使用。ナレーションはIrodori-TTS。使用ツールと音声のライセンスは制作ノートに記載。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>

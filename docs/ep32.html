@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 32｜花火のせいにして。｜髪と浴衣に、夏の風を</title>
+<meta name="description" content="告白のとき、二人の間を風が通る。毛先の位置を左右で見比べ、袖や裾が遅れて揺れる様子を追います。
+指を一本ずつ曲げ、浴衣の袖をつまむしぐさも拡大。後半に声付きの全身版を収録。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第32回　花火のせいにして。｜髪と浴衣に、夏の風を</h1>
+  <p class="sub">告白のとき、二人の間を風が通る。毛先の位置を左右で見比べ、袖や裾が遅れて揺れる様子を追います。
+指を一本ずつ曲げ、浴衣の袖をつまむしぐさも拡大。後半に声付きの全身版を収録。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover32.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.32.0/video-ep32.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">1080×1920 / 60秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 45.78 MB。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.32.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep31.html">第31回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>第31回は浴衣の揺れを曲線で指定し、澪が袖をつまむ瞬間に手の絵を切り替えていました。今回は髪と浴衣に風や慣性を加え、伸ばした指が布をつまむまで関節を連続して動かしました。律が告白するときの手の位置も胸元に寄せています。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>風を通す</td><td>第31回の全身の動きに、時間と位置によって変わる横風を加えます。髪や布には重力と動きにブレーキをかける抵抗を設定しました。</td></tr>
+    <tr><td>髪の根元を固定する</td><td>澪と律にそれぞれ８本の毛束を描き、根元を頭に固定します。同じ表情のまま計算の有無を切り替え、毛先の違いを見比べます。</td></tr>
+    <tr><td>袖の揺れを残す</td><td>袖ごとに格子状に点を置き、腕が動いた後も布の部分に慣性が残るようにしました。律の袖の端の動きをグラフにしています。</td></tr>
+    <tr><td>裾を足に追わせる</td><td>帯の下を固定して、歩幅と足の高さから裾の基準形を決めます。風で布が膨らむときは、柄や折り目も一緒に動かします。</td></tr>
+    <tr><td>指を曲げる</td><td>手の絵を切り替えていた部分を、関節ごとの作画に変更。人さし指から小指まで指を曲げ始めるタイミングをずらし、親指で布を挟みます。</td></tr>
+    <tr><td>つまんだ布を引く</td><td>つまんだ位置に手首を合わせ、その点を中心に袖のしわを描きます。袖の動きに合わせて衣擦れの音も重ねました。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-32">リポジトリの project-32 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>髪・袖・裾・帯の計算と保存</td><td>1.351秒</td></tr>
+    <tr><td>解説ナレーション６本の合成</td><td>65.4秒</td></tr>
+    <tr><td>下駄と衣擦れの音の生成・ミックス</td><td>0.505秒</td></tr>
+    <tr><td>本編900コマの描画と書き出し</td><td>117.177秒</td></tr>
+    <tr><td>解説前半の描画、音声ミックス、本編の結合</td><td>17.794秒</td></tr>
+    <tr><td>２本の音量と音声同期の検査</td><td>1.33秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep32-video_f0032.jpg" alt="第32回の検証フレーム"><figcaption>ep32-video_f0032</figcaption></figure>
+    <figure><img src="assets/ep32-video_f0136.jpg" alt="第32回の検証フレーム"><figcaption>ep32-video_f0136</figcaption></figure>
+    <figure><img src="assets/ep32-video_f0490.jpg" alt="第32回の検証フレーム"><figcaption>ep32-video_f0490</figcaption></figure>
+    <figure><img src="assets/ep32-video_f0636.jpg" alt="第32回の検証フレーム"><figcaption>ep32-video_f0636</figcaption></figure>
+    <figure><img src="assets/ep32-video_f0851.jpg" alt="第32回の検証フレーム"><figcaption>ep32-video_f0851</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>物理計算は画面上の２次元に限定しています。布同士や髪と肩の奥行き方向の衝突は計算していません。</li>
+    <li>指の動きと布のつまみ方は作画で調整しました。摩擦や握力に基づく接触のシミュレーションは行っていません。</li>
+    <li>全身の画面では指先が小さく映るため、解説の20秒から拡大して見せています。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    第27回の原画と音楽、第30回の声と口形、第31回の橋の背景と全身の作画を使用。髪・浴衣のシミュレーション、手指の動きと衣擦れの音は今回制作。Irodori-TTS-500M-v3とLive2D Cubism Web Framework 5-r.5の参照先は制作ノートに記載しています。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>

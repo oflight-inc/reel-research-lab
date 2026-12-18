@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 33｜花火のせいにして。｜澪が律の袖をつまむまで</title>
+<meta name="description" content="澪が律の袖をつまんで、ほんの少し引く。指を同じだけ動かして、つまむ力で布の滑り方がどう変わるかを見比べます。
+二人の袖が触れたときの処理と、指先から広がるしわを解説。後半は声付きの全身アニメです。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第33回　花火のせいにして。｜澪が律の袖をつまむまで</h1>
+  <p class="sub">澪が律の袖をつまんで、ほんの少し引く。指を同じだけ動かして、つまむ力で布の滑り方がどう変わるかを見比べます。
+二人の袖が触れたときの処理と、指先から広がるしわを解説。後半は声付きの全身アニメです。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover33.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.33.0/video-ep33.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">1080×1920 / 60秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 45.41 MB。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.33.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep32.html">第32回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>第32回は、指に合わせて袖のしわを描いていました。今回は、つまむ力と摩擦から布がついてくる距離を計算し、布の動きに合わせてしわを描きました。向かい合う袖の縁には衝突判定を追加し、澪が力をゆるめて小さく引き直すところまで描いています。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>手を伸ばす</td><td>澪が律に近づくとき、まず人さし指を曲げ、中指、薬指、小指を少しずつ遅らせます。親指は人さし指の腹に向けて閉じます。</td></tr>
+    <tr><td>挟む力を求める</td><td>指の腹と布をばねで表し、布の厚みをどれだけ押し込んだかで力を決めます。指が触れる前は力をゼロにしています。</td></tr>
+    <tr><td>布を滑らせる</td><td>指に布がついていくために必要な力と、摩擦で伝わる力を比べます。軽くつまんだ場合と本編で指を同じだけ動かし、布の目印を追いました。</td></tr>
+    <tr><td>袖同士の接触を調べる</td><td>向かい合う袖の縁を線分でたどります。隙間が足りない部分を左右に押し戻し、周りの点にも補正を分けて輪郭を整えます。</td></tr>
+    <tr><td>しわを描く</td><td>律の袖に11×13点の格子を置き、中央の点から周囲に引っ張りを伝えます。布の点の位置から折り目とその影を描きます。</td></tr>
+    <tr><td>少しゆるめる</td><td>律の「最初から。」に合わせて一度袖を引き、指をゆるめてから小さく引き直します。最後まで袖を離さず、笑い声に衣擦れを重ねます。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-33">リポジトリの project-33 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>髪・袖・裾・帯の計算と保存</td><td>1.381秒</td></tr>
+    <tr><td>指の力・布の変形・袖の衝突の計算と保存（２条件）</td><td>0.583秒</td></tr>
+    <tr><td>解説ナレーション６本の合成</td><td>67.25秒</td></tr>
+    <tr><td>下駄と衣擦れの音の生成・ミックス</td><td>0.547秒</td></tr>
+    <tr><td>本編900コマの描画と書き出し</td><td>129.325秒</td></tr>
+    <tr><td>手元の拡大・比較用コマの描画</td><td>37.013秒</td></tr>
+    <tr><td>解説前半の描画、音声ミックス、本編の結合</td><td>16.621秒</td></tr>
+    <tr><td>２本の音量と音声同期の検査</td><td>1.431秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep33-video_f0032.jpg" alt="第33回の検証フレーム"><figcaption>ep33-video_f0032</figcaption></figure>
+    <figure><img src="assets/ep33-video_f0634.jpg" alt="第33回の検証フレーム"><figcaption>ep33-video_f0634</figcaption></figure>
+    <figure><img src="assets/ep33-video_f0780.jpg" alt="第33回の検証フレーム"><figcaption>ep33-video_f0780</figcaption></figure>
+    <figure><img src="assets/ep33-video_f0802.jpg" alt="第33回の検証フレーム"><figcaption>ep33-video_f0802</figcaption></figure>
+    <figure><img src="assets/ep33-video_f0851.jpg" alt="第33回の検証フレーム"><figcaption>ep33-video_f0851</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>挟む力と布の硬さは演出用の設定です。人の握力や浴衣の生地を実測した値ではありません。</li>
+    <li>衝突判定は最後の６秒間、向かい合う袖の縁に限っています。浴衣全体や奥行き方向の接触は未対応です。</li>
+    <li>全身の構図では指先が小さく映るため、解説では同じ動きを手元に寄って描き直しています。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    第27・30〜32回の自作素材を継承。今回の指の力、摩擦、袖同士の接触としわは独自の2D計算と作画。Irodori-TTS-500M-v3、Live2D Cubism Web Framework 5-r.5の参照先と音声合成のクレジットは制作ノートに記載しています。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>
