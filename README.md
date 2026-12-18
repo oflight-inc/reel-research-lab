@@ -153,3 +153,15 @@
 - 完成動画: [Release v0.21.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.21.0)（1080×1920 / 60秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 21.11 MB）
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep21.html
 - 制作過程: [project-21/](project-21/)
+
+## 第22回　『零時投票』の３人を全身で演じさせる｜Blenderで作る踏み込みと指さし
+
+- 完成動画: [Release v0.22.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.22.0)（1080×1920 / 60秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 24.72 MB）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep22.html
+- 制作過程: [project-22/](project-22/)
+
+## 第23回　振り向いたあと、髪はどう揺れる？ Blenderで『零時投票』の髪と衣装を動かす
+
+- 完成動画: [Release v0.23.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.23.0)（1080×1920 / 60秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 25.51 MB）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep23.html
+- 制作過程: [project-23/](project-23/)

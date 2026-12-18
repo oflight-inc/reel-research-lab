@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 22｜『零時投票』の３人を全身で演じさせる｜Blenderで作る踏み込みと指さし</title>
+<meta name="description" content="足を踏み出し、相手に指を突きつける。その一歩はどこから始まる？
+『零時投票』の３人を全身モデルにして、腰と膝、手首の動きを追いました。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第22回　『零時投票』の３人を全身で演じさせる｜Blenderで作る踏み込みと指さし</h1>
+  <p class="sub">足を踏み出し、相手に指を突きつける。その一歩はどこから始まる？
+『零時投票』の３人を全身モデルにして、腰と膝、手首の動きを追いました。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover22.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.22.0/video-ep22.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">1080×1920 / 60秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 24.72 MB。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.22.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep21.html">第21回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>第21回で投票台の上にいた３人を、靴先まで映る床のリングに立たせました。レンは相手を指さし、ユイは身を引き、ガクは拳を構えます。同じ警告を受けたときの性格の違いを、体の向きと踏み出す足で表現しました。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>全身を組む</td><td>肩から先の腕、指のある手袋、腰、膝、靴を作り、足元まで見えるように投票台を床のリングに替える。</td></tr>
+    <tr><td>骨格を入れる</td><td>１人につき15本のボーンを配置。肩から肘、手首へとつなぎ、手袋の指は別に曲げられるようにする。</td></tr>
+    <tr><td>軸足に乗る</td><td>レンの右足を固定し、腰を右足に寄せる。左の靴を床から浮かせて、相手に向かって踏み込ませる。</td></tr>
+    <tr><td>膝で受け止める</td><td>脚の長さと足首の位置から膝の曲がりを計算する。靴底を床に合わせ、着地後の数コマで腰をさらに落とす。</td></tr>
+    <tr><td>腕を伸ばす</td><td>腰と肩を先にひねり、肘を伸ばしてから人差し指を見せる。横から映した手首の軌跡を確認する。</td></tr>
+    <tr><td>反応を描き分ける</td><td>ユイは後ろへ踏んで両手を上げる。ガクは足を開き、顔の前に拳を引きつけてから一気に突き出す。</td></tr>
+    <tr><td>足音と編集</td><td>着地するコマにかかとの音を置く。少し遅れて靴底の音を重ね、３人のカットにそれぞれの色の集中線を加える。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-22">リポジトリの project-22 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>Blenderでのシーン構築と保存</td><td>19.529秒</td></tr>
+    <tr><td>足元の検査と手順用の70枚を描画</td><td>36.026秒</td></tr>
+    <tr><td>本編用の825枚を描画</td><td>374.421秒</td></tr>
+    <tr><td>足首の傾きを抑えた177枚の再描画</td><td>100.497秒</td></tr>
+    <tr><td>姿勢の補間を修正した261枚の再描画</td><td>113.894秒</td></tr>
+    <tr><td>手順編の新規ナレーション7本</td><td>73.062秒</td></tr>
+    <tr><td>作曲・効果音・音声ミックス</td><td>9.828秒</td></tr>
+    <tr><td>本編の映像合成と圧縮</td><td>60.420秒</td></tr>
+    <tr><td>手順編の映像合成と圧縮</td><td>59.103秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep22-video_f0116_ensemble.jpg" alt="第22回の検証フレーム"><figcaption>ep22-video_f0116_ensemble</figcaption></figure>
+    <figure><img src="assets/ep22-video_f0185_point.jpg" alt="第22回の検証フレーム"><figcaption>ep22-video_f0185_point</figcaption></figure>
+    <figure><img src="assets/ep22-video_f0232_recoil.jpg" alt="第22回の検証フレーム"><figcaption>ep22-video_f0232_recoil</figcaption></figure>
+    <figure><img src="assets/ep22-video_f0283_guard.jpg" alt="第22回の検証フレーム"><figcaption>ep22-video_f0283_guard</figcaption></figure>
+    <figure><img src="assets/ep22-video_f0673_vote.jpg" alt="第22回の検証フレーム"><figcaption>ep22-video_f0673_vote</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>衣装や手足は部品ごとにボーンへ固定しています。大きく曲げた肘や膝には、装甲の継ぎ目が出ます。</li>
+    <li>足運びはこの短編の演技に合わせたものです。自由に歩かせるための操作用リグや、衣装の布シミュレーションは含みません。</li>
+    <li>本編の監視記録の分割画面、字幕、集中線、題字、音声はレンダリング後に合成しています。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    シリーズのオリジナル作品です。第20回の脚本と本編の語り、音楽の主題、第21回の顔、髪、首輪を引き継ぎました。冒頭で第21回の胸像と今回の全身モデルを比較しています。 35秒からは本編の監視記録です。本物の首輪は１秒ごとに残り時間が減ります。偽物をつけているのは、ゲームを仕掛けた犯人だけ。３人を見比べて、誰に投票するか決めてください。投票は劇中の演出です。後半に結末を含みます。 日本語ナレーションはAI音声のIrodori-TTS（男性声B）です。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>
