@@ -165,3 +165,45 @@
 - 完成動画: [Release v0.23.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.23.0)（1080×1920 / 60秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 25.51 MB）
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep23.html
 - 制作過程: [project-23/](project-23/)
+
+## 第24回　腕を組むと袖はどうなる？ Blenderで『零時投票』の布同士の衝突を試す
+
+- 完成動画: [Release v0.24.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.24.0)（1080×1920 / 60秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 23.66 MB）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep24.html
+- 制作過程: [project-24/](project-24/)
+
+## 第25回　雨のち、ふたり。｜駅のホームで交わす、30秒の恋愛アニメ
+
+- 完成動画: [Release v0.25.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.25.0)（1080×1920 / 60秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 33.53 MB）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep25.html
+- 制作過程: [project-25/](project-25/)
+
+## 第26回　雨のち、ふたり。｜駅の告白をBlenderで3Dアニメに
+
+- 完成動画: [Release v0.26.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.26.0)（1080×1920 / 60秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 31.34 MB）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep26.html
+- 制作過程: [project-26/](project-26/)
+
+## 第27回　花火のせいにして。｜一枚の絵から始まる、夏祭りの恋
+
+- 完成動画: [Release v0.27.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.27.0)（1080×1920 / 60秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 37.40 MB）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep27.html
+- 制作過程: [project-27/](project-27/)
+
+## 第28回　花火のせいにして。｜Blenderで二人の視線と指先を動かす
+
+- 完成動画: [Release v0.28.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.28.0)（1080×1920 / 60秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 34.61 MB）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep28.html
+- 制作過程: [project-28/](project-28/)
+
+## 第29回　花火のせいにして。｜澪と律の目線と口元を動かす
+
+- 完成動画: [Release v0.29.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.29.0)（1080×1920 / 60秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 47.61 MB）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep29.html
+- 制作過程: [project-29/](project-29/)
+
+## 第30回　花火のせいにして。｜澪と律の声に合わせて唇を動かす
+
+- 完成動画: [Release v0.30.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.30.0)（1080×1920 / 60秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 47.63 MB）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep30.html
+- 制作過程: [project-30/](project-30/)

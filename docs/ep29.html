@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 29｜花火のせいにして。｜澪と律の目線と口元を動かす</title>
+<meta name="description" content="花火にかき消されたはずの告白。律が聞き返す直前のまばたきに、澪は気づいただろうか。
+６枚の原画から瞳とまぶたを切り分け、視線の時間差や「好きだよ」の４つの口の形で二人の会話を描きます。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第29回　花火のせいにして。｜澪と律の目線と口元を動かす</h1>
+  <p class="sub">花火にかき消されたはずの告白。律が聞き返す直前のまばたきに、澪は気づいただろうか。
+６枚の原画から瞳とまぶたを切り分け、視線の時間差や「好きだよ」の４つの口の形で二人の会話を描きます。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover29.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.29.0/video-ep29.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">1080×1920 / 60秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 47.61 MB。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.29.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep28.html">第28回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>第28回はBlenderで立体の二人を作りました。今回は第27回の絵に戻り、瞳の光や髪の線を保ちながら、澪の５秒試作を律と全編に広げました。告白の瞬間には、打ち上げ花火に澪の口元を重ねました。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>原画を６場面に整理</td><td>人物の寄りと二人が並ぶ絵を分け、各場面の目と口に合わせて輪郭を決めます。</td></tr>
+    <tr><td>まばたき</td><td>白目の上下をまぶたで挟み、白目の形に合わせて瞳を見せます。閉じたときに見える肌を補いました。</td></tr>
+    <tr><td>視線と顔の向き</td><td>澪は先に瞳を左に移し、そのあと顔を律に向けます。Live2D CubismMotionで計算した動きを独自の2D描画に渡します。</td></tr>
+    <tr><td>返事の間</td><td>律が相手に気づき、目を見開いてからまばたきをする一連の動きを作ります。</td></tr>
+    <tr><td>口の形</td><td>律の「す・き・だ・よ」を、開き、横幅、口角、丸みの組み合わせで描きます。</td></tr>
+    <tr><td>二人の笑顔</td><td>律の口角が上がったあと、澪の唇が大きく開きます。手が浴衣を引く動きと、うちわの揺れも重ねます。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-29">リポジトリの project-29 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>大玉と水面のアニメーション</td><td>1.474秒</td></tr>
+    <tr><td>本編900フレームの描画と書き出し</td><td>81.587秒</td></tr>
+    <tr><td>Irodoriの読み上げ６本の合成</td><td>66.33秒</td></tr>
+    <tr><td>解説前半の描画、音声ミックス、本編との結合</td><td>14.738秒</td></tr>
+    <tr><td>解説の２パス圧縮と検査</td><td>38.262秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep29-video_f0142.jpg" alt="第29回の検証フレーム"><figcaption>ep29-video_f0142</figcaption></figure>
+    <figure><img src="assets/ep29-video_f0315.jpg" alt="第29回の検証フレーム"><figcaption>ep29-video_f0315</figcaption></figure>
+    <figure><img src="assets/ep29-video_f0369.jpg" alt="第29回の検証フレーム"><figcaption>ep29-video_f0369</figcaption></figure>
+    <figure><img src="assets/ep29-video_f0490.jpg" alt="第29回の検証フレーム"><figcaption>ep29-video_f0490</figcaption></figure>
+    <figure><img src="assets/ep29-video_f0877.jpg" alt="第29回の検証フレーム"><figcaption>ep29-video_f0877</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>原画ごとに髪の束や襟の形が少し変わります。</li>
+    <li>手や袖の動きは原画の範囲で付けています。指を一本ずつ曲げる動きは含みません。</li>
+    <li>台詞は字幕と口の動きで伝えます。登場人物の音声に合わせたリップシンクは行っていません。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    第27回の原画６枚と自作の音楽・効果音を再使用。澪の原画はComfyUIとIllustrious-XL-v0.1、残り５枚はOpenAIの画像生成。Live2D Cubism Web Framework 5-r.5 のモーション読取機能を利用。SDK本体と音声モデルは同梱せず、出典と利用条件へのリンクを制作ノートに記載。解説はIrodori-TTS 男性声B。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>

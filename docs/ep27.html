@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 27｜花火のせいにして。｜一枚の絵から始まる、夏祭りの恋</title>
+<meta name="description" content="花火が上がったら、幼なじみに「好き」と言う。聞こえなければ、きっと今のまま。
+青緑の髪の女性を描いた一枚から相手役を作り、二人の視線と花火の音で夏祭りの恋を描きます。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第27回　花火のせいにして。｜一枚の絵から始まる、夏祭りの恋</h1>
+  <p class="sub">花火が上がったら、幼なじみに「好き」と言う。聞こえなければ、きっと今のまま。
+青緑の髪の女性を描いた一枚から相手役を作り、二人の視線と花火の音で夏祭りの恋を描きます。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover27.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.27.0/video-ep27.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">1080×1920 / 60秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 37.40 MB。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.27.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep26.html">第26回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>第26回ではBlenderで人物を動かしました。今回は一枚のイラストから作った６枚の原画を、画面分割とカメラの移動でつなぎます。花火は３次元の粒子で描き、光と音のずれを告白のタイミングに使いました。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>原画から物語を考える</td><td>青緑のボブとピンクの浴衣を手がかりに、夏祭りの橋を舞台に決める。冒頭と告白の返事を聞いた直後に同じ絵を使う。</td></tr>
+    <tr><td>男性を描く</td><td>細い輪郭線、前髪の細かな束、瞳の光と頬の色をそろえる。藍色の浴衣と琥珀色の目を選び、彼女と向かい合う向きにする。</td></tr>
+    <tr><td>交互に映す</td><td>画面左を見つめる澪と右を向く律を切り返す。「なんでもない！」の直前に斜めの境界を引いて、二人の目元を同時に見せる。</td></tr>
+    <tr><td>花火を描く</td><td>球の表面へ向けて火花を放つ。重力と空気抵抗で軌道を曲げ、奥行きに合わせて投影する。川に映る光は水面の揺れで崩す。</td></tr>
+    <tr><td>音を遅らせる</td><td>最初の大玉は本編290コマ目に開く。11コマ後の301コマ目に破裂音を置き、反響と小さな火花の音を重ねる。</td></tr>
+    <tr><td>一言を置く</td><td>音楽を引き、破裂音が鳴る直前から「……好き。」の字幕を出す。一呼吸置いて、彼の表情に切り替える。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-27">リポジトリの project-27 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>解説６区間の音声合成</td><td>65.973秒</td></tr>
+    <tr><td>音楽・効果音の制作とミックス</td><td>9.998秒</td></tr>
+    <tr><td>本編900コマの合成・圧縮</td><td>46.250秒</td></tr>
+    <tr><td>手順編1,800コマの合成・圧縮</td><td>46.155秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep27-video_f0040_mio.jpg" alt="第27回の検証フレーム"><figcaption>ep27-video_f0040_mio</figcaption></figure>
+    <figure><img src="assets/ep27-video_f0132_bridge.jpg" alt="第27回の検証フレーム"><figcaption>ep27-video_f0132_bridge</figcaption></figure>
+    <figure><img src="assets/ep27-video_f0321_summer.jpg" alt="第27回の検証フレーム"><figcaption>ep27-video_f0321_summer</figcaption></figure>
+    <figure><img src="assets/ep27-video_f0395_ritsu.jpg" alt="第27回の検証フレーム"><figcaption>ep27-video_f0395_ritsu</figcaption></figure>
+    <figure><img src="assets/ep27-video_f0849_promise.jpg" alt="第27回の検証フレーム"><figcaption>ep27-video_f0849_promise</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>人物の演技は６枚の静止画の切り替えで表現しています。口や髪はコマごとには動きません。</li>
+    <li>原画ごとに前髪の束や襟元の形に差が残ります。</li>
+    <li>音の遅れと花火の位置は物語に合わせた演出で、実際の打ち上げ場所を再現したものではありません。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    主人公の原画はComfyUIとIllustrious-XL-v0.1による生成画像。男性と追加場面の原画にはOpenAIの画像生成を使用しました。物語、音楽、効果音、川と夜空の花火CGは本作のために制作しました。本編に声の出演はなく、解説のみ日本語のAI音声（Irodori-TTS 男性声B）を使っています。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>

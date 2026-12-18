@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 26｜雨のち、ふたり。｜駅の告白をBlenderで3Dアニメに</title>
+<meta name="description" content="雨上がりの駅。向かいのホームにいる彼から、電車が来る直前に告白された。
+第25回と同じ二人をBlenderで立体化。顔の輪郭、影、通過する電車を別の角度から見比べます。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第26回　雨のち、ふたり。｜駅の告白をBlenderで3Dアニメに</h1>
+  <p class="sub">雨上がりの駅。向かいのホームにいる彼から、電車が来る直前に告白された。
+第25回と同じ二人をBlenderで立体化。顔の輪郭、影、通過する電車を別の角度から見比べます。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover26.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.26.0/video-ep26.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">1080×1920 / 60秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 31.34 MB。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.26.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep25.html">第25回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>第25回の物語、台詞、音楽を引き継ぎ、2Dで描いた二人をBlenderで立体化しました。正面に回り込むカメラと、手を振る動作を追加。駅と車両を同じシーンに組み、解説では屋根を外して電車が通る位置を見せます。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>二人を立体にする</td><td>第25回の横顔を参考に、まぶた、髪、耳飾りを分けて作る。彼女の青緑の瞳と２本のヘアピン、赤いマフラーを残す。</td></tr>
+    <tr><td>輪郭を見る</td><td>顔の頂点をカメラに投影し、鼻先とあごの線を重ねる。正面から横へ回り込むときのシルエットを確認する。</td></tr>
+    <tr><td>セル調の影を作る</td><td>肌の明暗が切り替わる境目を色の段差で作る。同じポーズで滑らかな陰影と比較する。</td></tr>
+    <tr><td>通過風を表現する</td><td>シェイプキーで髪とマフラーを動かす。電車を非表示にして、根元と先端で動く幅を見比べる。</td></tr>
+    <tr><td>列車を走らせる</td><td>二つのホームに人物を置き、間を３両の列車が通過するようにキーを打つ。俯瞰用に駅の屋根を隠す。</td></tr>
+    <tr><td>表情を追う</td><td>まぶたと唇のタイミングを調整する。カメラの位置と焦点距離を変え、二人の横顔で締めくくる。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-26">リポジトリの project-26 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>夕景の描画</td><td>0.800秒</td></tr>
+    <tr><td>Blenderのシーン構築と保存</td><td>2.078秒</td></tr>
+    <tr><td>本編用の3D描画（634枚）</td><td>287.932秒</td></tr>
+    <tr><td>解説用の別カメラと陰影の描画</td><td>50.170秒</td></tr>
+    <tr><td>解説６区間の音声合成</td><td>57.855秒</td></tr>
+    <tr><td>音楽・効果音の制作とミックス</td><td>9.325秒</td></tr>
+    <tr><td>本編900コマの合成・圧縮</td><td>64.294秒</td></tr>
+    <tr><td>手順編1,800コマの合成・圧縮</td><td>35.832秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep26-video_f0038_look.jpg" alt="第26回の検証フレーム"><figcaption>ep26-video_f0038_look</figcaption></figure>
+    <figure><img src="assets/ep26-video_f0120_platform.jpg" alt="第26回の検証フレーム"><figcaption>ep26-video_f0120_platform</figcaption></figure>
+    <figure><img src="assets/ep26-video_f0270_call.jpg" alt="第26回の検証フレーム"><figcaption>ep26-video_f0270_call</figcaption></figure>
+    <figure><img src="assets/ep26-video_f0430_scarf.jpg" alt="第26回の検証フレーム"><figcaption>ep26-video_f0430_scarf</figcaption></figure>
+    <figure><img src="assets/ep26-video_f0862_sunset.jpg" alt="第26回の検証フレーム"><figcaption>ep26-video_f0862_sunset</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>髪とマフラーの風はシェイプキーによる演出です。風圧や毛束同士の接触は計算していません。</li>
+    <li>最後の二人が向かい合うカットは、タイトル専用の配置です。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    物語、人物、駅、電車、音楽、効果音はシリーズのオリジナル。比較用の2D画像は第25回『雨のち、ふたり。』から。駅と路線は架空です。本編に声の出演はなく、解説のみ日本語のAI音声（Irodori-TTS 男性声B）を使っています。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>

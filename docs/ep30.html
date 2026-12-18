@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 30｜花火のせいにして。｜澪と律の声に合わせて唇を動かす</title>
+<meta name="description" content="「好きだよ。」の「す」は小さく丸く、「だ」は縦に大きく。澪と律の声を合成し、４音の口の形を見比べます。
+心の声、花火に重なる告白、笑い声までを描いた30秒の短編を後半に収録。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第30回　花火のせいにして。｜澪と律の声に合わせて唇を動かす</h1>
+  <p class="sub">「好きだよ。」の「す」は小さく丸く、「だ」は縦に大きく。澪と律の声を合成し、４音の口の形を見比べます。
+心の声、花火に重なる告白、笑い声までを描いた30秒の短編を後半に収録。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover30.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.30.0/video-ep30.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">1080×1920 / 60秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 47.63 MB。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.30.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep29.html">第29回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>第29回の澪と律には字幕で会話をさせました。今回は別々の合成音声を用意し、声の強さと各音の位置を使って口元を描き直しました。澪の心の声では口を閉じ、最後には二人の笑い声を入れました。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>声を選ぶ</td><td>12通りの合成音声を聴き比べ、澪と律の二人にそれぞれ別の声を選びました。解説の声はシリーズ共通の男性声Bです。</td></tr>
+    <tr><td>心の声を分ける</td><td>冒頭の３行を独立した音声トラックにします。瞳や頬は動かし、唇は閉じたままにします。</td></tr>
+    <tr><td>口を開く量を決める</td><td>台詞の音量を１コマずつ測り、聞き取った音の区切りと組み合わせます。息と笑いも別々に調整します。</td></tr>
+    <tr><td>母音で形を変える</td><td>律の「好きだよ」は口を丸める、横に引く、縦に開く、すぼめるの順。澪の「なんでもない！」の「も」の直前では一度唇を閉じます。</td></tr>
+    <tr><td>会話を確認する</td><td>５秒の実演で、二人の声と口の動きを等速で見比べます。</td></tr>
+    <tr><td>花火と声を混ぜる</td><td>澪の「好き。」を聞き取れるように、打ち上げ音の響きと音楽を台詞のタイミングに合わせて下げます。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-30">リポジトリの project-30 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>大玉と水面のアニメーション</td><td>2.323秒</td></tr>
+    <tr><td>本編900フレームの描画と書き出し</td><td>76.833秒</td></tr>
+    <tr><td>澪の初回９テイクの音声合成</td><td>42.026秒</td></tr>
+    <tr><td>律の初回７テイクの音声合成</td><td>27.656秒</td></tr>
+    <tr><td>再収録８テイクの音声合成</td><td>30.953秒</td></tr>
+    <tr><td>追加６テイクの音声合成</td><td>23.938秒</td></tr>
+    <tr><td>本編音声のミックス</td><td>2.639秒</td></tr>
+    <tr><td>Irodoriの解説ナレーション５本の合成</td><td>47.75秒</td></tr>
+    <tr><td>解説前半の描画、音声ミックス、本編との結合</td><td>12.297秒</td></tr>
+    <tr><td>解説の２パス圧縮と検査</td><td>38.82秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep30-video_f0319.jpg" alt="第30回の検証フレーム"><figcaption>ep30-video_f0319</figcaption></figure>
+    <figure><img src="assets/ep30-video_f0414.jpg" alt="第30回の検証フレーム"><figcaption>ep30-video_f0414</figcaption></figure>
+    <figure><img src="assets/ep30-video_f0467.jpg" alt="第30回の検証フレーム"><figcaption>ep30-video_f0467</figcaption></figure>
+    <figure><img src="assets/ep30-video_f0632.jpg" alt="第30回の検証フレーム"><figcaption>ep30-video_f0632</figcaption></figure>
+    <figure><img src="assets/ep30-video_f0842.jpg" alt="第30回の検証フレーム"><figcaption>ep30-video_f0842</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>合成した声の抑揚や、短い台詞の息づかいには人工的に聞こえる箇所があります。</li>
+    <li>音の区切りはこの録音に合わせて手で設定しています。声を差し替えた場合は区切りの調整が必要です。</li>
+    <li>唇を平面で描くため、横顔での舌や歯の奥行きは簡略化しています。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    原画６枚と音楽・効果音は第27回、表情の描画は第29回を引き継ぎました。澪の原画はComfyUIとIllustrious-XL-v0.1、ほか５枚はOpenAIの画像生成です。本編と解説のAI音声はIrodori-TTS-500M-v3。Live2D Cubism Web Framework 5-r.5のCubismMotionを使用。SDK本体と音声モデルは含めず、制作ノートに参照先を記載しました。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>
