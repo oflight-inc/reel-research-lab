@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 10｜REDLINE　雨夜の追撃</title>
+<meta name="description" content="ヘッドライトが濡れた高架を照らし、赤と黒の２台が水しぶきを上げて並びます。
+路面の下から撮った反射用の映像や、タイヤが水を跳ね上げる瞬間を見ながら、雨の夜の作り方を紹介します。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第10回　REDLINE　雨夜の追撃</h1>
+  <p class="sub">ヘッドライトが濡れた高架を照らし、赤と黒の２台が水しぶきを上げて並びます。
+路面の下から撮った反射用の映像や、タイヤが水を跳ね上げる瞬間を見ながら、雨の夜の作り方を紹介します。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover10.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.10.0/video-ep10.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">1080×1920 / 56.8秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.10.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep09.html">第09回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>第09回の赤と黒の車とドリフト計算を引き継ぎ、雨を想定して摩擦係数を1.0から0.78に設定しました。今回のモデルでは赤が黒に並ぶ時刻が11.2秒から12.7秒に変化。新しいカメラ配置で路面の映り込みと水しぶきを追いました。摩擦係数は演出用の仮定です。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>夜の高架を照らす</td><td>外側に青、内側にオレンジの光を配置。車体には細かい水滴の凹凸を加えました。</td></tr>
+    <tr><td>映り込みを撮る</td><td>通常のカメラと同じ距離だけ路面の下にカメラを移し、道路の表面を隠します。車や街灯を540×960で450コマ描画し、上下を反転して縦にぼかしました。</td></tr>
+    <tr><td>水たまりを作る</td><td>大きなムラで濡れ具合を、小さな凹凸で反射像の揺らぎを作ります。水がたまる部分では像を強め、ざらつく場所では像を崩しました。</td></tr>
+    <tr><td>水の粒を動かす</td><td>各車輪の接地点付近から粒を飛ばし、重力と空気抵抗で位置を更新します。赤い車の右後輪に寄るカットでは巻き上がる粒を追加しました。</td></tr>
+    <tr><td>細かな霧を残す</td><td>過去のタイヤ位置に合計112枚の半透明の板を配置。時間とともに広げて薄くし、後輪付近にはテールランプの赤を加えました。</td></tr>
+    <tr><td>雨筋と音を重ねる</td><td>雨粒の位置を前後のコマのカメラで画面に投影して短い線で描きます。左右に広がる雨音に、タイヤが水を切る音と走行音を重ねました。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-10">リポジトリの project-10 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>反射用450コマを描画</td><td>129.406秒</td></tr>
+    <tr><td>反射用画像の上下反転・ぼかし</td><td>31.545秒</td></tr>
+    <tr><td>Blender EEVEEで走行450コマを描画</td><td>368.126秒</td></tr>
+    <tr><td>カット前後18コマを再描画</td><td>15.473秒</td></tr>
+    <tr><td>横から追う45コマの反射を撮り直し</td><td>17.704秒</td></tr>
+    <tr><td>撮り直した45コマの反射画像を加工</td><td>2.713秒</td></tr>
+    <tr><td>横から追う45コマを再描画</td><td>46.991秒</td></tr>
+    <tr><td>撮り直し区間の両端２コマを再描画</td><td>1.703秒</td></tr>
+    <tr><td>解説10区間の音声合成</td><td>120.07秒</td></tr>
+    <tr><td>２本の音楽・雨音・効果音・整音</td><td>5.053秒</td></tr>
+    <tr><td>本編504コマの水滴合成・色調整・題字・映像圧縮</td><td>63.015秒</td></tr>
+    <tr><td>解説1,704コマの図解合成・映像圧縮</td><td>30.337秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep10-video_f0013_night.jpg" alt="第10回の検証フレーム"><figcaption>ep10-video_f0013_night</figcaption></figure>
+    <figure><img src="assets/ep10-video_f0061_splash.jpg" alt="第10回の検証フレーム"><figcaption>ep10-video_f0061_splash</figcaption></figure>
+    <figure><img src="assets/ep10-video_f0112_mist.jpg" alt="第10回の検証フレーム"><figcaption>ep10-video_f0112_mist</figcaption></figure>
+    <figure><img src="assets/ep10-video_f0273_drift.jpg" alt="第10回の検証フレーム"><figcaption>ep10-video_f0273_drift</figcaption></figure>
+    <figure><img src="assets/ep10-video_f0367_pass.jpg" alt="第10回の検証フレーム"><figcaption>ep10-video_f0367_pass</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>水しぶきは粒と半透明の板で表現しました。タイヤ溝の中の水の流れや、水膜でタイヤが浮く現象は解いていません。</li>
+    <li>反射用の映像と霧は本編のカメラに合わせて作成しました。視点や車の動きを変えたら再生成が必要です。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    Blenderによるオリジナルの３Ｄ映像。冒頭の比較には第09回の本編を使用。走行音はPexelsのJaxon Matthew WillisとErik Mcleanの録音を加工しました。音楽、雨音、水切り音は独自に合成。解説の音声はAratakoのIrodori-TTS-500M-v3（noguchisのONNX版）を使用しています。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 11｜REDLINE　水を裂く</title>
+<meta name="description" content="水たまりにタイヤが入った瞬間を12倍スローで追います。
+同じ右後輪で水深を半分にしたら、どのくらいの水が高く跳ねるのか。粒の位置を数えて比べます。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第11回　REDLINE　水を裂く</h1>
+  <p class="sub">水たまりにタイヤが入った瞬間を12倍スローで追います。
+同じ右後輪で水深を半分にしたら、どのくらいの水が高く跳ねるのか。粒の位置を数えて比べます。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover11.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.11.0/video-ep11.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">1080×1920 / 56.8秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.11.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep10.html">第10回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>第10回ではタイヤ付近から粒を飛ばしました。今回は路面の11か所に水を置き、回転する車輪が水を押し分ける過程を3次元で計算。右後輪と側面の2カットをBlenderで撮り直し、空中にある粒の割合に合わせて水切り音を変えました。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>水たまりを配置</td><td>赤い車の右後輪のカットでは、9.5 mm間隔で4層に並べた93,597個の粒を使いました。水際ほど層を薄くしています。</td></tr>
+    <tr><td>車輪を通す</td><td>前回の走行データを使い、タイヤの位置、向き、回転を水の計算に渡します。車輪と車体の底に当たった粒を押し戻します。</td></tr>
+    <tr><td>密度を補正</td><td>Rustで粒子法の一種、PBFを実装しました。右後輪のカットでは毎秒1,440ステップ、各ステップで6回、粒が集まりすぎたところを補正します。</td></tr>
+    <tr><td>スローで撮影</td><td>Blenderで右後輪を360 fps相当、側面を180 fps相当で描画。30 fpsで再生すると、12倍と6倍のスローになります。</td></tr>
+    <tr><td>水面を描く</td><td>カメラに近い粒の奥行きを使って水面の向きを求め、光の反射と背景の歪みを表現。雨や細かな霧を重ねます。</td></tr>
+    <tr><td>水深を変えて比べる</td><td>同じ時刻に高さ8 cmを超えた粒を全粒子から数えました。今回の計算では水深設定19 mmで9,074粒、38 mmで32,640粒でした。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-11">リポジトリの project-11 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>右後輪の流体計算・38 mm</td><td>113.485秒</td></tr>
+    <tr><td>右後輪の流体計算・19 mm</td><td>45.571秒</td></tr>
+    <tr><td>側面から追う場面の流体計算</td><td>91.486秒</td></tr>
+    <tr><td>スロー2カットの設定と反射168コマの描画</td><td>52.13秒</td></tr>
+    <tr><td>スロー用の反射画像を加工</td><td>11.279秒</td></tr>
+    <tr><td>Blenderでスロー用の168コマを描画</td><td>149.9秒</td></tr>
+    <tr><td>解説10区間の音声合成</td><td>107.854秒</td></tr>
+    <tr><td>2本の音楽・効果音と整音</td><td>5.395秒</td></tr>
+    <tr><td>本編504コマの合成・映像圧縮</td><td>71.623秒</td></tr>
+    <tr><td>解説1,704コマの合成・映像圧縮</td><td>31.41秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep11-video_f0018_night.jpg" alt="第11回の検証フレーム"><figcaption>ep11-video_f0018_night</figcaption></figure>
+    <figure><img src="assets/ep11-video_f0084_plume.jpg" alt="第11回の検証フレーム"><figcaption>ep11-video_f0084_plume</figcaption></figure>
+    <figure><img src="assets/ep11-video_f0195_black.jpg" alt="第11回の検証フレーム"><figcaption>ep11-video_f0195_black</figcaption></figure>
+    <figure><img src="assets/ep11-video_f0293_broadside.jpg" alt="第11回の検証フレーム"><figcaption>ep11-video_f0293_broadside</figcaption></figure>
+    <figure><img src="assets/ep11-video_f0384_pass.jpg" alt="第11回の検証フレーム"><figcaption>ep11-video_f0384_pass</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>各水たまりを独立に計算しました。タイヤは溝のない円柱で近似し、水が車体の動きに与える影響は含めていません。</li>
+    <li>細かな霧や雨筋、路面の映り込みは別工程で合成しています。水深を変えた比較はこのモデルと時刻での結果です。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    第10回の自作CGと走行データを使用。液体の計算法はMacklinとMüllerの論文「Position Based Fluids」を参考にしました。走行音はPexelsのJaxon Matthew WillisとErik Mcleanの録音を加工。音楽、雨音、水切り音は独自に合成しました。解説の音声はAratakoのIrodori-TTS-500M-v3（noguchisのONNX版）です。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>

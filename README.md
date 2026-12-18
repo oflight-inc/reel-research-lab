@@ -75,3 +75,33 @@
 - 完成動画: [Release v0.8.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.8.0)（1080×1920 / 46.4秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep08.html
 - 制作過程: [project-08/](project-08/)
+
+## 第09回　REDLINE　横滑りの物理
+
+- 完成動画: [Release v0.9.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.9.0)（1080×1920 / 56.8秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep09.html
+- 制作過程: [project-09/](project-09/)
+
+## 第10回　REDLINE　雨夜の追撃
+
+- 完成動画: [Release v0.10.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.10.0)（1080×1920 / 56.8秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep10.html
+- 制作過程: [project-10/](project-10/)
+
+## 第11回　REDLINE　水を裂く
+
+- 完成動画: [Release v0.11.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.11.0)（1080×1920 / 56.8秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep11.html
+- 制作過程: [project-11/](project-11/)
+
+## 第12回　REDLINE　水の反撃
+
+- 完成動画: [Release v0.12.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.12.0)（1080×1920 / 56.8秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep12.html
+- 制作過程: [project-12/](project-12/)
+
+## 第13回　架空のゆずソーダ「ゆずぱち」の15秒CM
+
+- 完成動画: [Release v0.13.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.13.0)（1080×1920 / 60.0秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 34.83 MB）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep13.html
+- 制作過程: [project-13/](project-13/)

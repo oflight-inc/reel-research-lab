@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 09｜REDLINE　横滑りの物理</title>
+<meta name="description" content="月夜の高架で赤い車が黒い車の内側に飛び込み、白煙を引きながら並びます。
+前輪を逆に切る動きを寄りで見たあと、後輪のトルクを変えた２通りの走りを真上から比べます。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第09回　REDLINE　横滑りの物理</h1>
+  <p class="sub">月夜の高架で赤い車が黒い車の内側に飛び込み、白煙を引きながら並びます。
+前輪を逆に切る動きを寄りで見たあと、後輪のトルクを変えた２通りの走りを真上から比べます。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover09.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.9.0/video-ep09.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">1080×1920 / 56.8秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.9.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep08.html">第08回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>第08回では車体の位置と向きを演出に合わせて指定しました。今回は、目標の走行ラインと横滑り角に近づくように操舵と後輪トルクを調整し、タイヤの力から毎秒240回、車の運動を計算しました。赤い車を内側に配置すると、走行開始から11.2秒でコース中心から見た角度が黒い車に追いつきました。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>左カーブに２台を置く</td><td>中心線の半径が76 mのコースに、黒い車は外側、赤い車は内側に配置します。開始時点で赤は中心線に沿った換算で9.2 m後ろです。</td></tr>
+    <tr><td>タイヤの力を計算する</td><td>前輪と後輪を１本ずつで表すモデルをPythonで組み、後輪の回転速度も計算します。後輪の駆動力と横方向の力を合わせた大きさには、接地荷重と摩擦係数から決まる上限を設けました。</td></tr>
+    <tr><td>逆に切る前輪と車体を分ける</td><td>操舵角を前輪の軸に、タイヤの回転角を各ホイールに記録。車体は加速度に少し遅れて傾くようにして、旋回中の姿勢を作ります。</td></tr>
+    <tr><td>白煙とタイヤ痕を残す</td><td>過去の後輪位置に煙の板を置き、滑りで失う動力に応じて透明度と路面に残す線の太さを変えます。合成したタイヤ音の強さにも同じ値を使いました。</td></tr>
+    <tr><td>同じ車で２通り試す</td><td>９秒から10秒の間だけ後輪のトルク指令を通常の15％にして再計算。10秒時点の車体と進行方向の角度差は、本編が26.7度、変更時が16.0度でした。</td></tr>
+    <tr><td>Blenderで動きを記録する</td><td>計算８回ごとに１コマの位置と向きをキーフレームに記録。10カットをEEVEEで描画し、解説には車体のメッシュと同じコマの座標を重ねました。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-09">リポジトリの project-09 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>Blender EEVEEで走行450コマを描画</td><td>311.791秒</td></tr>
+    <tr><td>カット前後18コマを再描画</td><td>12.995秒</td></tr>
+    <tr><td>解説の最初の９区間を音声合成</td><td>108.652秒</td></tr>
+    <tr><td>キーフレーム解説１区間を音声合成</td><td>11.078秒</td></tr>
+    <tr><td>２本の音楽・効果音・整音</td><td>3.862秒</td></tr>
+    <tr><td>本編504コマの色調整・題字・映像圧縮</td><td>32.378秒</td></tr>
+    <tr><td>解説1,704コマの図解合成・映像圧縮</td><td>30.126秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep09-video_f0026_pursuit.jpg" alt="第09回の検証フレーム"><figcaption>ep09-video_f0026_pursuit</figcaption></figure>
+    <figure><img src="assets/ep09-video_f0132_countersteer.jpg" alt="第09回の検証フレーム"><figcaption>ep09-video_f0132_countersteer</figcaption></figure>
+    <figure><img src="assets/ep09-video_f0169_drift.jpg" alt="第09回の検証フレーム"><figcaption>ep09-video_f0169_drift</figcaption></figure>
+    <figure><img src="assets/ep09-video_f0298_overhead.jpg" alt="第09回の検証フレーム"><figcaption>ep09-video_f0298_overhead</figcaption></figure>
+    <figure><img src="assets/ep09-video_f0352_pass.jpg" alt="第09回の検証フレーム"><figcaption>ep09-video_f0352_pass</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>左右のタイヤを車軸ごとにまとめた簡易計算です。左右別の荷重や路面の凹凸は扱っていません。実車データとの照合もしていません。</li>
+    <li>煙はカメラに向けた半透明の板で表現しています。カメラを変える場合は板の向きも更新する必要があります。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    本編と比較に使った第08回の映像はBlenderで制作した架空の３Ｄアニメーション。走行音はPexelsのJaxon Matthew Willis、Erik Mcleanの録音を加工。音楽と補助のタイヤ音は独自に合成しました。解説のAI音声はAratakoのIrodori-TTS-500M-v3（noguchisのONNX版）を使っています。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>
