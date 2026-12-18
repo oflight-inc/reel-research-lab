@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 05｜墨が立ち上がる　「風」を3D書道にする</title>
+<meta name="description" content="和紙に書いた「風」の九画を立体にし、漆のような光沢をつけます。
+金の線が文字の上を通る瞬間にカメラを下げ、奥行きと影の動きを見せます。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第05回　墨が立ち上がる　「風」を3D書道にする</h1>
+  <p class="sub">和紙に書いた「風」の九画を立体にし、漆のような光沢をつけます。
+金の線が文字の上を通る瞬間にカメラを下げ、奥行きと影の動きを見せます。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover05.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.5.0/video-ep05.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">1080×1920 / 51秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.5.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep04.html">第04回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>第04回では毛筋とかすれに注目しました。今回は同じ筆跡を立体のカーブに変換し、直方体のように細長い光源と、床から浮かせた金の線を加えました。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>筆跡</td><td>前回の九画を構成する65個の制御点と、点の間を補間した座標を取り出す。Godotで順番を図示する。</td></tr>
+    <tr><td>立体化</td><td>BlenderのPythonで九本のカーブを作り、筆の太さを各点の半径に反映する。</td></tr>
+    <tr><td>運筆</td><td>カーブの終点をコマごとに進め、先端に同じ半径の球を重ねる。</td></tr>
+    <tr><td>光沢</td><td>濃い藍色の表面に細長いライトを映し込み、反射を動かす。</td></tr>
+    <tr><td>風</td><td>金の線は高さを変えてうねらせる。低い位置から影を見せ、最後に真上近くへ戻る。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-05">リポジトリの project-05 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>Blender初回描画・360コマ</td><td>579.015秒</td></tr>
+    <tr><td>筆先の修正後に再描画・255コマ</td><td>366.611秒</td></tr>
+    <tr><td>Godotで図解300コマを生成</td><td>13.828秒</td></tr>
+    <tr><td>解説9区間の音声合成</td><td>114.624秒</td></tr>
+    <tr><td>2本の音楽と効果音・整音</td><td>7.600秒</td></tr>
+    <tr><td>本編の映像圧縮</td><td>12.267秒</td></tr>
+    <tr><td>解説の合成と映像圧縮</td><td>52.934秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep05-video_f0018_first.jpg" alt="第05回の検証フレーム"><figcaption>ep05-video_f0018_first</figcaption></figure>
+    <figure><img src="assets/ep05-video_f0132_inner.jpg" alt="第05回の検証フレーム"><figcaption>ep05-video_f0132_inner</figcaption></figure>
+    <figure><img src="assets/ep05-video_f0201_ink.jpg" alt="第05回の検証フレーム"><figcaption>ep05-video_f0201_ink</figcaption></figure>
+    <figure><img src="assets/ep05-video_f0280_profile.jpg" alt="第05回の検証フレーム"><figcaption>ep05-video_f0280_profile</figcaption></figure>
+    <figure><img src="assets/ep05-video_f0354_gold.jpg" alt="第05回の検証フレーム"><figcaption>ep05-video_f0354_gold</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>丸い断面を使ったため、前回の払いに見えた細い毛筋は立体版では省略しています。</li>
+    <li>金の線が細くなる部分は、正面から見ると床との距離を判断しにくくなります。斜めからのカットで影を見せました。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    第04回「墨から吹く風」の自作筆跡と本編からの静止画、同回の立体化試作を使用。立体、音楽、効果音は本シリーズで制作。解説の図にはGodotを使用。AI音声はAratakoのIrodori-TTS-500M-v3（noguchisによるONNX版）です。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>

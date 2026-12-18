@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 06｜一閃　百人を相手にした侍の勝利</title>
+<meta name="description" content="百人に囲まれた一人の侍が、抜刀の一閃で勝負を決めます。
+五つの輪に人を配置し、歩き出しと剣が弾かれる時刻をずらして、衝撃が外へ広がる様子を描きました。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第06回　一閃　百人を相手にした侍の勝利</h1>
+  <p class="sub">百人に囲まれた一人の侍が、抜刀の一閃で勝負を決めます。
+五つの輪に人を配置し、歩き出しと剣が弾かれる時刻をずらして、衝撃が外へ広がる様子を描きました。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover06.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.6.0/video-ep06.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">1080×1920 / 46秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.6.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep05.html">第05回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>前回は一文字の奥行きをBlenderで表現しました。今回は2Dの人物を百人分動かし、立ち位置と動き出す時刻を一人ずつ管理しました。抜刀はAsepriteで15コマの編集用素材にしました。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>包囲</td><td>侍を中心に五つの輪を描き、内側から10、14、20、25、31人を置く。</td></tr>
+    <tr><td>群衆</td><td>足を運ぶ周期と開始時刻に少しずつ差をつける。俯瞰では奥にいる人から描画する。</td></tr>
+    <tr><td>主役</td><td>三日月の前立てと赤い布を目印に、侍を追えるようにする。</td></tr>
+    <tr><td>抜刀</td><td>柄を握る手と刀身を連動させる。光を弧状に描き、剣の音を重ねる。</td></tr>
+    <tr><td>時間差</td><td>内側の輪から外側へ、剣が離れる時刻を約13コマずつずらす。離れた剣は回転しながら落ちる。</td></tr>
+    <tr><td>確認</td><td>重複のない百人の識別番号と、剣を手放した時刻、着地の完了を確認する。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-06">リポジトリの project-06 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>解説8区間の音声合成</td><td>100.103秒</td></tr>
+    <tr><td>2本の音楽と効果音・整音</td><td>8.141秒</td></tr>
+    <tr><td>本編420コマの描画と映像圧縮</td><td>22.663秒</td></tr>
+    <tr><td>解説1380コマの描画と映像圧縮</td><td>65.302秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep06-video_f0022_samurai.jpg" alt="第06回の検証フレーム"><figcaption>ep06-video_f0022_samurai</figcaption></figure>
+    <figure><img src="assets/ep06-video_f0093_100.jpg" alt="第06回の検証フレーム"><figcaption>ep06-video_f0093_100</figcaption></figure>
+    <figure><img src="assets/ep06-video_f0217_slash.jpg" alt="第06回の検証フレーム"><figcaption>ep06-video_f0217_slash</figcaption></figure>
+    <figure><img src="assets/ep06-video_f0262_wave.jpg" alt="第06回の検証フレーム"><figcaption>ep06-video_f0262_wave</figcaption></figure>
+    <figure><img src="assets/ep06-video_f0394_victory.jpg" alt="第06回の検証フレーム"><figcaption>ep06-video_f0394_victory</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>俯瞰と正面はそれぞれの構図に合わせて配置を変えています。カメラを連続的に回り込ませるには、位置関係を共通にする必要があります。</li>
+    <li>密集する奥の列は、正面から見ると一人ずつ見分けにくいため、俯瞰で人数と動きが分かるようにしました。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    登場人物、夕景、旗、武器、動き、音楽、効果音は本作用に制作したフィクションです。解説の抜刀素材はAsepriteで編集用ファイルに変換。AI音声はAratakoのIrodori-TTS-500M-v3（noguchisによるONNX版）です。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>

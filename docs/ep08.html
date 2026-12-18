@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 08｜REDLINE　赤い追撃 3D</title>
+<meta name="description" content="夕暮れの高架で、赤と黒の２台が白煙を上げながら並びます。
+前回の実写と見比べながら、車体の作り方、前輪の切り方、煙の仕組み、カメラの高さを解説します。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第08回　REDLINE　赤い追撃 3D</h1>
+  <p class="sub">夕暮れの高架で、赤と黒の２台が白煙を上げながら並びます。
+前回の実写と見比べながら、車体の作り方、前輪の切り方、煙の仕組み、カメラの高さを解説します。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover08.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.8.0/video-ep08.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">1080×1920 / 46.4秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.8.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep07.html">第07回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>前回の空撮と地上の寄りには別の車両を使いました。今回は全９カットを同じ２台の３Ｄモデルで撮影。両車の動きをひとつの時間軸に記録して、路面すれすれの寄りからコースの俯瞰へ視点を切り替えました。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>車体の形を作る</td><td>１断面に15点を置き、前後に167断面を並べます。ホイールの上では輪郭を持ち上げて、タイヤを収めるアーチを作りました。</td></tr>
+    <tr><td>２台を見分ける</td><td>黒に金色のラインと01、赤に白いラインと08を配置。夕日を背にしたカットでは丸いテールランプを見せます。</td></tr>
+    <tr><td>追走を組む</td><td>中心線の半径が76 mの円形コースに、内側の黒と外側の赤を配置。中心線に沿った前後差を変え、赤が並ぶ瞬間を２度作ります。</td></tr>
+    <tr><td>ドリフトを演出する</td><td>移動距離をタイヤ半径0.36 mで割り、回転角をラジアンで求めます。車体を内側に向け、前輪を相対的に外へ切りました。</td></tr>
+    <tr><td>煙を出す</td><td>左右の後輪に各11枚、２台で44枚の透過板を用意。過去の車の位置を使って板を後ろに残し、大きさと透明度を変えます。</td></tr>
+    <tr><td>カメラを下げる</td><td>８カット目は２台の中間を追いながらカメラを約６ mから約1.4 mまで下げます。カットをまたぐ残像は前後のコマを再描画して抑えました。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-08">リポジトリの project-08 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>Blender EEVEEで走行432コマを描画</td><td>262.086秒</td></tr>
+    <tr><td>カット前後16コマを再描画</td><td>10.59秒</td></tr>
+    <tr><td>解説８区間の音声合成</td><td>90.558秒</td></tr>
+    <tr><td>２作品の音楽・効果音・整音</td><td>4.005秒</td></tr>
+    <tr><td>本編492コマの色調整・題字・映像圧縮</td><td>31.224秒</td></tr>
+    <tr><td>解説1,392コマの図解合成・映像圧縮</td><td>35.646秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep08-video_f0024_carbon.jpg" alt="第08回の検証フレーム"><figcaption>ep08-video_f0024_carbon</figcaption></figure>
+    <figure><img src="assets/ep08-video_f0062_follow.jpg" alt="第08回の検証フレーム"><figcaption>ep08-video_f0062_follow</figcaption></figure>
+    <figure><img src="assets/ep08-video_f0135_top.jpg" alt="第08回の検証フレーム"><figcaption>ep08-video_f0135_top</figcaption></figure>
+    <figure><img src="assets/ep08-video_f0261_sunset.jpg" alt="第08回の検証フレーム"><figcaption>ep08-video_f0261_sunset</figcaption></figure>
+    <figure><img src="assets/ep08-video_f0357_drift.jpg" alt="第08回の検証フレーム"><figcaption>ep08-video_f0357_drift</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>ドリフトは位置と向きを指定したアニメーションです。タイヤの滑りや荷重移動は物理計算していません。</li>
+    <li>煙は撮影カメラに向けた平面で表現しています。別の視点で編集する際は板の向きも調整が必要です。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    車体、高架コース、街並み、煙はBlenderとPythonで制作した架空の３Ｄ映像です。解説の実写比較はIvan Chumak、車の音はJaxon Matthew WillisとErik Mcleanの素材（Pexels）。音楽は本作用に合成。日本語ナレーションはAratakoのIrodori-TTS-500M-v3（noguchisによるONNX版）です。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>

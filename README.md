@@ -50,3 +50,27 @@
 - 完成動画: [Release v0.4.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.4.0)（1080×1920 / 46秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep04.html
 - 制作過程: [project-04/](project-04/)
+
+## 第05回　墨が立ち上がる　「風」を3D書道にする
+
+- 完成動画: [Release v0.5.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.5.0)（1080×1920 / 51秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep05.html
+- 制作過程: [project-05/](project-05/)
+
+## 第06回　一閃　百人を相手にした侍の勝利
+
+- 完成動画: [Release v0.6.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.6.0)（1080×1920 / 46秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep06.html
+- 制作過程: [project-06/](project-06/)
+
+## 第07回　REDLINE　赤い追撃
+
+- 完成動画: [Release v0.7.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.7.0)（1080×1920 / 46.4秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep07.html
+- 制作過程: [project-07/](project-07/)
+
+## 第08回　REDLINE　赤い追撃 3D
+
+- 完成動画: [Release v0.8.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.8.0)（1080×1920 / 46.4秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep08.html
+- 制作過程: [project-08/](project-08/)

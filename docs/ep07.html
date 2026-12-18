@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 07｜REDLINE　赤い追撃</title>
+<meta name="description" content="白煙の中で赤と黒の２台が並ぶ。４本の実写から、17.6秒の追跡シーンを作りました。
+空撮を縦長に切り出す位置、並走の瞬間の再生速度、エンジン音を入れるタイミングを比べます。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第07回　REDLINE　赤い追撃</h1>
+  <p class="sub">白煙の中で赤と黒の２台が並ぶ。４本の実写から、17.6秒の追跡シーンを作りました。
+空撮を縦長に切り出す位置、並走の瞬間の再生速度、エンジン音を入れるタイミングを比べます。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover07.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.7.0/video-ep07.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">1080×1920 / 46.4秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.7.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep06.html">第06回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>前回の侍では百人の位置をプログラムで決めました。今回は撮影済みの２台に合わせて縦長の枠を動かし、車間が詰まる瞬間に再生速度を落としました。解説には同じ空撮での比較、速度のグラフ、効果音の波形を入れました。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>素材選び</td><td>走行の位置関係が分かる空撮を軸に、黒い車、赤い車、回転計の映像を加えます。</td></tr>
+    <tr><td>縦画面での追跡</td><td>２台の間を見ながら切り出し枠の中心を指定し、指定した点の間を曲線でつなぎます。解説では同じ150コマを使い、中央固定と左右に動かした場合を見比べます。</td></tr>
+    <tr><td>並走を強調</td><td>毎秒60コマの空撮を30コマの動画に編集します。２台が並ぶ部分では元映像の１コマを出力の１コマに割り当てて半速にします。</td></tr>
+    <tr><td>カットと色調整</td><td>タイヤ、回転計、空撮を短くつなぎます。路面を青寄りに調整し、赤い車が白煙に紛れにくい色に仕上げます。</td></tr>
+    <tr><td>音の先行</td><td>空撮に戻るのは本編12.4秒。そこにつながるエンジン音を12.2秒から重ねます。150 BPMのオリジナル曲に、実写素材の走行音と合成した風切り音を合わせました。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-07">リポジトリの project-07 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>ナレーション８区間の初回合成</td><td>84.25秒</td></tr>
+    <tr><td>「空撮」を含む１区間の再合成</td><td>11.128秒</td></tr>
+    <tr><td>２作品の音楽・効果音・整音</td><td>3.284秒</td></tr>
+    <tr><td>本編528コマの合成と映像圧縮</td><td>39.029秒</td></tr>
+    <tr><td>解説1,392コマの合成と映像圧縮</td><td>40.55秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep07-video_f0008_rpm.jpg" alt="第07回の検証フレーム"><figcaption>ep07-video_f0008_rpm</figcaption></figure>
+    <figure><img src="assets/ep07-video_f0071_drift.jpg" alt="第07回の検証フレーム"><figcaption>ep07-video_f0071_drift</figcaption></figure>
+    <figure><img src="assets/ep07-video_f0105_tyre.jpg" alt="第07回の検証フレーム"><figcaption>ep07-video_f0105_tyre</figcaption></figure>
+    <figure><img src="assets/ep07-video_f0228_chase.jpg" alt="第07回の検証フレーム"><figcaption>ep07-video_f0228_chase</figcaption></figure>
+    <figure><img src="assets/ep07-video_f0439_parallel.jpg" alt="第07回の検証フレーム"><figcaption>ep07-video_f0439_parallel</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>空撮と地上のカットは別の車両で、塗装やステッカーの細部が異なります。</li>
+    <li>空撮は横1920×縦1080。縦長に切り取って拡大するため、寄った場面で車体の細部がやや甘くなります。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    実写はPexelsのIvan Chumak、Jaxon Matthew Willis、Erik Mcleanによる４本。別の車両や走行音を組み合わせたフィクションです。音楽は本作用に合成。解説の日本語音声にはAratakoのIrodori-TTS-500M-v3（noguchisによるONNX版）を使用しました。 素材の配布元と使用箇所は制作資料に記載しています。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>
