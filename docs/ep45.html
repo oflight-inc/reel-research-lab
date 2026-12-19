@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 45｜夜ふかし合唱団</title>
+<meta name="description" content="流れ星に起こされた１匹の猫。歌い始めると、向かいの屋根からも声が返ってきます。
+Riveで３匹の耳・目・口を動かし、38音の掛け合いと合唱を作りました。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第45回　夜ふかし合唱団</h1>
+  <p class="sub">流れ星に起こされた１匹の猫。歌い始めると、向かいの屋根からも声が返ってきます。
+Riveで３匹の耳・目・口を動かし、38音の掛け合いと合唱を作りました。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover45.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.45.0/video-ep45.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">1080×1920 / 76秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 31.20 MB。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.45.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep44.html">第44回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>前回はスワイプに合わせて５本の映像を切り替えました。今回はRiveで１匹ずつ表情を切り替え、楽譜の時刻を使って３匹の声とポーズを合わせました。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>猫を描く</td><td>耳・目・口・前足などを別のパーツに分け、ムギ、ミカン、ソラを３つの .riv に書き出す。</td></tr>
+    <tr><td>表情を切り替える</td><td>眠る、聞く、歌う、びっくりの４状態を用意。入力で状態を切り替え、耳を先に動かしてから目を開ける。</td></tr>
+    <tr><td>楽譜を共有する</td><td>Pythonで作った音符表を音声合成とRiveの両方で使う。歌い出しの１フレーム前にSingを送る。</td></tr>
+    <tr><td>背景と編集</td><td>Riveの描画を屋根や月の絵と合成。52秒の解説に24秒の本編をつなぐ。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-45">リポジトリの project-45 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>本編の初回書き出し</td><td>21.98秒</td></tr>
+    <tr><td>解説部分の描画と映像書き出し</td><td>35.70秒</td></tr>
+    <tr><td>解説と本編の初回連結・再圧縮</td><td>20.14秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep45-f000_title.jpg" alt="第45回の検証フレーム"><figcaption>ep45-f000_title</figcaption></figure>
+    <figure><img src="assets/ep45-f072_solo.jpg" alt="第45回の検証フレーム"><figcaption>ep45-f072_solo</figcaption></figure>
+    <figure><img src="assets/ep45-f421_chorus.jpg" alt="第45回の検証フレーム"><figcaption>ep45-f421_chorus</figcaption></figure>
+    <figure><img src="assets/ep45-f481_moon.jpg" alt="第45回の検証フレーム"><figcaption>ep45-f481_moon</figcaption></figure>
+    <figure><img src="assets/ep45-f510_quiet.jpg" alt="第45回の検証フレーム"><figcaption>ep45-f510_quiet</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>音符ごとに口を開閉する方式で、母音別の口形やマイク入力への反応は含みません。</li>
+    <li>猫はRiveの実行用データです。修正は同梱の生成コードから行います。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    猫と背景、音楽、効果音はオリジナル。Riveの公開形式と公式Webランタイムを使用。解説の声はIrodori-TTS-500M-v3 男性声B。出典と再現手順はproject/README.mdに記載。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>

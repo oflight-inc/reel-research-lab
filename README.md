@@ -292,3 +292,9 @@
 - 完成動画: [Release v0.44.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.44.0)（1080×1920 / 77秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 38.08 MB）
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep44.html
 - 制作過程: [project-44/](project-44/)
+
+## 第45回　夜ふかし合唱団
+
+- 完成動画: [Release v0.45.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.45.0)（1080×1920 / 76秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 31.20 MB）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep45.html
+- 制作過程: [project-45/](project-45/)
