@@ -43,6 +43,7 @@
 ## 第03回　残り体力1からの大逆転をドット絵で作る
 
 - 完成動画: [Release v0.3.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.3.0)（1080×1920 / 56秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- YouTube Shorts: https://youtube.com/shorts/9ZaxkAVxDAQ
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep03.html
 - 制作過程: [project-03/](project-03/)
 
