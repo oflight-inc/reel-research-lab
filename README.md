@@ -50,6 +50,7 @@
 ## 第04回　墨から吹く風　書道アニメの作り方
 
 - 完成動画: [Release v0.4.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.4.0)（1080×1920 / 46秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- YouTube Shorts: https://youtube.com/shorts/j10lAEG4ZMY
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep04.html
 - 制作過程: [project-04/](project-04/)
 
