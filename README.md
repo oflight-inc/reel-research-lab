@@ -299,3 +299,9 @@
 - 完成動画: [Release v0.45.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.45.0)（1080×1920 / 76秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 31.20 MB）
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep45.html
 - 制作過程: [project-45/](project-45/)
+
+## 第46回　雪の音を、聴きにゆく。温泉宿「澄ノ瀬」の冬CM
+
+- 完成動画: [Release v0.46.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.46.0)（1080×1920 / 67秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 39.27 MB）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep46.html
+- 制作過程: [project-46/](project-46/)

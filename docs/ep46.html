@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 46｜雪の音を、聴きにゆく。温泉宿「澄ノ瀬」の冬CM</title>
+<meta name="description" content="雪見の露天風呂に、湯気と水の揺らぎを加える。
+架空の温泉宿「澄ノ瀬」の20秒CMを、4枚の絵と自作の音で仕上げました。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第46回　雪の音を、聴きにゆく。温泉宿「澄ノ瀬」の冬CM</h1>
+  <p class="sub">雪見の露天風呂に、湯気と水の揺らぎを加える。
+架空の温泉宿「澄ノ瀬」の20秒CMを、4枚の絵と自作の音で仕上げました。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover46.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.46.0/video-ep46.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">1080×1920 / 67秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 39.27 MB。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.46.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep45.html">第45回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>前回の「夜ふかし合唱団」では、音を合図に猫の表情を動かしました。今回は同じ画面の中でも、雪は遠近、もやは高さ、水面は帯ごとに動く速さを変えています。解説の後半にCMを全編収録しました。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>冬の宿を描く</td><td>露天風呂、料理、客室、外観の4場面を縦構図で生成。青い雪と暖かな灯りを共通の色にして、文字を置く余白を取りました。</td></tr>
+    <tr><td>雪と湯気を動かす</td><td>奥の雪は小さくゆっくり、手前は大きく速く。湯面に濃さの違うもやを3層重ね、室内の雪は窓の範囲で切り抜きました。</td></tr>
+    <tr><td>反射を揺らす</td><td>水面の絵を高さ3ピクセルずつ読み出し、幅の違う波を組み合わせて左右にずらします。小さな波紋も重ねます。</td></tr>
+    <tr><td>音を重ねる</td><td>水滴の音や弦をはじくような音を数式で合成。解説では声の下で音量を抑え、47秒から本編の音に切り替えました。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-46">リポジトリの project-46 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>解説の音声合成（9区間）</td><td>117.56秒</td></tr>
+    <tr><td>本編の映像描画と圧縮（600コマ）</td><td>29.26秒</td></tr>
+    <tr><td>解説部分の映像描画と圧縮（1,410コマ）</td><td>45.14秒</td></tr>
+    <tr><td>本編と解説の音声・映像結合</td><td>1.67秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep46-f079_snow.jpg" alt="第46回の検証フレーム"><figcaption>ep46-f079_snow</figcaption></figure>
+    <figure><img src="assets/ep46-f140_steam.jpg" alt="第46回の検証フレーム"><figcaption>ep46-f140_steam</figcaption></figure>
+    <figure><img src="assets/ep46-f239_supper.jpg" alt="第46回の検証フレーム"><figcaption>ep46-f239_supper</figcaption></figure>
+    <figure><img src="assets/ep46-f368_room.jpg" alt="第46回の検証フレーム"><figcaption>ep46-f368_room</figcaption></figure>
+    <figure><img src="assets/ep46-f534_inn.jpg" alt="第46回の検証フレーム"><figcaption>ep46-f534_inn</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>水の動きは帯状に描いた反射と波紋で表現しています。岩に沿う流れや湯の深さによる屈折までは計算していません。</li>
+    <li>4場面は個別に作ったイメージで、建物の間取りや窓からの位置関係は厳密にはつながっていません。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    宿と料理は架空の設定。4枚の画像はOpenAIの画像生成機能で作成し、雪・湯気・紋・水音・旋律は本作のために制作しました。解説はIrodori-TTS-500M-v3の男性声B。音声モデルの表記とライセンス文を制作データに収録しています。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>
