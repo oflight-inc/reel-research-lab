@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 47｜漫才「セルフレジ」｜化かし屋</title>
+<meta name="description" content="「タッチしてください」のひと言から始まる、キツネとタヌキの漫才。
+声に合わせた口の動きと、ハイタッチの音、オチまでの16コマの間を解説します。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第47回　漫才「セルフレジ」｜化かし屋</h1>
+  <p class="sub">「タッチしてください」のひと言から始まる、キツネとタヌキの漫才。
+声に合わせた口の動きと、ハイタッチの音、オチまでの16コマの間を解説します。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover47.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.47.0/video-ep47.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">1080×1920 / 64.97秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 29.46 MB。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.47.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep46.html">第46回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>前回は温泉宿の絵に湯気や雪を重ねました。今回は顔と手をパーツごとに作画し、ふたりの声や手の動きが切り替わる瞬間に合わせて画面を動かしました。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>役と声を分ける</td><td>タヌキはセルフレジ役、キツネはお客さん。12本のセリフを別々に合成して、返事の速さを変えます。</td></tr>
+    <tr><td>口と表情を動かす</td><td>1コマ分の1,600サンプルから音量を求めて口の開きを調整。相手が話している間は眉と耳を動かして反応させます。</td></tr>
+    <tr><td>手が合うコマを決める</td><td>本編10.90秒と16.07秒の2か所に両手の接点を置き、そのコマに手を打つ音と星を重ねます。</td></tr>
+    <tr><td>オチを隠す</td><td>『あと1回で』の声の区間が終わってから16コマ待ち、次の言葉を声と字幕で同時に出します。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-47">リポジトリの project-47 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>音声合成20区間</td><td>143.13秒</td></tr>
+    <tr><td>本編833コマの作画・映像圧縮</td><td>42.67秒</td></tr>
+    <tr><td>解説パート1,116コマの作画・映像圧縮</td><td>55.67秒</td></tr>
+    <tr><td>動画の連結・音量調整・音声圧縮・仕様計測</td><td>5.44秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep47-01_card_video_8.63s.jpg" alt="第47回の検証フレーム"><figcaption>ep47-01_card_video_8.63s</figcaption></figure>
+    <figure><img src="assets/ep47-02_touch_video_10.90s.jpg" alt="第47回の検証フレーム"><figcaption>ep47-02_touch_video_10.90s</figcaption></figure>
+    <figure><img src="assets/ep47-03_reply_video_11.70s.jpg" alt="第47回の検証フレーム"><figcaption>ep47-03_reply_video_11.70s</figcaption></figure>
+    <figure><img src="assets/ep47-04_voice_making_11.10s.jpg" alt="第47回の検証フレーム"><figcaption>ep47-04_voice_making_11.10s</figcaption></figure>
+    <figure><img src="assets/ep47-05_contact_making_22.00s.jpg" alt="第47回の検証フレーム"><figcaption>ep47-05_contact_making_22.00s</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>口の開きは声の強さから求めており、母音別の唇の形は作り分けていません。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    声は Irodori-TTS-500M-v3 の合成音声です。キツネに take404、タヌキと解説に take89（男性声B）を使用。キャラクター、台本、効果音、伴奏は本作用のオリジナルです。 モデルのライセンスと表記は project/source/voice/LICENSES/ に収録しました。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>

@@ -306,3 +306,21 @@
 - 完成動画: [Release v0.46.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.46.0)（1080×1920 / 67秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 39.27 MB）
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep46.html
 - 制作過程: [project-46/](project-46/)
+
+## 第47回　漫才「セルフレジ」｜化かし屋
+
+- 完成動画: [Release v0.47.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.47.0)（1080×1920 / 64.97秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 29.46 MB）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep47.html
+- 制作過程: [project-47/](project-47/)
+
+## 第48回　箸を止めても麺が揺れる。ラーメンCMの物理計算
+
+- 完成動画: [Release v0.48.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.48.0)（1080×1920 / 60秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 33.24 MB）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep48.html
+- 制作過程: [project-48/](project-48/)
+
+## 第49回　「3」で跳ぶ。5人のアイドルを15秒CMに
+
+- 完成動画: [Release v0.49.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.49.0)（1080×1920 / 50秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 43.49 MB）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep49.html
+- 制作過程: [project-49/](project-49/)
