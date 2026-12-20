@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 50｜漫才コード決戦　バーコードで対決する30秒</title>
+<meta name="description" content="11,583組の集計から、55点で並ぶ3組と上位2組が登場。
+エントリー番号を実際に読めるバーコードに変え、56点で一度止まる対決を作りました。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第50回　漫才コード決戦　バーコードで対決する30秒</h1>
+  <p class="sub">11,583組の集計から、55点で並ぶ3組と上位2組が登場。
+エントリー番号を実際に読めるバーコードに変え、56点で一度止まる対決を作りました。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover50.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.50.0/video-ep50.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">1080×1920 / 60秒 / 30fps / H.264 + AAC / 48kHz ステレオ / 15.76 MB。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.50.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep49.html">第49回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>前回の15秒アイドルCMから、実データを使った30秒の対決に変更。解説では元の番号と映像から読んだ番号を照合しました。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>集計表を読む</td><td>提供された上位30行を確認し、上位5組の番号・名前・点数を抽出。55点の3組は同率3位として表示。</td></tr>
+    <tr><td>バーコードを作る</td><td>2026年のエントリー番号をCode 128に変換。番号をキーにしてコンビ名と得点を呼び出します。</td></tr>
+    <tr><td>対決の間を作る</td><td>金色のマイクと赤い舞台を図形で作画。スキャンの終了に合わせて効果音を鳴らし、後攻のカウンターを56点で1.6秒止めます。</td></tr>
+    <tr><td>映像を検査する</td><td>MP4を全編復号し、ZXing-C++で本編4か所・解説5か所を読み取りました。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-50">リポジトリの project-50 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>合成音声18本の生成と再調整</td><td>計228.59秒</td></tr>
+    <tr><td>本編の映像書き出し</td><td>34.66秒</td></tr>
+    <tr><td>手順編の映像書き出し</td><td>66.15秒</td></tr>
+    <tr><td>音声と映像の結合</td><td>本編0.85秒、手順編1.83 秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep50-01-rules.jpg" alt="第50回の検証フレーム"><figcaption>ep50-01-rules</figcaption></figure>
+    <figure><img src="assets/ep50-02-scan.jpg" alt="第50回の検証フレーム"><figcaption>ep50-02-scan</figcaption></figure>
+    <figure><img src="assets/ep50-03-tie.jpg" alt="第50回の検証フレーム"><figcaption>ep50-03-tie</figcaption></figure>
+    <figure><img src="assets/ep50-04-final.jpg" alt="第50回の検証フレーム"><figcaption>ep50-04-final</figcaption></figure>
+    <figure><img src="assets/ep50-05-making.jpg" alt="第50回の検証フレーム"><figcaption>ep50-05-making</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>元の集計には敗者復活戦の結果を暫定反映した組があります。今回紹介する上位5組は対象外です。</li>
+    <li>映像の読取検査は納品MP4が対象です。配信時の再圧縮や端末の画面での読取精度は未確認です。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    令和ロマンさんの「エントリーナンバーバトラー2026 THE FINAL」にインスパイアされ、敬意を込めて制作しました。令和ロマンさんのルールと異なる部分がありましたら、ご了承ください。
+https://www.youtube.com/watch?v=qpvKQObNY2I&amp;t=915s
+成績の出典はM-1グランプリ公式サイトの大会結果・コンビ情報です。提供を受けた2026年12月21日作成の独自集計を使用しました。大会公式の審査点や順位ではありません。
+https://www.m-1gp.com/schedule/
+https://www.m-1gp.com/combi/
+合成音声はIrodori-TTS-500M-v3。詳細は制作データのNOTICEに記載しています。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>

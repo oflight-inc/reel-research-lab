@@ -324,3 +324,9 @@
 - 完成動画: [Release v0.49.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.49.0)（1080×1920 / 50秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 43.49 MB）
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep49.html
 - 制作過程: [project-49/](project-49/)
+
+## 第50回　漫才コード決戦　バーコードで対決する30秒
+
+- 完成動画: [Release v0.50.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.50.0)（1080×1920 / 60秒 / 30fps / H.264 + AAC / 48kHz ステレオ / 15.76 MB）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep50.html
+- 制作過程: [project-50/](project-50/)

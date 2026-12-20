@@ -1,0 +1,68 @@
+[
+  {
+    "file": "video.mp4",
+    "bytes": 12547783,
+    "seconds": 30,
+    "frames": 900,
+    "codec": [
+      "h264",
+      "aac"
+    ],
+    "specs": "1080×1920 / 30秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 12.55 MB",
+    "sha256": "4812d91ae1c670007b9ab2a06fc5af2a3ae54ef220eae10f42a89cf5d9a3009a",
+    "sample_peak_dbfs": -2.35,
+    "scan": [
+      {
+        "second": 13.4,
+        "code128": "1064"
+      },
+      {
+        "second": 15,
+        "code128": "1064"
+      },
+      {
+        "second": 18.5,
+        "code128": "8893"
+      },
+      {
+        "second": 19,
+        "code128": "8893"
+      }
+    ]
+  },
+  {
+    "file": "project/making.mp4",
+    "bytes": 15760148,
+    "seconds": 60,
+    "frames": 1800,
+    "codec": [
+      "h264",
+      "aac"
+    ],
+    "specs": "1080×1920 / 60秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 15.76 MB",
+    "sha256": "787d939f961e6361a43e837f7b01c8a176acf5bc3646bcba24b24f1cf38bacb1",
+    "sample_peak_dbfs": -2.22,
+    "scan": [
+      {
+        "second": 4.1,
+        "code128": "8893"
+      },
+      {
+        "second": 8.7,
+        "code128": "1064"
+      },
+      {
+        "second": 38.6,
+        "code128": "1064"
+      },
+      {
+        "second": 49.4,
+        "code128": "1064"
+      },
+      {
+        "second": 52.5,
+        "code128": "8893"
+      }
+    ]
+  }
+]
