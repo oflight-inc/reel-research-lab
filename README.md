@@ -331,3 +331,9 @@
 - 完成動画: [Release v0.50.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.50.0)（1080×1920 / 60秒 / 30fps / H.264 + AAC / 48kHz ステレオ / 15.76 MB）
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep50.html
 - 制作過程: [project-50/](project-50/)
+
+## 第51回　バーコードバトラー全出場者版　11,583組が流れる！
+
+- 完成動画: [Release v0.51.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.51.0)（1080×1920 / 62秒 / 30fps / H.264 + AAC / 48kHz ステレオ / 17.31 MB）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep51.html
+- 制作過程: [project-51/](project-51/)
