@@ -334,6 +334,7 @@
 
 ## 第51回　バーコードバトラー全出場者版　11,583組が流れる！
 
+- YouTube Shorts（本編）: https://youtube.com/shorts/B8mr3ePqTZU
 - 完成動画: [Release v0.51.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.51.0)（1080×1920 / 62秒 / 30fps / H.264 + AAC / 48kHz ステレオ / 17.31 MB）
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep51.html
 - 制作過程: [project-51/](project-51/)
