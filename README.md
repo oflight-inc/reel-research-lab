@@ -57,6 +57,7 @@
 ## 第05回　墨が立ち上がる　「風」を3D書道にする
 
 - 完成動画: [Release v0.5.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.5.0)（1080×1920 / 51秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- YouTube Shorts: https://youtube.com/shorts/oJlxYahP8xQ
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep05.html
 - 制作過程: [project-05/](project-05/)
 
