@@ -64,6 +64,7 @@
 ## 第06回　一閃　百人を相手にした侍の勝利
 
 - 完成動画: [Release v0.6.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.6.0)（1080×1920 / 46秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- YouTube Shorts: https://youtube.com/shorts/o_aFup2gQqc
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep06.html
 - 制作過程: [project-06/](project-06/)
 
