@@ -346,3 +346,15 @@
 - 完成動画: [Release v0.52.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.52.0)（1080×1920 / 58秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 33.56 MB）
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep52.html
 - 制作過程: [project-52/](project-52/)
+
+## 第53回　銀河発、東京行き。
+
+- 完成動画: [Release v0.53.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.53.0)（1080×1920 / 58秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 34.42 MB）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep53.html
+- 制作過程: [project-53/](project-53/)
+
+## 第54回　SUNBREAK 雲断つ翼
+
+- 完成動画: [Release v0.54.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.54.0)（1080×1920 / 58秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 34.10 MB）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep54.html
+- 制作過程: [project-54/](project-54/)

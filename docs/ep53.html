@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 53｜銀河発、東京行き。</title>
+<meta name="description" content="天の川銀河を出発し、土星の環と木星の縞をかすめて地球へ。日本列島から東京湾をたどり、東京駅の丸の内駅舎に到着する36秒の旅です。
+解説編では、天体の映像と地表の写真をつなぐ方法を見せます。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第53回　銀河発、東京行き。</h1>
+  <p class="sub">天の川銀河を出発し、土星の環と木星の縞をかすめて地球へ。日本列島から東京湾をたどり、東京駅の丸の内駅舎に到着する36秒の旅です。
+解説編では、天体の映像と地表の写真をつなぐ方法を見せます。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover53.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.53.0/video-ep53.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">1080×1920 / 58秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 34.42 MB。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.53.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep52.html">第52回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>第52回の特撮で使った地上の低い視点から、銀河を見渡せる距離までカメラを離しました。今回は天体の撮影をMitakaに任せ、街が見える距離では国土地理院の写真を段階的に切り替えています。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>画角を決める</td><td>Mitakaで240枚、次に84枚をテスト出力。土星の環の開きと、日本が昼側に来る向きを比べました。</td></tr>
+    <tr><td>宇宙を撮る</td><td>撮影用の番組設定で天体とカメラの向き、スケールを指定。連番の中から画角を選び、編集でズームや星の軌跡を加えて毎秒30コマに仕上げました。</td></tr>
+    <tr><td>地表へつなぐ</td><td>日本列島から関東へ光を重ねて切り替えます。東京駅の丸の内駅舎を基準に、9段階の地理院タイルを拡大しながら重ねます。</td></tr>
+    <tr><td>音と動きを合わせる</td><td>80 BPMの音楽を合成。惑星を切り替える拍に響きを加え、東京駅の到着直前に移動を緩めました。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-53">リポジトリの project-53 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>Mitaka 240枚・保存時刻の差</td><td>27.1秒</td></tr>
+    <tr><td>Mitaka 84枚・保存時刻の差</td><td>11.2秒</td></tr>
+    <tr><td>本編の合成と映像圧縮</td><td>92.2秒</td></tr>
+    <tr><td>解説の合成と映像圧縮</td><td>51.1秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep53-01_01.6s_milky-way.jpg" alt="第53回の検証フレーム"><figcaption>ep53-01_01.6s_milky-way</figcaption></figure>
+    <figure><img src="assets/ep53-02_11.0s_saturn.jpg" alt="第53回の検証フレーム"><figcaption>ep53-02_11.0s_saturn</figcaption></figure>
+    <figure><img src="assets/ep53-03_20.8s_earth.jpg" alt="第53回の検証フレーム"><figcaption>ep53-03_20.8s_earth</figcaption></figure>
+    <figure><img src="assets/ep53-04_23.1s_japan.jpg" alt="第53回の検証フレーム"><figcaption>ep53-04_23.1s_japan</figcaption></figure>
+    <figure><img src="assets/ep53-05_34.6s_tokyo.jpg" alt="第53回の検証フレーム"><figcaption>ep53-05_34.6s_tokyo</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>宇宙部分は試写用の低解像度画像を選んで拡大しており、惑星の表面には柔らかく見える箇所があります。</li>
+    <li>天体間はカットでつないだ架空の旅です。天体の距離と所要時間は対応していません。</li>
+    <li>日本列島から関東への切り替えには光の演出を入れています。写真の縮尺や撮影時期が変わるため、海や地表の色には差があります。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    宇宙映像は国立天文台4次元デジタル宇宙プロジェクトの Mitaka で作成。地表は国土地理院の地理院タイルを加工。 Landsat8画像（GSI,TSIC,GEO Grid/AIST）、Landsat8画像（courtesy of the U.S. Geological Survey）、海底地形（GEBCO）。Mitakaの非営利利用条件と出典の詳細は制作資料に記載。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>
