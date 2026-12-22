@@ -71,6 +71,7 @@
 ## 第07回　REDLINE　赤い追撃
 
 - 完成動画: [Release v0.7.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.7.0)（1080×1920 / 46.4秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- YouTube Shorts: https://youtube.com/shorts/929YLOkDC8U
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep07.html
 - 制作過程: [project-07/](project-07/)
 
