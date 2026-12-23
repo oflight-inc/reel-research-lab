@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 59｜一閃 ― 世界を斬る。</title>
+<meta name="description" content="侍の一太刀で桜の花びらが切れ、少し遅れて巨岩が崩れます。
+Houdiniで岩を50片に分け、切り口がずれてから破片が落ちるまでの間をどう作ったか紹介します。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第59回　一閃 ― 世界を斬る。</h1>
+  <p class="sub">侍の一太刀で桜の花びらが切れ、少し遅れて巨岩が崩れます。
+Houdiniで岩を50片に分け、切り口がずれてから破片が落ちるまでの間をどう作ったか紹介します。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover59.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.59.0/video-ep59.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">1080×1920 / 58秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 37.71 MB。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.59.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep58.html">第58回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>Houdiniで立体の岩と地面を破壊し、侍を墨絵調の2Dアニメーションで描いた。岩の縦横比を試写後に補正し、解説の声と効果音を別々に調整した。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>一太刀の、そのあと</td><td>刀が走って、岩が崩れる。その間に、静かな時間を作ります。</td></tr>
+    <tr><td>岩の輪郭を削る</td><td>Houdiniで箱の角を削り、大きな一枚岩に仕立てます。</td></tr>
+    <tr><td>刀の角度を決める</td><td>刃と同じ角度の平面を通し、先に岩を上下に分けます。</td></tr>
+    <tr><td>岩と地面を割る</td><td>岩を50片、地面を44片に分割。大きさの違う破片を作ります。</td></tr>
+    <tr><td>ぶつかる瞬間</td><td>岩の破片を球に見立て、接触したら速度を変えます。</td></tr>
+    <tr><td>崩れる順番を作る</td><td>まず、切り口が横にずれる。少し遅れて破片が落ち始めます。</td></tr>
+    <tr><td>侍を重ねる</td><td>立体の岩の手前に、絵で描いた侍。赤い襟巻きで風を見せます。</td></tr>
+    <tr><td>音で、間を作る</td><td>抜刀の直前に風を止めて、刃の音が響く余白を作ります。</td></tr>
+    <tr><td>花びらにも刀筋を</td><td>舞い落ちる花びらをほぼ静止させ、一枚に寄って切り口を見せます。</td></tr>
+    <tr><td>納刀で締める</td><td>刀が鞘に収まる金属音のあと、太鼓の一打で題字を出します。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-59">リポジトリの project-59 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>Mantraの追加描画（試写済み3枚を除く102枚の処理時間合計）</td><td>719.92秒</td></tr>
+    <tr><td>本編900枚の合成（2回の合計）</td><td>46.639秒</td></tr>
+    <tr><td>日本語音声10本の生成</td><td>111.445秒</td></tr>
+    <tr><td>解説1740枚の合成</td><td>101.525秒</td></tr>
+    <tr><td>本編のMP4化</td><td>19.464秒</td></tr>
+    <tr><td>解説のMP4化</td><td>17.339秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep59-f074.jpg" alt="第59回の検証フレーム"><figcaption>ep59-f074</figcaption></figure>
+    <figure><img src="assets/ep59-f265.jpg" alt="第59回の検証フレーム"><figcaption>ep59-f265</figcaption></figure>
+    <figure><img src="assets/ep59-f436.jpg" alt="第59回の検証フレーム"><figcaption>ep59-f436</figcaption></figure>
+    <figure><img src="assets/ep59-f585.jpg" alt="第59回の検証フレーム"><figcaption>ep59-f585</figcaption></figure>
+    <figure><img src="assets/ep59-f837.jpg" alt="第59回の検証フレーム"><figcaption>ep59-f837</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>岩と地面は576×1024の15fps相当。動きが速い部分ではコマの間隔が見える。</li>
+    <li>岩同士は球近似で細かな食い込みが残り得る。地面は簡易床を使用。小石は放物運動。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    個人の非商用学習作品。岩と地面はHoudini Apprentice 22.0.508とMantraで制作し、透かしを保持しています。侍、背景、桜、刀、岩、楽曲と効果音は本作のために制作しました。解説にはAratakoのIrodori-TTS-500M-v3のONNX版（noguchis）とシリーズの合成話者take89を使用。通知とライセンスはproject/source/voice/LICENSESに収録しています。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>
