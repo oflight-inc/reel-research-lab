@@ -365,3 +365,9 @@
 - 完成動画: [Release v0.55.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.55.0)（1080×1920 / 58秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 34.79 MB）
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep55.html
 - 制作過程: [project-55/](project-55/)
+
+## 第56回　ふたりの これから
+
+- 完成動画: [Release v0.56.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.56.0)（1080×1920 / 58秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 40.35 MB）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep56.html
+- 制作過程: [project-56/](project-56/)
