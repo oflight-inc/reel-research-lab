@@ -395,3 +395,27 @@
 - 完成動画: [Release v0.60.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.60.0)（1080×1920 / 58秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 41.78 MB）
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep60.html
 - 制作過程: [project-60/](project-60/)
+
+## 第61回　一鉢の秋
+
+- 完成動画: [Release v0.61.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.61.0)（1080×1920 / 58秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 39.40 MB）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep61.html
+- 制作過程: [project-61/](project-61/)
+
+## 第62回　一鉢の冬
+
+- 完成動画: [Release v0.62.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.62.0)（1080×1920 / 42秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 39.42 MB）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep62.html
+- 制作過程: [project-62/](project-62/)
+
+## 第63回　一鉢の春
+
+- 完成動画: [Release v0.63.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.63.0)（1080×1920 / 42秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 39.38 MB）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep63.html
+- 制作過程: [project-63/](project-63/)
+
+## 第64回　一鉢の夏
+
+- 完成動画: [Release v0.64.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.64.0)（1080×1920 / 42秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 38.86 MB）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep64.html
+- 制作過程: [project-64/](project-64/)
