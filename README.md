@@ -78,6 +78,7 @@
 ## 第08回　REDLINE　赤い追撃 3D
 
 - 完成動画: [Release v0.8.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.8.0)（1080×1920 / 46.4秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- YouTube Shorts: https://youtube.com/shorts/AIKM9Reui0Q
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep08.html
 - 制作過程: [project-08/](project-08/)
 
