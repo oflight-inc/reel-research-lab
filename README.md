@@ -85,6 +85,7 @@
 ## 第09回　REDLINE　横滑りの物理
 
 - 完成動画: [Release v0.9.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.9.0)（1080×1920 / 56.8秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- YouTube Shorts: https://youtube.com/shorts/lZ5ETbv5Ong
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep09.html
 - 制作過程: [project-09/](project-09/)
 
