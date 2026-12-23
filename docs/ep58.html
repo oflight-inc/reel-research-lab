@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 58｜ふたりの これから　実写篇</title>
+<meta name="description" content="ひとつの傘と、ふたつのカップ。切り絵の物語を実写でつなぎました。
+手元にはぐっと寄り、ふたりが笑うところは横長のまま見せます。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第58回　ふたりの これから　実写篇</h1>
+  <p class="sub">ひとつの傘と、ふたつのカップ。切り絵の物語を実写でつなぎました。
+手元にはぐっと寄り、ふたりが笑うところは横長のまま見せます。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover58.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.58.0/video-ep58.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">1080×1920 / 58秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 40.33 MB。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.58.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep57.html">第57回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>第57回の紙の舞台を10本の実写素材に置き換えました。六つの言葉とワルツを残し、場面ごとに縦の切り抜き、上下分割、横長の額縁を使い分けています。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>白いブーケ</td><td>花のアップを明るいドレスに重ねるように切り替え、花嫁の指先に視線を集めます。</td></tr>
+    <tr><td>雨の日</td><td>街の明かりが反射する道から、傘の内側へ。音楽に雨の音を重ねます。</td></tr>
+    <tr><td>朝のコーヒー</td><td>ラテに模様ができる様子と湯気の立つカップを上下に置き、間に深緑の帯で言葉を入れました。</td></tr>
+    <tr><td>指輪</td><td>金属の光が見えるところに、短いベルの音を重ねます。</td></tr>
+    <tr><td>誓いとお礼</td><td>顔が離れる場面に横長の額縁を採用。最後は見つめ合ってから笑うところまで、同じカットで見せます。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-58">リポジトリの project-58 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>解説の音声10本を合成</td><td>121.662秒</td></tr>
+    <tr><td>ワルツ・効果音の合成とミックス</td><td>10.661秒</td></tr>
+    <tr><td>実写カットの初回切り出し</td><td>8.058秒</td></tr>
+    <tr><td>本編900コマの初回合成</td><td>46.232秒</td></tr>
+    <tr><td>終幕150コマの再合成</td><td>9.255秒</td></tr>
+    <tr><td>解説1,740コマの合成</td><td>92.428秒</td></tr>
+    <tr><td>音声圧縮と映像への結合・表紙のコピー</td><td>1.585秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep58-01_042f_opening.jpg" alt="第58回の検証フレーム"><figcaption>ep58-01_042f_opening</figcaption></figure>
+    <figure><img src="assets/ep58-02_182f_rain.jpg" alt="第58回の検証フレーム"><figcaption>ep58-02_182f_rain</figcaption></figure>
+    <figure><img src="assets/ep58-03_363f_coffee.jpg" alt="第58回の検証フレーム"><figcaption>ep58-03_363f_coffee</figcaption></figure>
+    <figure><img src="assets/ep58-04_707f_vows.jpg" alt="第58回の検証フレーム"><figcaption>ep58-04_707f_vows</figcaption></figure>
+    <figure><img src="assets/ep58-05_828f_thanks.jpg" alt="第58回の検証フレーム"><figcaption>ep58-05_828f_thanks</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>実際の挙式記録ではありません。手元や傘、誓いの場面には別々の撮影素材が含まれます。</li>
+    <li>再編集に必要な原動画は同梱していません。各素材ページは制作資料に記載しています。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    映像素材はMixkitのStock Video Free License対象10本。複数の撮影素材を編集したイメージ映像です。原素材の音声は使用していません。 音楽と効果音は第56回の自作音源を使用。解説のナレーションはIrodori-TTS 男性B。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>

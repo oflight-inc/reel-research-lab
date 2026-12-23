@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 57｜ふたりの これから　立体切り絵篇</title>
+<meta name="description" content="切り絵の新郎新婦がそっと顔を寄せると、小さな紙の花びらが風に舞います。
+紙の厚みや舞台の奥行き、動きに時間差をつける工夫を紹介します。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第57回　ふたりの これから　立体切り絵篇</h1>
+  <p class="sub">切り絵の新郎新婦がそっと顔を寄せると、小さな紙の花びらが風に舞います。
+紙の厚みや舞台の奥行き、動きに時間差をつける工夫を紹介します。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover57.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.57.0/video-ep57.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">1080×1920 / 58秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 40.46 MB。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.57.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep56.html">第56回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>第56回の絵と音楽を残し、六つの場面をBlenderの中で立体化。体を傾ける動きに首と手元が少し遅れてついてきます。紙の花びらにも反りと回転を加えました。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>元絵を分ける</td><td>顔、衣装、腕、ブーケを別々の紙に分け、輪郭を押し出して厚みをつけます。</td></tr>
+    <tr><td>奥行きを作る</td><td>式場の窓を後ろに、花を手前に置きます。横からのカメラで紙の間隔を確認します。</td></tr>
+    <tr><td>顔を寄せる</td><td>重心を足元に置き、胴体、首、腕と順に動かします。閉じた目の絵に切り替えます。</td></tr>
+    <tr><td>花びらを舞わせる</td><td>中央をくぼませた花びらに重力と風を加えます。顔が隠れにくいよう、手前の一部を縮めます。</td></tr>
+    <tr><td>音と合わせる</td><td>Blenderの形と動きをThree.jsで描画し、雨、湯気、文字を重ねてワルツに合わせます。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-57">リポジトリの project-57 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>解説の音声10本を合成</td><td>104.168秒</td></tr>
+    <tr><td>ワルツ・効果音の合成とミックス</td><td>14.354秒</td></tr>
+    <tr><td>Blenderで造形、動きを記録して保存</td><td>5.414秒</td></tr>
+    <tr><td>WebGLで本編と別視点の計972コマを描画</td><td>36.757秒</td></tr>
+    <tr><td>本編900コマの初回合成</td><td>67.745秒</td></tr>
+    <tr><td>場面転換105コマの再合成</td><td>9.996秒</td></tr>
+    <tr><td>解説1,740コマの合成</td><td>90.459秒</td></tr>
+    <tr><td>音声圧縮と映像への結合・表紙のコピー</td><td>2.01秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep57-01_076f_opening.jpg" alt="第57回の検証フレーム"><figcaption>ep57-01_076f_opening</figcaption></figure>
+    <figure><img src="assets/ep57-02_222f_rain.jpg" alt="第57回の検証フレーム"><figcaption>ep57-02_222f_rain</figcaption></figure>
+    <figure><img src="assets/ep57-03_402f_coffee.jpg" alt="第57回の検証フレーム"><figcaption>ep57-03_402f_coffee</figcaption></figure>
+    <figure><img src="assets/ep57-04_701f_vows.jpg" alt="第57回の検証フレーム"><figcaption>ep57-04_701f_vows</figcaption></figure>
+    <figure><img src="assets/ep57-05_844f_thanks.jpg" alt="第57回の検証フレーム"><figcaption>ep57-05_844f_thanks</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>人物は厚みのある切り絵のため、横や後ろからの顔の造形は省略しています。</li>
+    <li>花びらは風と重力を使う簡易計算です。紙どうしや人物との厳密な衝突は計算していません。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    新郎新婦は架空の人物です。第56回で制作したオリジナルの切り絵をBlenderで立体化しました。 音楽と効果音は第56回の自作音源を使用。解説のナレーションはIrodori-TTS 男性B。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>
