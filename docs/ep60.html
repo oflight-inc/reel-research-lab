@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 60｜一閃 ― 世界を斬る。立体篇</title>
+<meta name="description" content="侍を笠の裏から足先まで3Dに。5分の1の速さで、刀を抜く両手の動きを追います。
+風に舞う桜と、131片に割れる岩と地面の作り方も紹介します。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第60回　一閃 ― 世界を斬る。立体篇</h1>
+  <p class="sub">侍を笠の裏から足先まで3Dに。5分の1の速さで、刀を抜く両手の動きを追います。
+風に舞う桜と、131片に割れる岩と地面の作り方も紹介します。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover60.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.60.0/video-ep60.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">1080×1920 / 58秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 41.78 MB。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.60.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep59.html">第59回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>第59回で平面に描いていた侍を、顔や衣装、刀まで立体にしました。岩の破片はそれぞれの形に沿った凸包で衝突を計算し、桜には風と笠との接触を加えました。解説では関節と両手に印を付けて動きを追います。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>侍の全身</td><td>HoudiniのPython SOPで笠、顔、胴鎧、腕、脚、指、刀と鞘を立体に。輪郭が変わる様子を別カメラで確認します。</td></tr>
+    <tr><td>構えと踏み込み</td><td>肩と手首、腰と足首を決め、腕と脚をそれぞれ2本の骨として肘と膝の位置を解きます。踏み込み後は足首を止めます。</td></tr>
+    <tr><td>抜刀と納刀</td><td>刀身と鞘に同じ半径の円弧を使います。右手が柄を引くのに合わせて左手を後ろに送り、刃が鞘を抜けてから手首を返します。</td></tr>
+    <tr><td>風と桜</td><td>570枚の花びらに傾きに応じた空気抵抗を加え、笠は円すいで近似。接写では一枚を上下に分け、別々に回転させました。</td></tr>
+    <tr><td>岩と地面</td><td>斜めに切った岩を81片、地面を50片に分割。RBD Bullet Solverで1フレームあたり6回に分けて衝突と落下を計算します。</td></tr>
+    <tr><td>合成と音</td><td>Houdiniの3Dレンダーに夕景、光の軌跡と砂煙を重ね、足音、刀、崩落の音をそれぞれの動きに合わせます。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-60">リポジトリの project-60 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>Houdiniの破壊計算と変換行列の取得（150フレーム）</td><td>2.61秒</td></tr>
+    <tr><td>3Dシーン構築と本編900枚の描画</td><td>225.14秒</td></tr>
+    <tr><td>解説用の回り込み183枚の描画と準備</td><td>22.72秒</td></tr>
+    <tr><td>抜刀の別カメラ164枚の描画と準備</td><td>25.27秒</td></tr>
+    <tr><td>本編の合成</td><td>57.614秒</td></tr>
+    <tr><td>音声10本の生成と2本の録り直し</td><td>125.925秒</td></tr>
+    <tr><td>解説の合成</td><td>99.885秒</td></tr>
+    <tr><td>本編のMP4化</td><td>19.706秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep60-f253.jpg" alt="第60回の検証フレーム"><figcaption>ep60-f253</figcaption></figure>
+    <figure><img src="assets/ep60-f332.jpg" alt="第60回の検証フレーム"><figcaption>ep60-f332</figcaption></figure>
+    <figure><img src="assets/ep60-f58.jpg" alt="第60回の検証フレーム"><figcaption>ep60-f58</figcaption></figure>
+    <figure><img src="assets/ep60-f593.jpg" alt="第60回の検証フレーム"><figcaption>ep60-f593</figcaption></figure>
+    <figure><img src="assets/ep60-f714.jpg" alt="第60回の検証フレーム"><figcaption>ep60-f714</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>3D素材は576×1024。接写では笠や指の輪郭に角が見えます。</li>
+    <li>指は握りの形を保ったモデルで、指先の圧力や布同士の接触は計算していません。</li>
+    <li>桜の接触は笠を中心に簡略化しています。砂煙は画面上の合成です。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    個人の非商用学習作品。Houdini Apprentice 22.0.508の透かしを保持。前作の背景、題字、音響プログラムを再使用し、侍、刀、桜、岩の動きと演出を再制作しました。解説の声はIrodori-TTS-500M-v3（Aratako）のONNX版（noguchis）と合成話者take89です。関連ライセンスはproject/source/voice/LICENSESに収録しています。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>

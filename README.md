@@ -389,3 +389,9 @@
 - 完成動画: [Release v0.59.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.59.0)（1080×1920 / 58秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 37.71 MB）
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep59.html
 - 制作過程: [project-59/](project-59/)
+
+## 第60回　一閃 ― 世界を斬る。立体篇
+
+- 完成動画: [Release v0.60.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.60.0)（1080×1920 / 58秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 41.78 MB）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep60.html
+- 制作過程: [project-60/](project-60/)
