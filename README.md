@@ -92,6 +92,7 @@
 ## 第10回　REDLINE　雨夜の追撃
 
 - 完成動画: [Release v0.10.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.10.0)（1080×1920 / 56.8秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- YouTube Shorts: https://youtube.com/shorts/XO4WZu5VIX8
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep10.html
 - 制作過程: [project-10/](project-10/)
 
