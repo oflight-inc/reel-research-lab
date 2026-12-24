@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 86｜1本の線を、道具がわたる</title>
+<meta name="description" content="一本の線が鉛筆から曲線、銀色の針金、銅の針金へ。最後は再び鉛筆に戻ります。
+赤い点を目で追うと、丼の底から麺を通って、湯気まで一筆でつながります。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第86回　1本の線を、道具がわたる</h1>
+  <p class="sub">一本の線が鉛筆から曲線、銀色の針金、銅の針金へ。最後は再び鉛筆に戻ります。
+赤い点を目で追うと、丼の底から麺を通って、湯気まで一筆でつながります。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover86.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.86.0/video-ep86.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">1080×1920 / 32秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 18.10 MB。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.86.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep85.html">第85回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>前回は道具を替えるたびに変わるいすを並べました。今回は同じ線を最後まで使い、道具が替わっても先端が飛ばないようにしました。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>一本の線を設計</td><td>Illustratorで24個の点をつないで、丼の縁から湯気までの曲線を作りました。</td></tr>
+    <tr><td>線を立体にする</td><td>曲線に奥行きをつけ、Blenderで円形の断面を持つ針金を作りました。光沢と影で丸みを見せます。</td></tr>
+    <tr><td>道具を替える</td><td>線の長さに沿って先端を動かし、4秒、8秒、12秒、17秒で道具を切り替えました。</td></tr>
+    <tr><td>切り替えを確認</td><td>同じ位置で素材を替えた画像を作り、完成動画でも赤い点と線の中心が合うかを確かめました。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-86">リポジトリの project-86 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>本編の素材720コマを描画</td><td>9.24秒</td></tr>
+    <tr><td>本編のMP4書き出しと容量調整・確認</td><td>64.06秒</td></tr>
+    <tr><td>解説のMP4書き出しと容量調整・確認</td><td>9.99秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep86-02.17s.jpg" alt="第86回の検証フレーム"><figcaption>ep86-02.17s</figcaption></figure>
+    <figure><img src="assets/ep86-06.60s.jpg" alt="第86回の検証フレーム"><figcaption>ep86-06.60s</figcaption></figure>
+    <figure><img src="assets/ep86-10.83s.jpg" alt="第86回の検証フレーム"><figcaption>ep86-10.83s</figcaption></figure>
+    <figure><img src="assets/ep86-14.54s.jpg" alt="第86回の検証フレーム"><figcaption>ep86-14.54s</figcaption></figure>
+    <figure><img src="assets/ep86-23.10s.jpg" alt="第86回の検証フレーム"><figcaption>ep86-23.10s</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>鉛筆と針金の工作はCGで表現しました。実物を曲げる力や金属の変形は再現していません。</li>
+    <li>線の投影位置をそろえても、材質や影によって太さの印象は変わります。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    提供資料「15 道具の組み合わせ」27番の案をもとに制作。丼の一筆書きはオリジナルです。書体はNoto Serif JPとNoto Sans JPです。構成と制作コードに生成AIを使用しました。曲線はIllustrator、立体はBlenderで作り、ModernGLとCanvasで描画してFFmpegで書き出しました。音楽と効果音は本作のために合成し、解説の声にIrodori-TTS 男性Bを使用しました。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>

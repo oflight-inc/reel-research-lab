@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 84｜がらくたの影</title>
+<meta name="description" content="工作机のふたやテープの芯が、壁の上で一匹の猫に。
+ライトが少し行き過ぎると、ひげが離れて、顔がほどけます。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第84回　がらくたの影</h1>
+  <p class="sub">工作机のふたやテープの芯が、壁の上で一匹の猫に。
+ライトが少し行き過ぎると、ひげが離れて、顔がほどけます。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover84.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.84.0/video-ep84.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">1080×1920 / 32秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 13.68 MB。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.84.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep83.html">第83回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>前回は夕方の太陽と屋根で広場に絵を作りました。今回は机の上のライトを横に動かし、奥行きの違う部材の影を壁で重ねました。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>壁に猫を描く</td><td>目にはテープの芯、耳には三角の厚紙、ひげには竹ひごを使うと決めました。</td></tr>
+    <tr><td>奥行きを決める</td><td>壁と光源を結んで、その間に19個の部材を置きました。ライトに近い部材ほど小さく作ります。</td></tr>
+    <tr><td>光を動かす</td><td>Blenderで壁に落ちる影を3か所で試しました。道具を固定し、ライトが少し行き過ぎてから戻る動きをつけました。</td></tr>
+    <tr><td>影を確かめる</td><td>本編の映像と試写を同じ大きさに合わせ、猫の輪郭、ひげ、両目に光が通る様子を確かめました。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-84">リポジトリの project-84 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>本編720コマのCG描画</td><td>7.31秒</td></tr>
+    <tr><td>本編のMP4書き出しと容量調整・確認</td><td>13.3秒</td></tr>
+    <tr><td>解説のMP4書き出しと容量調整・確認</td><td>10.08秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep84-01.70s.jpg" alt="第84回の検証フレーム"><figcaption>ep84-01.70s</figcaption></figure>
+    <figure><img src="assets/ep84-05.60s.jpg" alt="第84回の検証フレーム"><figcaption>ep84-05.60s</figcaption></figure>
+    <figure><img src="assets/ep84-10.10s.jpg" alt="第84回の検証フレーム"><figcaption>ep84-10.10s</figcaption></figure>
+    <figure><img src="assets/ep84-16.00s.jpg" alt="第84回の検証フレーム"><figcaption>ep84-16.00s</figcaption></figure>
+    <figure><img src="assets/ep84-20.25s.jpg" alt="第84回の検証フレーム"><figcaption>ep84-20.25s</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>実物の工作と撮影はCGで代用しました。支柱の強度やライトの発熱は実測していません。</li>
+    <li>支柱と周りの小物の影は省いています。試写と本編では光のにじみ方に差があります。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    提供資料「15 道具の組み合わせ」15番の案をもとに制作。猫の影絵はオリジナルの図案です。書体はNoto Serif JPとNoto Sans JPです。構成、図案、制作コードに生成AIを使用しました。Blenderで工作用の部材と光を設計し、PythonとModernGLで本編を描画しました。図解と字幕はCanvas、書き出しはFFmpegを使用。音楽と効果音は本作のために合成し、解説の声にIrodori-TTS 男性Bを使用しました。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>

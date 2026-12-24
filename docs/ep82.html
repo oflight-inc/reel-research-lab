@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 82｜1日が、長い紙になる</title>
+<meta name="description" content="朝6時から、翌朝6時まで。予定の長さを1分5ミリに縮めて、レシートに印刷したら？
+朝8時にはもう机の端。夕方には、白い紙の先が廊下まで延びていきます。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第82回　1日が、長い紙になる</h1>
+  <p class="sub">朝6時から、翌朝6時まで。予定の長さを1分5ミリに縮めて、レシートに印刷したら？
+朝8時にはもう机の端。夕方には、白い紙の先が廊下まで延びていきます。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover82.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.82.0/video-ep82.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">1080×1920 / 32秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 14.28 MB。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.82.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep81.html">第81回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>前回のコップには予定をひとさじずつ入れました。今回は予定の長さに合わせて紙を送り、時刻と距離を一緒に表示します。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>予定を並べる</td><td>架空の予定を朝6時から翌朝6時まで、重なりも空白もない37区間に分けました。</td></tr>
+    <tr><td>印字する位置を決める</td><td>1分ごとに5ミリの目盛りを置きました。1時間は30センチ、1日は7.2メートルです。</td></tr>
+    <tr><td>紙を曲げる</td><td>机と床の間を2つの円弧でつなぎました。先端が延びても、印字が紙の上でずれないように座標を合わせています。</td></tr>
+    <tr><td>紙送りの音</td><td>紙が20ミリ進むごとに小さな打音を入れ、ゆっくり動く場面と早送りの場面を音でも区別しました。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-82">リポジトリの project-82 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>本編780コマのCG描画</td><td>11.89秒</td></tr>
+    <tr><td>本編のMP4書き出しと容量調整・確認</td><td>14.98秒</td></tr>
+    <tr><td>解説のMP4書き出しと容量調整・確認</td><td>9.85秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep82-02.87s.jpg" alt="第82回の検証フレーム"><figcaption>ep82-02.87s</figcaption></figure>
+    <figure><img src="assets/ep82-05.78s.jpg" alt="第82回の検証フレーム"><figcaption>ep82-05.78s</figcaption></figure>
+    <figure><img src="assets/ep82-09.58s.jpg" alt="第82回の検証フレーム"><figcaption>ep82-09.58s</figcaption></figure>
+    <figure><img src="assets/ep82-17.46s.jpg" alt="第82回の検証フレーム"><figcaption>ep82-17.46s</figcaption></figure>
+    <figure><img src="assets/ep82-24.78s.jpg" alt="第82回の検証フレーム"><figcaption>ep82-24.78s</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>紙は決めた経路に沿って進むCGです。紙のたわみや、床に当たった時の摩擦は省略しました。</li>
+    <li>引きの画面では紙の長さを優先しました。個々の予定は朝の寄りの画面と、同梱の予定表で読めます。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    提供資料「15 道具の組み合わせ」14番の案をもとに制作。部屋と予定は架空のものです。書体はNoto Sans JPです。構成、図案、制作コードに生成AIを使用しました。Pythonで予定の長さを計算し、Canvasで印字と字幕を、ModernGLで部屋と紙を描きました。書き出しはFFmpegを使用しています。音楽と印刷音は本作のために合成し、日本語解説にIrodori-TTS 男性Bを使用しました。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>

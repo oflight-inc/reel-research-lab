@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 83｜夕方だけ、絵になる町</title>
+<meta name="description" content="町に並んだ307枚の屋根。夕方、広場を横切る影が犬とハートの形に重なります。
+耳としっぽがそろって見えるのは、ほんのひとときです。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第83回　夕方だけ、絵になる町</h1>
+  <p class="sub">町に並んだ307枚の屋根。夕方、広場を横切る影が犬とハートの形に重なります。
+耳としっぽがそろって見えるのは、ほんのひとときです。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover83.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.83.0/video-ep83.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">1080×1920 / 32秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 20.58 MB。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.83.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep82.html">第82回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>前回は時間を長い紙に置き換えました。今回は動かない屋根と、角度が変わる光を使って、時間の経過を犬の影絵にしました。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>犬の図案</td><td>30列×26行のマスに、犬とハートを描きました。色を塗った307マスが、影を落としたい場所です。</td></tr>
+    <tr><td>屋根を置く</td><td>南側に屋根を分けて置きました。屋根から目標のマスまでの水平距離に0.3を掛けて、高さを決めました。</td></tr>
+    <tr><td>太陽を動かす</td><td>Blenderで屋根と光を組み、異なる3つの角度から影を試しました。書き出した屋根の頂点から、本編の各コマで影を計算しました。</td></tr>
+    <tr><td>夕方の一瞬</td><td>影の形がそろうところだけ太陽の動きを遅くし、ベルを2回鳴らしました。仕上がった動画を真上からの図案と照合しました。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-83">リポジトリの project-83 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>本編720コマのCG描画</td><td>9.16秒</td></tr>
+    <tr><td>本編のMP4書き出しと容量調整・確認</td><td>42.19秒</td></tr>
+    <tr><td>解説のMP4書き出しと容量調整・確認</td><td>10.01秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep83-01.61s.jpg" alt="第83回の検証フレーム"><figcaption>ep83-01.61s</figcaption></figure>
+    <figure><img src="assets/ep83-09.78s.jpg" alt="第83回の検証フレーム"><figcaption>ep83-09.78s</figcaption></figure>
+    <figure><img src="assets/ep83-15.12s.jpg" alt="第83回の検証フレーム"><figcaption>ep83-15.12s</figcaption></figure>
+    <figure><img src="assets/ep83-17.50s.jpg" alt="第83回の検証フレーム"><figcaption>ep83-17.50s</figcaption></figure>
+    <figure><img src="assets/ep83-22.90s.jpg" alt="第83回の検証フレーム"><figcaption>ep83-22.90s</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>屋根の影が見えるように、ガラス柱や周囲の建物の影、ガラスの屈折を省きました。</li>
+    <li>光の軌道はこの映像用に設定しています。特定の地域や日付の太陽を再現したものではありません。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    提供資料「15 道具の組み合わせ」47番の案をもとに制作。町と犬はオリジナルの図案です。書体はNoto Serif JPとNoto Sans JPです。構成、図案、制作コードに生成AIを使用しました。Blenderで屋根と光を設計し、PythonとModernGLで本編を描画しました。図解と字幕はCanvas、書き出しはFFmpegを使用。音楽と効果音は本作のために合成し、解説の声にIrodori-TTS 男性Bを使用しました。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>
