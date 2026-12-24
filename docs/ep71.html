@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 71｜言葉の重さを、天びんで量る</title>
+<meta name="description" content="「ありがとう」と「すみません」を、同じ厚さの木文字にしたら？
+文字の穴を除いて重さを計算し、天びんの揺れをCGで描きます。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第71回　言葉の重さを、天びんで量る</h1>
+  <p class="sub">「ありがとう」と「すみません」を、同じ厚さの木文字にしたら？
+文字の穴を除いて重さを計算し、天びんの揺れをCGで描きます。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover71.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.71.0/video-ep71.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">1080×1920 / 32秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 18.92 MB。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.71.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep70.html">第70回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>第70回では同じ店名の印象を比べました。今回は書体と大きさをそろえ、文字の形の差が天びんの動きに表れるようにしました。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>輪郭</td><td>Illustratorでひらがなをアウトライン化。BIZ UDゴシックの太字で、比較する2語は同じ50mm角の字枠にそろえます。</td></tr>
+    <tr><td>面積</td><td>各字の輪郭の内側から穴を除き、塗られた面積を集計。1字あたり1000角と2000角の2段階で計算しました。</td></tr>
+    <tr><td>重さ</td><td>厚さ8mm、密度0.60g/cm³を仮定しました。この条件では「ありがとう」が14.8g、「すみません」が16.7gです。</td></tr>
+    <tr><td>天びん</td><td>左右の差から回転の力を計算し、揺れがしだいに収まるようにしました。</td></tr>
+    <tr><td>追加の3文字</td><td>34mm角の「いつも」を足すと、左は合計18.5gに。逆向きに傾きます。</td></tr>
+    <tr><td>仕上げ</td><td>JavaScriptで描画し、Pythonで木と鎖の音を合成。解説の日本語音声に合わせてFFmpegで出力しました。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-71">リポジトリの project-71 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>本編の連番画像・音からMP4を作成</td><td>5.65秒</td></tr>
+    <tr><td>解説の連番画像・音からMP4を作成</td><td>7.16秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep71-05.6s-sheet.jpg" alt="第71回の検証フレーム"><figcaption>ep71-05.6s-sheet</figcaption></figure>
+    <figure><img src="assets/ep71-08.0s-held.jpg" alt="第71回の検証フレーム"><figcaption>ep71-08.0s-held</figcaption></figure>
+    <figure><img src="assets/ep71-13.0s-released.jpg" alt="第71回の検証フレーム"><figcaption>ep71-13.0s-released</figcaption></figure>
+    <figure><img src="assets/ep71-16.5s-mass.jpg" alt="第71回の検証フレーム"><figcaption>ep71-16.5s-mass</figcaption></figure>
+    <figure><img src="assets/ep71-20.6s-always.jpg" alt="第71回の検証フレーム"><figcaption>ep71-20.6s-always</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>木の密度のむら、切断時に削れる幅、支持具の重さは含みません。手、木文字、鎖は図解として動きを簡略化しています。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    提供された企画資料「15 道具の組み合わせ」73番。Illustratorから出力した文字の輪郭を使用。木文字はBIZ UDゴシック太字、字幕はNoto Serif JPとNoto Sans JP。重さは均一な板を仮定したCGの計算値です。効果音は自作、解説のAI音声はIrodori-TTSです。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>

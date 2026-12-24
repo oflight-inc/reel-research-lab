@@ -445,3 +445,9 @@
 - 完成動画: [Release v0.70.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.70.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 6.77 MB）
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep70.html
 - 制作過程: [project-70/](project-70/)
+
+## 第71回　言葉の重さを、天びんで量る
+
+- 完成動画: [Release v0.71.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.71.0)（1080×1920 / 32秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 18.92 MB）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep71.html
+- 制作過程: [project-71/](project-71/)
