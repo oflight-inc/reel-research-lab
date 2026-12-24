@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 77｜ボタンの裏の、巨大な機械</title>
+<meta name="description" content="「おやすみ。」の送信ボタンが左右に開くと、奥には夜の郵便工場。巨大な歯車の間でひと言が封筒に入り、星の封を押されて光のトンネルを走ります。
+受け取った人の画面には、短い返事が浮かびます。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第77回　ボタンの裏の、巨大な機械</h1>
+  <p class="sub">「おやすみ。」の送信ボタンが左右に開くと、奥には夜の郵便工場。巨大な歯車の間でひと言が封筒に入り、星の封を押されて光のトンネルを走ります。
+受け取った人の画面には、短い返事が浮かびます。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover77.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.77.0/video-ep77.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">1080×1920 / 32秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 31.33 MB。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.77.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep76.html">第76回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>第76回は仕分け機を外から眺めました。今回は指先ほどのボタンを入口にして、カメラも手紙と一緒に機械の中を進みます。言葉のやりとりは画面に絞り、動作音とオルゴールの旋律で距離の変化を聴かせました。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>星空郵便の画面を描く</td><td>月と街並みをCanvasで描き、赤い送信ボタンと青緑の返信ボタンを別々に用意しました。</td></tr>
+    <tr><td>ボタンを開く</td><td>円形のボタンを左右に分けて動かし、指が離れたところでカメラを中心に通します。</td></tr>
+    <tr><td>歯車を回す</td><td>36歯の大歯車と18歯の小歯車を組にし、小さい方が逆向きに2倍の速さで回るようにしました。</td></tr>
+    <tr><td>手紙に封をする</td><td>封筒のふたを折り目のまわりに回し、プレスが下りきったところで星の印が付いた赤い封ろうを表示します。</td></tr>
+    <tr><td>出口をつなぐ</td><td>17個の光の輪に向かって手紙を追いかけます。出口の光が広がったところで相手の画面に切り替え、「いい夢を。」を一文字ずつ出します。</td></tr>
+    <tr><td>音を合わせる</td><td>タップ、歯車、紙、プレス、着信の音を作曲した旋律に重ねました。解説は図と映像に男性の日本語ナレーションを合わせています。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-77">リポジトリの project-77 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>本編720コマの3D描画</td><td>12.62秒</td></tr>
+    <tr><td>本編のMP4書き出しと容量調整・確認</td><td>42.35秒</td></tr>
+    <tr><td>解説のMP4書き出しと容量調整・確認</td><td>11.77秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep77-01.19s.jpg" alt="第77回の検証フレーム"><figcaption>ep77-01.19s</figcaption></figure>
+    <figure><img src="assets/ep77-04.63s.jpg" alt="第77回の検証フレーム"><figcaption>ep77-04.63s</figcaption></figure>
+    <figure><img src="assets/ep77-07.06s.jpg" alt="第77回の検証フレーム"><figcaption>ep77-07.06s</figcaption></figure>
+    <figure><img src="assets/ep77-11.68s.jpg" alt="第77回の検証フレーム"><figcaption>ep77-11.68s</figcaption></figure>
+    <figure><img src="assets/ep77-16.82s.jpg" alt="第77回の検証フレーム"><figcaption>ep77-16.82s</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>歯車やプレスの動きは演出用です。歯の強度や封ろうの変形は計算していません。</li>
+    <li>Blenderの編集用シーンと完成映像は形状と動きを共有しています。光のにじみ、素材の質感、字幕などは別途描画しています。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    提供資料「15 道具の組み合わせ」39番をもとに制作。星空郵便の画面、手紙、機械はオリジナルのデザインです。Noto Sans JP、Noto Serif JPを使用しました。企画の構成とコード制作に生成AIを使用しました。架空の画面はCanvas、3DシーンはPythonとBlenderで制作し、ModernGLで描画、FFmpegで書き出しました。解説のナレーションはIrodori-TTS 男性Bの合成音声です。曲と効果音はこの作品用に作りました。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>

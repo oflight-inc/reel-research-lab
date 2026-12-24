@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 69｜はさみに、毛糸をつけて1日使った</title>
+<meta name="description" content="赤い毛糸をたどると、はさみはクッションの下に。
+五か所を同じ順に回って、二日目は使うたびにフックへ戻します。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第69回　はさみに、毛糸をつけて1日使った</h1>
+  <p class="sub">赤い毛糸をたどると、はさみはクッションの下に。
+五か所を同じ順に回って、二日目は使うたびにフックへ戻します。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover69.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.69.0/video-ep69.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 8.03 MB。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.69.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep68.html">第68回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>前回は同じ四秒を見比べました。今回は二日分の移動を真上から描き、行き先と順番をそろえて戻り方を変えました。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>部屋の図</td><td>架空の部屋に五つの行き先と戻すためのフックを置きました。</td></tr>
+    <tr><td>順番</td><td>各日十回、同じ行き先と作業を設定。初日だけ机から出発します。</td></tr>
+    <tr><td>線の動き</td><td>曲線に沿って毛糸をほどきます。二日目は各回でフックと行き先の往復を描きます。</td></tr>
+    <tr><td>発見</td><td>糸の先端に指を合わせ、ソファのクッションを動かしました。</td></tr>
+    <tr><td>比較</td><td>毎回の経路を同じ座標系で積算。重なる線も移動した回数分だけ数えています。</td></tr>
+    <tr><td>ループ</td><td>木製クリップの結び目から冒頭のはさみに戻しました。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-69">リポジトリの project-69 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>本編のMP4書き出し</td><td>6.42秒</td></tr>
+    <tr><td>作成手順のMP4書き出し</td><td>6.33秒</td></tr>
+    <tr><td>文字なし版のMP4書き出し</td><td>6.53秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep69-01.40s.jpg" alt="第69回の検証フレーム"><figcaption>ep69-01.40s</figcaption></figure>
+    <figure><img src="assets/ep69-05.70s.jpg" alt="第69回の検証フレーム"><figcaption>ep69-05.70s</figcaption></figure>
+    <figure><img src="assets/ep69-18.50s.jpg" alt="第69回の検証フレーム"><figcaption>ep69-18.50s</figcaption></figure>
+    <figure><img src="assets/ep69-22.77s.jpg" alt="第69回の検証フレーム"><figcaption>ep69-22.77s</figcaption></figure>
+    <figure><img src="assets/ep69-25.50s.jpg" alt="第69回の検証フレーム"><figcaption>ep69-25.50s</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>画面上の曲線だけを比較しています。実物の毛糸は測っていません。</li>
+    <li>探す回数や毛糸玉は台本の演出です。生活上の効果を示すデータではありません。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    依頼台本をもとにしたオリジナルCG。構成と作画プログラム、音の設計に生成AIを使用しました。映像はJavaScriptのCanvas、効果音はPythonで制作し、FFmpegで仕上げました。本編と作成手順の声はIrodori-TTSの男性Bです。書体はNoto Sans JPです。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>

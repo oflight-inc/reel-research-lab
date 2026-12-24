@@ -451,3 +451,75 @@
 - 完成動画: [Release v0.71.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.71.0)（1080×1920 / 32秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 18.92 MB）
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep71.html
 - 制作過程: [project-71/](project-71/)
+
+## 第68回　「質問ありますか？」のあとの、4秒
+
+- 完成動画: [Release v0.68.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.68.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 8.52 MB）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep68.html
+- 制作過程: [project-68/](project-68/)
+
+## 第69回　はさみに、毛糸をつけて1日使った
+
+- 完成動画: [Release v0.69.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.69.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 8.03 MB）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep69.html
+- 制作過程: [project-69/](project-69/)
+
+## 第72回　AIの絵を、職人が直す
+
+- 完成動画: [Release v0.72.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.72.0)（1080×1920 / 32秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 22.71 MB）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep72.html
+- 制作過程: [project-72/](project-72/)
+
+## 第73回　「至急」で、風船がふくらむ
+
+- 完成動画: [Release v0.73.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.73.0)（1080×1920 / 32秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 11.09 MB）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep73.html
+- 制作過程: [project-73/](project-73/)
+
+## 第74回　町の1軒が、手のひらの箱に
+
+- 完成動画: [Release v0.74.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.74.0)（1080×1920 / 32秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 47.22 MB）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep74.html
+- 制作過程: [project-74/](project-74/)
+
+## 第75回　ゆがんだ絵が、鏡でもどる
+
+- 完成動画: [Release v0.75.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.75.0)（1080×1920 / 32秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 11.09 MB）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep75.html
+- 制作過程: [project-75/](project-75/)
+
+## 第76回　仕分けの機械が、1つだけ止まった
+
+- 完成動画: [Release v0.76.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.76.0)（1080×1920 / 32秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 16.55 MB）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep76.html
+- 制作過程: [project-76/](project-76/)
+
+## 第77回　ボタンの裏の、巨大な機械
+
+- 完成動画: [Release v0.77.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.77.0)（1080×1920 / 32秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 31.33 MB）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep77.html
+- 制作過程: [project-77/](project-77/)
+
+## 第78回　落書きが、机に立つ
+
+- 完成動画: [Release v0.78.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.78.0)（1080×1920 / 32秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 20.68 MB）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep78.html
+- 制作過程: [project-78/](project-78/)
+
+## 第79回　はんこ1つで、大きな絵
+
+- 完成動画: [Release v0.79.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.79.0)（1080×1920 / 32秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 25.45 MB）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep79.html
+- 制作過程: [project-79/](project-79/)
+
+## 第80回　まっ黒な板をみがくと、夜の町
+
+- 完成動画: [Release v0.80.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.80.0)（1080×1920 / 32秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 19.04 MB）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep80.html
+- 制作過程: [project-80/](project-80/)
+
+## 第81回　予定を入れすぎると、全部なくなるコップ
+
+- 完成動画: [Release v0.81.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.81.0)（1080×1920 / 32秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 8.70 MB）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep81.html
+- 制作過程: [project-81/](project-81/)

@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 79｜はんこ1つで、大きな絵</title>
+<meta name="description" content="小さな青い丸が、はんこの音に合わせて増えていく。599個で音が止まり、最後のひと押しでようやく目が入ります。
+紙いっぱいのクジラが、ゆっくり尾びれを振るまでの25秒です。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第79回　はんこ1つで、大きな絵</h1>
+  <p class="sub">小さな青い丸が、はんこの音に合わせて増えていく。599個で音が止まり、最後のひと押しでようやく目が入ります。
+紙いっぱいのクジラが、ゆっくり尾びれを振るまでの25秒です。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover79.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.79.0/video-ep79.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">1080×1920 / 32秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 25.45 MB。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.79.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep78.html">第78回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>前回は犬の落書きに厚みをつけました。今回は同じ大きさの丸だけでクジラを描き、カメラを引くまで絵の正体を隠しました。本編はひと押しの音を主役にして、台詞を入れていません。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>外形を決める</td><td>背中、おなか、尾びれをつないだ線に、間隔を調整しながら100個の丸を並べます。</td></tr>
+    <tr><td>濃淡をつける</td><td>口と目のまわりは白く残し、内側のすき間に丸を足します。おなかは淡い水色、背中のふちは濃い藍色にしました。</td></tr>
+    <tr><td>押す順番を記録する</td><td>全600個について、位置、濃さ、表示するコマを記録しました。早送りでは主に5個ずつ増やします。</td></tr>
+    <tr><td>音を組み立てる</td><td>木の響きとゴムが当たる音を合成して、元になる「ポン」を作りました。再生速度を変えて旋律をつけます。</td></tr>
+    <tr><td>目を入れる</td><td>15秒で599個に達し、4秒間は音を止めます。手が迷うように動いた後、19秒で目になる600個目を押します。</td></tr>
+    <tr><td>クジラを泳がせる</td><td>体から尾びれに向かって丸が動き出す時刻を少しずつずらし、潮のしずくにも別々の動きを加えました。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-79">リポジトリの project-79 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>本編750コマの3D描画</td><td>11.15秒</td></tr>
+    <tr><td>本編のMP4書き出しと容量調整・確認</td><td>51.43秒</td></tr>
+    <tr><td>解説のMP4書き出しと容量調整・確認</td><td>11.02秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep79-00.43s.jpg" alt="第79回の検証フレーム"><figcaption>ep79-00.43s</figcaption></figure>
+    <figure><img src="assets/ep79-08.89s.jpg" alt="第79回の検証フレーム"><figcaption>ep79-08.89s</figcaption></figure>
+    <figure><img src="assets/ep79-17.87s.jpg" alt="第79回の検証フレーム"><figcaption>ep79-17.87s</figcaption></figure>
+    <figure><img src="assets/ep79-19.63s.jpg" alt="第79回の検証フレーム"><figcaption>ep79-19.63s</figcaption></figure>
+    <figure><img src="assets/ep79-22.36s.jpg" alt="第79回の検証フレーム"><figcaption>ep79-22.36s</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>消しゴムはんこを使う工程はCGで再現しています。実際に紙に押した場合のにじみや濃さは未検証です。</li>
+    <li>早送り区間は複数の印をまとめて表示しています。手を600回動かす演出にはしていません。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    提供資料「15 道具の組み合わせ」12番をもとに制作。クジラはオリジナルです。押印場面はCGで再現しました。書体はNoto Serif JPとNoto Sans JPです。図案と構成、コード制作に生成AIを使いました。Pythonで丸の位置と濃さを計算し、ModernGLで立体と紙を描画、Canvasで図と文字を重ね、FFmpegで仕上げました。曲と効果音は本作のために合成しました。作成手順の声はIrodori-TTS 男性Bです。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>

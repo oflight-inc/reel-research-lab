@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 75｜ゆがんだ絵が、鏡でもどる</title>
+<meta name="description" content="ゆがんだ線の真ん中に筒を置くと、眠る子犬の顔が映ります。
+２枚の絵と光の道を見比べながら、鏡の中で子犬が目を開ける仕掛けを解説します。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第75回　ゆがんだ絵が、鏡でもどる</h1>
+  <p class="sub">ゆがんだ線の真ん中に筒を置くと、眠る子犬の顔が映ります。
+２枚の絵と光の道を見比べながら、鏡の中で子犬が目を開ける仕掛けを解説します。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover75.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.75.0/video-ep75.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">1080×1920 / 32秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 11.09 MB。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.75.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep74.html">第74回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>第74回はカメラを引いて、町が箱庭に見えるようにしました。今回は犬が映る位置に視点を固定し、紙を動かして表情を変えます。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>原画をそろえる</td><td>寝顔と起きた顔の輪郭、鼻、前足の位置をそろえ、目や口、周りの記号を描き分けました。</td></tr>
+    <tr><td>鏡と目の位置を決める</td><td>直径50mm、高さ82mmの鏡をA4用紙の中央に置く想定です。手前側の底から34mm上を見ます。</td></tr>
+    <tr><td>紙面の絵を計算する</td><td>原画の線を細かく区切り、視点から円筒に当たる光を逆向きにたどります。反射後に紙と交わる位置を結び、２ページのPDFにしました。</td></tr>
+    <tr><td>鏡像を描く</td><td>印刷用PDFの図案を読み込み、画面の各点から見える紙の色を計算しました。鏡の中に原画を直接重ねる処理はありません。</td></tr>
+    <tr><td>表情を替える</td><td>筒が着く９秒に音を合わせ、寝息を入れました。13秒から上の紙を横へ引くと２枚目が現れ、犬が目を開けます。</td></tr>
+    <tr><td>見え方を確かめる</td><td>影や照明を外した条件で鏡像と原画を1024×1024画素の白黒画像にして照合しました。実際に印刷したときの精度は未確認です。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-75">リポジトリの project-75 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>本編600コマの描画と鏡像の照合</td><td>4.82秒</td></tr>
+    <tr><td>本編のMP4書き出し</td><td>9.74秒</td></tr>
+    <tr><td>解説のMP4書き出し</td><td>7.92秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep75-01.10s.jpg" alt="第75回の検証フレーム"><figcaption>ep75-01.10s</figcaption></figure>
+    <figure><img src="assets/ep75-08.21s.jpg" alt="第75回の検証フレーム"><figcaption>ep75-08.21s</figcaption></figure>
+    <figure><img src="assets/ep75-11.32s.jpg" alt="第75回の検証フレーム"><figcaption>ep75-11.32s</figcaption></figure>
+    <figure><img src="assets/ep75-13.59s.jpg" alt="第75回の検証フレーム"><figcaption>ep75-13.59s</figcaption></figure>
+    <figure><img src="assets/ep75-15.51s.jpg" alt="第75回の検証フレーム"><figcaption>ep75-15.51s</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>実物の円筒鏡のゆがみ、紙の浮き、両目で見たときの変化は検証していません。</li>
+    <li>手袋と筒の動き、紙を引く動きはCG演出です。紙の厚みや摩擦は省略しました。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    提供資料「15 道具の組み合わせ」52番をもとに制作。外部のイラスト、音源、楽曲は使用していません。企画構成と制作コードに生成AIを使用しました。犬はオリジナルの線画です。PythonとReportLabで図案を作り、ModernGLで反射を計算。Canvasで図解と字幕を描き、FFmpegで仕上げました。解説のナレーションはIrodori-TTSの男性Bです。本編は効果音のみ。紙や金属、寝息や犬の鳴き声は波形を合成して作りました。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>

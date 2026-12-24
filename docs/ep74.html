@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 74｜町の1軒が、手のひらの箱に</title>
+<meta name="description" content="朝のパン屋が光の粒になり、窓や屋根が木箱にはまっていきます。
+店先からカメラを引くと、箱の隣には店より大きなパンがひとつ。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第74回　町の1軒が、手のひらの箱に</h1>
+  <p class="sub">朝のパン屋が光の粒になり、窓や屋根が木箱にはまっていきます。
+店先からカメラを引くと、箱の隣には店より大きなパンがひとつ。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover74.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.74.0/video-ep74.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">1080×1920 / 32秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 47.22 MB。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.74.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep73.html">第73回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>前回は通知のたびに風船を大きくしました。今回はパン屋の大きさを固定し、カメラの位置と隣に置くものを変えて、小さくなったように見せます。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>パン屋を設計</td><td>赤い瓦、縞のひさし、ガラス戸、パンの棚をそれぞれ別の部品として作りました。Pythonで立体形状を作り、Blenderの編集用シーンにも同じ座標を使いました。</td></tr>
+    <tr><td>カメラを一周</td><td>店の前で扉を開き、カメラを横へ移動。隣の建物が手前に来る前に、背景を消しています。</td></tr>
+    <tr><td>点で形を描く</td><td>三角形の面積に応じて店と敷地に139,027点を置き、電線の3,200点を別に用意。順に電線を消し、店の色を戻します。</td></tr>
+    <tr><td>模型を組み立てる</td><td>木箱に壁、窓、扉、店のパン、ひさし、屋根、植木が着地する時刻をずらしました。</td></tr>
+    <tr><td>箱の外を見せる</td><td>17秒でカメラを冒頭の位置に戻し、角度を上げながら机の上へ引きます。</td></tr>
+    <tr><td>大きさの比較</td><td>切れ込みのあるパンを造形し、箱の隣に置きます。解説では別の角度からも撮影しました。</td></tr>
+    <tr><td>音</td><td>街の足音やベル、部品の着地音を合成。机が見えたら、通りの音から室内の音に切り替えます。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-74">リポジトリの project-74 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>本編の3D描画 750コマ</td><td>10.4秒</td></tr>
+    <tr><td>解説用の追加描画 480コマ</td><td>7.31秒</td></tr>
+    <tr><td>本編のMP4書き出し</td><td>43.47秒</td></tr>
+    <tr><td>解説のMP4書き出し</td><td>34.67秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep74-01.23s.jpg" alt="第74回の検証フレーム"><figcaption>ep74-01.23s</figcaption></figure>
+    <figure><img src="assets/ep74-09.99s.jpg" alt="第74回の検証フレーム"><figcaption>ep74-09.99s</figcaption></figure>
+    <figure><img src="assets/ep74-14.41s.jpg" alt="第74回の検証フレーム"><figcaption>ep74-14.41s</figcaption></figure>
+    <figure><img src="assets/ep74-19.78s.jpg" alt="第74回の検証フレーム"><figcaption>ep74-19.78s</figcaption></figure>
+    <figure><img src="assets/ep74-23.53s.jpg" alt="第74回の検証フレーム"><figcaption>ep74-23.53s</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>架空の建物をもとにしたCG表現です。実際の3Dスキャンの精度や、紙模型を組む工程は検証していません。</li>
+    <li>Blenderファイルの点群は編集用に間引いています。最終映像の木目、光の粒、焦点のぼけ、字幕は別工程です。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    提供資料「15 道具の組み合わせ」19番の翻案。実在のお店、店舗ロゴ、外部モデル、写真、楽曲を使っていません。構成と制作コードに生成AIを使用しました。PythonとBlenderで立体シーンを作り、ModernGLで描画、Canvasで字幕と図解を合成し、FFmpegで編集しました。本編と解説はIrodori-TTSの男性BによるAI音声です。効果音は自作です。書体はNoto Sans JPとNoto Serif JPを使用しました。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>

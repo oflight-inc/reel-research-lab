@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 72｜AIの絵を、職人が直す</title>
+<meta name="description" content="三人を迎えるお茶の絵に、職人役が赤い丸を三つ描きます。
+鉛筆の先に線を合わせる方法と、筆の動きに合わせて絵を切り替える方法を紹介します。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第72回　AIの絵を、職人が直す</h1>
+  <p class="sub">三人を迎えるお茶の絵に、職人役が赤い丸を三つ描きます。
+鉛筆の先に線を合わせる方法と、筆の動きに合わせて絵を切り替える方法を紹介します。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover72.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.72.0/video-ep72.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">1080×1920 / 32秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 22.71 MB。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.72.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep71.html">第71回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>前回は文字の形を重さに変えました。今回は絵をよく見る時間を4秒取り、視線が赤鉛筆の先から小さな茶葉に移るようにしました。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>初稿</td><td>水彩とガッシュの風合いで、急須からお茶を注ぐ手元を画像生成しました。</td></tr>
+    <tr><td>見る場所を決める</td><td>開いた茶筒と台にこぼれた茶葉を確認。お菓子は三人をもてなす場面に合わせて一皿から三皿へ変えます。</td></tr>
+    <tr><td>赤ペン</td><td>絵の座標で円の軌跡を作り、描き終えた点に鉛筆の先を合わせました。</td></tr>
+    <tr><td>手直し</td><td>元の絵を参照して手前を描き直し、筆の跡に沿って新しい絵を見せました。</td></tr>
+    <tr><td>比較</td><td>左右に元の絵と手直し後の絵を並べ、違いがある手前も拡大しました。</td></tr>
+    <tr><td>音</td><td>赤鉛筆や筆の音を合成し、台本をIrodori-TTSで読み上げました。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-72">リポジトリの project-72 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>本編の連番画像と音声からMP4を出力</td><td>10.43秒</td></tr>
+    <tr><td>解説の連番画像と音声からMP4を出力</td><td>10.61秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep72-03.2s-quiz.jpg" alt="第72回の検証フレーム"><figcaption>ep72-03.2s-quiz</figcaption></figure>
+    <figure><img src="assets/ep72-07.8s-lid.jpg" alt="第72回の検証フレーム"><figcaption>ep72-07.8s-lid</figcaption></figure>
+    <figure><img src="assets/ep72-14.3s-leaves.jpg" alt="第72回の検証フレーム"><figcaption>ep72-14.3s-leaves</figcaption></figure>
+    <figure><img src="assets/ep72-21.7s-sweet.jpg" alt="第72回の検証フレーム"><figcaption>ep72-21.7s-sweet</figcaption></figure>
+    <figure><img src="assets/ep72-26.9s-pair.jpg" alt="第72回の検証フレーム"><figcaption>ep72-26.9s-pair</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>職人役は台本による演出です。実在の職人の監修はありません。</li>
+    <li>元絵を参照して画像生成したため、手直し以外にも木目や器の細部に違いがあります。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    提供資料「15 道具の組み合わせ」56番の翻案。背景と手元は本作用に画像生成。職人役の声と解説にIrodori-TTS、文字にNoto Sans JPとNoto Serif JPを使用しました。効果音と短い旋律は自作です。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 68｜「質問ありますか？」のあとの、4秒</title>
+<meta name="description" content="同じ四秒を全体と四人の手元から見ます。
+メモを書く人と、質問を待つ進行役の思いが、二枚の紙でつながります。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第68回　「質問ありますか？」のあとの、4秒</h1>
+  <p class="sub">同じ四秒を全体と四人の手元から見ます。
+メモを書く人と、質問を待つ進行役の思いが、二枚の紙でつながります。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover68.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.68.0/video-ep68.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 8.52 MB。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.68.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep67.html">第67回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>前回の札ではカメラの向きを変えました。今回は同じ時刻を繰り返し、視点を変えるたびに少しずつ事情が分かる構成です。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>時間を決める</td><td>四秒を八つに区切り、四人の動きを半秒ごとに割り当てました。</td></tr>
+    <tr><td>役を描き分ける</td><td>青、緑、黄土、えんじの袖を用意し、四つの手元に同じ時間を渡します。</td></tr>
+    <tr><td>手書き</td><td>文字の線に沿ってペン先を動かし、すでに通った部分だけを紙に描きます。</td></tr>
+    <tr><td>編集</td><td>全員の四秒のあと、それぞれの手元を再生。進行役のメモは17秒で初めて見せます。</td></tr>
+    <tr><td>音</td><td>時計音を一秒間隔で四回。二枚のメモを並べたときは声だけにしました。</td></tr>
+    <tr><td>ループ</td><td>ノートが開くと最初の四分割に戻ります。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-68">リポジトリの project-68 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>本編のMP4書き出し</td><td>6.33秒</td></tr>
+    <tr><td>作成手順のMP4書き出し</td><td>6.25秒</td></tr>
+    <tr><td>文字なし版のMP4書き出し</td><td>6.55秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep68-03.90s.jpg" alt="第68回の検証フレーム"><figcaption>ep68-03.90s</figcaption></figure>
+    <figure><img src="assets/ep68-08.30s.jpg" alt="第68回の検証フレーム"><figcaption>ep68-08.30s</figcaption></figure>
+    <figure><img src="assets/ep68-12.85s.jpg" alt="第68回の検証フレーム"><figcaption>ep68-12.85s</figcaption></figure>
+    <figure><img src="assets/ep68-21.95s.jpg" alt="第68回の検証フレーム"><figcaption>ep68-21.95s</figcaption></figure>
+    <figure><img src="assets/ep68-24.40s.jpg" alt="第68回の検証フレーム"><figcaption>ep68-24.40s</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>手元は台本をもとに作画しました。手や筆圧は簡略化しています。</li>
+    <li>青と黄土の個別カットは、同じ四秒の中央三秒を使っています。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    依頼台本をもとにしたオリジナルCG。構成と作画プログラム、音の設計に生成AIを使用しました。映像はJavaScriptのCanvas、効果音はPythonで制作し、FFmpegで仕上げました。本編と作成手順の声はIrodori-TTSの男性Bです。書体はNoto Sans JPです。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>

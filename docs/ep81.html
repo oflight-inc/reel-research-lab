@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 81｜予定を入れすぎると、全部なくなるコップ</title>
+<meta name="description" content="予定ひとつを、青い水ひとさじに。4さじ入れても、まだ少し余裕があります。
+5さじ目で赤い線を越えると、底からいっせいに水が抜けます。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第81回　予定を入れすぎると、全部なくなるコップ</h1>
+  <p class="sub">予定ひとつを、青い水ひとさじに。4さじ入れても、まだ少し余裕があります。
+5さじ目で赤い線を越えると、底からいっせいに水が抜けます。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover81.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.81.0/video-ep81.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">1080×1920 / 32秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 8.70 MB。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.81.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep80.html">第80回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>前回は黒い板から少しずつ絵を出しました。今回はひとさじをきっかけに、一気に中身がなくなる瞬間を描きました。排水の途中で映像と水音を冒頭につないでいます。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>器と目印</td><td>透明な器の中央に管を隠し、その頂点に合わせて赤い線を引きました。</td></tr>
+    <tr><td>5つの予定</td><td>ひとさじ分を一定にし、4回で手前に止まり、5回で線を越える水位を設定しました。</td></tr>
+    <tr><td>水量の計算</td><td>1秒を600等分し、注ぐ量と流れ出る量の差から水面の高さを決めました。</td></tr>
+    <tr><td>音とループ</td><td>音階を注水ごとに上げ、排水時は下げました。水が流れる途中を動画の切れ目にして、動きと音の両方を確認しました。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-81">リポジトリの project-81 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>本編720コマのCG描画</td><td>8.95秒</td></tr>
+    <tr><td>本編のMP4書き出しと容量調整・確認</td><td>7.66秒</td></tr>
+    <tr><td>解説のMP4書き出しと容量調整・確認</td><td>9.07秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep81-00.06s.jpg" alt="第81回の検証フレーム"><figcaption>ep81-00.06s</figcaption></figure>
+    <figure><img src="assets/ep81-06.59s.jpg" alt="第81回の検証フレーム"><figcaption>ep81-06.59s</figcaption></figure>
+    <figure><img src="assets/ep81-13.30s.jpg" alt="第81回の検証フレーム"><figcaption>ep81-13.30s</figcaption></figure>
+    <figure><img src="assets/ep81-20.87s.jpg" alt="第81回の検証フレーム"><figcaption>ep81-20.87s</figcaption></figure>
+    <figure><img src="assets/ep81-22.46s.jpg" alt="第81回の検証フレーム"><figcaption>ep81-22.46s</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>管が水で満たされる時間と排水の速さは演出用の設定です。器の寸法や実際の流量を求める用途は想定していません。</li>
+    <li>しぶきと受け皿の波紋は別に描いており、受け皿の水位は変化しません。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    提供資料「15 道具の組み合わせ」74番の案をもとに制作。器と予定は架空のものです。書体はNoto Sans JPです。構成、図案、制作コードに生成AIを使用しました。Pythonで水量を計算し、ModernGLとCanvasで描画、FFmpegで編集と書き出しを行いました。音楽と水音は本作のために合成し、日本語解説にIrodori-TTS 男性Bを使用しました。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>
