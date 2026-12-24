@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 66｜同じメールを、2人が黒くぬったら</title>
+<meta name="description" content="同じ149字から残ったのは、朝の会議のことと、時間に余裕があること。
+ペンの動きに合わせてインクと音を作り、2枚を見比べる4秒間だけ静かにします。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第66回　同じメールを、2人が黒くぬったら</h1>
+  <p class="sub">同じ149字から残ったのは、朝の会議のことと、時間に余裕があること。
+ペンの動きに合わせてインクと音を作り、2枚を見比べる4秒間だけ静かにします。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover66.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.66.0/video-ep66.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">1080×1920 / 32秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 35.02 MB。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.66.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep65.html">第65回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>前回は会議の長さを町に置き換えました。今回は身近なメールを題材に、同じ文から違う言葉が残る様子を真上からの手元で描きました。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>原稿を重ねる</td><td>149字を14行に組み、2枚の文字位置をそろえる。</td></tr>
+    <tr><td>白い窓を決める</td><td>8行目の10字と7行目の13字をそれぞれ囲んでおく。</td></tr>
+    <tr><td>ペンを返す</td><td>角芯の軌跡に沿ってインクを置き、手首より少し遅れて袖を動かす。</td></tr>
+    <tr><td>音を合わせる</td><td>速さ、筆圧、浮き上がりに合わせて摩擦音を変える。</td></tr>
+    <tr><td>見比べる</td><td>本編では18〜22秒に声と効果音を止め、最後にお願いを1行で書き直す。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-66">リポジトリの project-66 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>本編のMP4変換</td><td>8.57秒</td></tr>
+    <tr><td>文字なし版のMP4変換</td><td>8.61秒</td></tr>
+    <tr><td>解説のMP4変換</td><td>8.87秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep66-01.30s_write.jpg" alt="第66回の検証フレーム"><figcaption>ep66-01.30s_write</figcaption></figure>
+    <figure><img src="assets/ep66-08.00s_morning.jpg" alt="第66回の検証フレーム"><figcaption>ep66-08.00s_morning</figcaption></figure>
+    <figure><img src="assets/ep66-11.30s_read.jpg" alt="第66回の検証フレーム"><figcaption>ep66-11.30s_read</figcaption></figure>
+    <figure><img src="assets/ep66-15.30s_time.jpg" alt="第66回の検証フレーム"><figcaption>ep66-15.30s_time</figcaption></figure>
+    <figure><img src="assets/ep66-19.75s_both.jpg" alt="第66回の検証フレーム"><figcaption>ep66-19.75s_both</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>緑の袖は、同じ範囲を短時間でぬる早送りの演出です。</li>
+    <li>手元はCGで、紙やペンの音は合成しています。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    架空の原稿を使用。BIZ UDゴシック太字と游ゴシック太字を使用。生成AIで用意した手、袖、ペン、木目をCGに使用。ナレーションはIrodori-TTS男性B。効果音は独自に合成し、BGMは使用していません。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>

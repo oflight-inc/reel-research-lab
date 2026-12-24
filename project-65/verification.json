@@ -1,0 +1,59 @@
+[
+  {
+    "file": "video.mp4",
+    "bytes": 46745207,
+    "seconds": 26,
+    "frames": 780,
+    "codec": [
+      "h264",
+      "aac"
+    ],
+    "specs": "1080×1920 / 26秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 46.75 MB",
+    "sha256": "a1d9f325fe56e15dd36de548d298e68bf90ddfffb10a0886b756551daa2e9123",
+    "sample_peak_dbfs": -3.61,
+    "integrated_lufs": -13.1,
+    "true_peak_dbtp": -3.6,
+    "verified_pts": 780,
+    "decoded_frames": 780,
+    "min_spatial_std": 33.35,
+    "voice": "Irodori-TTS take89",
+    "ai_voice": true,
+    "spoken_parts": 7,
+    "seam_frames": [
+      779,
+      0
+    ],
+    "seam_sha256_yuv": "4965e51ed1a45806fbe317aa6f47939341efacb1908f10aa51042a87fb791175",
+    "joined_frame_pixel_match": true,
+    "audio_boundary_step": 2.313895265615429e-06,
+    "warm_pixels_144x256_f540_570_582_600_637_779": [
+      0,
+      487,
+      1751,
+      4011,
+      7938,
+      0
+    ]
+  },
+  {
+    "file": "project/making.mp4",
+    "bytes": 38183564,
+    "seconds": 42,
+    "frames": 1260,
+    "codec": [
+      "h264",
+      "aac"
+    ],
+    "specs": "1080×1920 / 42秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 38.18 MB",
+    "sha256": "c8333ca2da0baef16727a831d00eb4a22b95ca60f5afc0b1aadc799220b101a8",
+    "sample_peak_dbfs": -5.94,
+    "integrated_lufs": -14.7,
+    "true_peak_dbtp": -5.9,
+    "verified_pts": 1260,
+    "decoded_frames": 1260,
+    "min_spatial_std": 59.1,
+    "voice": "Irodori-TTS take89",
+    "ai_voice": true,
+    "spoken_parts": 7
+  }
+]

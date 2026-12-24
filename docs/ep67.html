@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 67｜「大丈夫？」は、となりに座って聞く</title>
+<meta name="description" content="同じ札を正面、右、左の席から見ると、三つの言葉が現れます。
+20枚の板と40本の短冊を使った仕組みと、書類を引き取る手の動きを解説します。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第67回　「大丈夫？」は、となりに座って聞く</h1>
+  <p class="sub">同じ札を正面、右、左の席から見ると、三つの言葉が現れます。
+20枚の板と40本の短冊を使った仕組みと、書類を引き取る手の動きを解説します。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover67.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.67.0/video-ep67.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">1080×1920 / 36秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 11.32 MB。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.67.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep66.html">第66回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>第66回は同じ文面を二人が塗り分けました。今回は札を固定し、見る側が席を移ることで言葉が変わります。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>原稿</td><td>正面は200×140mm。左右の原稿は幅を1.5倍に伸ばし、15mm幅の短冊に20等分。</td></tr>
+    <tr><td>札</td><td>10mm間隔で立てた奥行き15mmの板に両側から割り当て、正面と左右33.91度のカメラで確認。</td></tr>
+    <tr><td>手元</td><td>指先と紙の接点を結び、下の32枚を残して上の32枚を曲げながら持ち上げる。</td></tr>
+    <tr><td>音と編集</td><td>紙の動きに擦れる音を合わせ、17〜21秒を無音に。冒頭と末尾の復号画素を照合。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-67">リポジトリの project-67 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>本編のMP4変換</td><td>9.09秒</td></tr>
+    <tr><td>文字なし版のMP4変換</td><td>9.46秒</td></tr>
+    <tr><td>解説のMP4変換</td><td>9.31秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep67-034-front.png" alt="第67回の検証フレーム"><figcaption>ep67-034-front</figcaption></figure>
+    <figure><img src="assets/ep67-212-right.png" alt="第67回の検証フレーム"><figcaption>ep67-212-right</figcaption></figure>
+    <figure><img src="assets/ep67-553-left.png" alt="第67回の検証フレーム"><figcaption>ep67-553-left</figcaption></figure>
+    <figure><img src="assets/ep67-671-lift.png" alt="第67回の検証フレーム"><figcaption>ep67-671-lift</figcaption></figure>
+    <figure><img src="assets/ep67-682-half.png" alt="第67回の検証フレーム"><figcaption>ep67-682-half</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>実物の組み立てと初見の人による読み取り時間の測定は未実施です。</li>
+    <li>斜めに移動する途中は、紙の複数の面が同時に見えます。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    自作CGと合成効果音。ナレーションはIrodori-TTS 男性B。書体はBIZ UDゴシック、Noto Sans JP、游明朝など。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>

@@ -421,3 +421,27 @@
 - 完成動画: [Release v0.64.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.64.0)（1080×1920 / 42秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 38.86 MB）
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep64.html
 - 制作過程: [project-64/](project-64/)
+
+## 第65回　会議を30分にしたら、町に日が当たった
+
+- 完成動画: [Release v0.65.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.65.0)（1080×1920 / 42秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 38.18 MB）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep65.html
+- 制作過程: [project-65/](project-65/)
+
+## 第66回　同じメールを、2人が黒くぬったら
+
+- 完成動画: [Release v0.66.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.66.0)（1080×1920 / 32秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 35.02 MB）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep66.html
+- 制作過程: [project-66/](project-66/)
+
+## 第67回　「大丈夫？」は、となりに座って聞く
+
+- 完成動画: [Release v0.67.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.67.0)（1080×1920 / 36秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 11.32 MB）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep67.html
+- 制作過程: [project-67/](project-67/)
+
+## 第70回　「いい感じに」を、4つの道具で
+
+- 完成動画: [Release v0.70.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.70.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 6.77 MB）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep70.html
+- 制作過程: [project-70/](project-70/)

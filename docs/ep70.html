@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 70｜「いい感じに」を、4つの道具で</title>
+<meta name="description" content="架空のパン屋「パンと星」の看板を、同じ位置で4通りに切り替えます。
+筆のかすれや文字の厚みを拡大し、印象が変わる仕組みを紹介します。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第70回　「いい感じに」を、4つの道具で</h1>
+  <p class="sub">架空のパン屋「パンと星」の看板を、同じ位置で4通りに切り替えます。
+筆のかすれや文字の厚みを拡大し、印象が変わる仕組みを紹介します。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover70.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.70.0/video-ep70.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 6.77 MB。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.70.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep69.html">第69回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>同じ言葉を軸に、平面の線と立体の質感を見比べる構成にしました。解説には実際の看板から切り出した拡大図を重ねました。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>共通の設計</td><td>1000×750の板に店名とパン、星を配置。4種類の看板を画面の同じ位置で切り替えます。</td></tr>
+    <tr><td>筆のかすれ</td><td>線幅と毛先の散らばりを変え、筆先に合わせて文字を順番に見せます。</td></tr>
+    <tr><td>細い線</td><td>店名をSVGの線で描き、余白を広く取ります。</td></tr>
+    <tr><td>紙ねんど風のCG</td><td>Blenderで文字を一つずつ太らせ、少し膨らみすぎてから戻る17段階をコマ撮り風に再生します。</td></tr>
+    <tr><td>金色の文字</td><td>ふちを丸め、照明を変えて描画した2枚を帯状に重ねて反射を移動させます。</td></tr>
+    <tr><td>音と編集</td><td>7つの声に合わせ、こする音、はじける音、短い旋律を重ねます。最後は吹き出しから冒頭の注文に戻ります。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-70">リポジトリの project-70 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>本編の連番と音声からMP4を作成</td><td>7.53秒</td></tr>
+    <tr><td>解説の連番と音声からMP4を作成</td><td>6.92秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep70-09.0s-brush.jpg" alt="第70回の検証フレーム"><figcaption>ep70-09.0s-brush</figcaption></figure>
+    <figure><img src="assets/ep70-14.0s-line.jpg" alt="第70回の検証フレーム"><figcaption>ep70-14.0s-line</figcaption></figure>
+    <figure><img src="assets/ep70-19.0s-clay.jpg" alt="第70回の検証フレーム"><figcaption>ep70-19.0s-clay</figcaption></figure>
+    <figure><img src="assets/ep70-24.0s-gold.jpg" alt="第70回の検証フレーム"><figcaption>ep70-24.0s-gold</figcaption></figure>
+    <figure><img src="assets/ep70-28.9s-reply.jpg" alt="第70回の検証フレーム"><figcaption>ep70-28.9s-reply</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>4枚から思い浮かべる店の違いについて、5人への聞き取りは未実施です。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    提供された企画資料「15 道具の組み合わせ」25番をもとに制作。店名は架空です。看板の図柄、音楽、効果音は本作用に制作。字幕にNoto Sans JPを使用。AI音声はIrodori-TTSです。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>
