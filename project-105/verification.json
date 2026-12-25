@@ -1,0 +1,44 @@
+[
+  {
+    "file": "video.mp4",
+    "bytes": 19265602,
+    "seconds": 24,
+    "frames": 720,
+    "codec": [
+      "h264",
+      "aac"
+    ],
+    "specs": "1080×1920 / 24秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 19.27 MB",
+    "sha256": "2887363fe8092982b1c497b4502d387a07d3a6e3e946a754f6c3a22a8d8e0b45",
+    "sample_peak_dbfs": -3.19,
+    "integrated_lufs": -15.7,
+    "true_peak_dbtp": -3.2,
+    "verified_pts": 720,
+    "decoded_frames": 720,
+    "min_spatial_std": 30.41,
+    "voice": "none",
+    "ai_voice": false,
+    "spoken_parts": 0
+  },
+  {
+    "file": "project/making.mp4",
+    "bytes": 22251010,
+    "seconds": 32,
+    "frames": 960,
+    "codec": [
+      "h264",
+      "aac"
+    ],
+    "specs": "1080×1920 / 32秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 22.25 MB",
+    "sha256": "41fe8f754ee9159510fd54f035e234cd7ce1e7e5df98bd748651b2ea7a85c48a",
+    "sample_peak_dbfs": -3.94,
+    "integrated_lufs": -15.6,
+    "true_peak_dbtp": -3.9,
+    "verified_pts": 960,
+    "decoded_frames": 960,
+    "min_spatial_std": 33.75,
+    "voice": "Irodori-TTS take89",
+    "ai_voice": true,
+    "spoken_parts": 8
+  }
+]

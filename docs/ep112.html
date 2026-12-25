@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 112｜ねんどのペンギン、出勤します。</title>
+<meta name="description" content="ねんどのペンギンが、机の上を駆けて鉛筆を跳び越えます。
+指の跡やかばんの揺れを作り、Unityで足を置いた位置を保つ方法を紹介します。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第112回　ねんどのペンギン、出勤します。</h1>
+  <p class="sub">ねんどのペンギンが、机の上を駆けて鉛筆を跳び越えます。
+指の跡やかばんの揺れを作り、Unityで足を置いた位置を保つ方法を紹介します。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover112.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.112.0/video-ep112.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">1080×1920 / 32秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 23.82 MB。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.112.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep111.html">第111回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>前回は箸を止めた後に豆腐が揺れる様子を描きました。今回はかばんを持つ小さな会社員が主役です。足は机に残し、かばんは体の後を追うように動かしました。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>形を作る</td><td>丸みのある体に目、くちばし、ネクタイと茶色いかばんを付け、表面に不ぞろいな曲線を重ねて指の跡を描きます。</td></tr>
+    <tr><td>足を置く</td><td>Unityで左右の足を机に置く場所と時刻を先に決め、踏んでいる間はその位置を保ちます。</td></tr>
+    <tr><td>鉛筆を跳び越す</td><td>かがんでから体を持ち上げ、足が鉛筆の上を越えることを確かめます。着地では一度体を縮めます。</td></tr>
+    <tr><td>動きと音をそろえる</td><td>足をつくコマに合わせて音を入れます。解説では机の上に左右で色の違う目印を付け、足もとを見せます。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-112">リポジトリの project-112 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>Unityでの動作計算と保存（起動時間を除く）</td><td>0.0731秒</td></tr>
+    <tr><td>接地と足の高さの確認</td><td>0.02272秒</td></tr>
+    <tr><td>造形と三角形データの保存</td><td>0.165秒</td></tr>
+    <tr><td>本編、解説と表紙の描画（1681枚）</td><td>45.2秒</td></tr>
+    <tr><td>本編のMP4書き出し・確認</td><td>12.49秒</td></tr>
+    <tr><td>解説のMP4書き出し・確認</td><td>14.94秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep112-01.40s.jpg" alt="第112回の検証フレーム"><figcaption>ep112-01.40s</figcaption></figure>
+    <figure><img src="assets/ep112-06.10s.jpg" alt="第112回の検証フレーム"><figcaption>ep112-06.10s</figcaption></figure>
+    <figure><img src="assets/ep112-11.55s.jpg" alt="第112回の検証フレーム"><figcaption>ep112-11.55s</figcaption></figure>
+    <figure><img src="assets/ep112-12.57s.jpg" alt="第112回の検証フレーム"><figcaption>ep112-12.57s</figcaption></figure>
+    <figure><img src="assets/ep112-20.86s.jpg" alt="第112回の検証フレーム"><figcaption>ep112-20.86s</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>実物のねんどのスキャンは行っていません。指の跡や形のゆがみはCGで作りました。</li>
+    <li>机と足の接地や鉛筆を越える高さは座標から検査しました。ねんど同士の接着や変形は物理的に再現していません。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    机とねんどはCGです。実物のスキャンは行わず、形と質感をコードで作りました。動きの計算にはUnityを、描画にはModernGLを使用しました。
+提供資料「15 道具の組み合わせ」31番をもとに制作。書体はNoto Sans JP。ペンギンと机のモデル、音楽と効果音はこの映像用に制作しました。台本と制作コードに生成AIを、解説にIrodori-TTSの男性声Bを使用しています。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>

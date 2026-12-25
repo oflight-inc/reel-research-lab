@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 113｜その恐竜の足音、もとは豆腐。</title>
+<meta name="description" content="豆腐を皿に置く音から、霧の森に響く恐竜の足音を作ります。
+同じ音を引き伸ばす前と後で、着地の印象を比べてみてください。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第113回　その恐竜の足音、もとは豆腐。</h1>
+  <p class="sub">豆腐を皿に置く音から、霧の森に響く恐竜の足音を作ります。
+同じ音を引き伸ばす前と後で、着地の印象を比べてみてください。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover113.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.113.0/video-ep113.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">1080×1920 / 32秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 21.81 MB。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.113.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep112.html">第112回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>前回はねんどのペンギンの足を机に着ける動きに注目しました。今回は四足歩行に合わせる音が主役です。豆腐と恐竜を上下に並べ、同じ着地を違う音で二度見せます。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>音を組み立てる</td><td>皿のような硬い響きと水気のある短い音を合成し、豆腐を置いたときの音を作ります。</td></tr>
+    <tr><td>再生速度を変える</td><td>最初の大きな波の直前を始まりにします。0.36秒の音を1.44秒に引き伸ばすと、音の高さも下がります。</td></tr>
+    <tr><td>奥行きを出す</td><td>低い音を強め、少しずつ遅れた音を重ねて森の反響を表現します。</td></tr>
+    <tr><td>着地を合わせる</td><td>足を着ける場所を先に決めてから脚を曲げます。地面に触れるコマで音を鳴らし、豆腐を皿に置く映像と並べます。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-113">リポジトリの project-113 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>効果音3種の合成と比較</td><td>0.05248秒</td></tr>
+    <tr><td>歩行と接地の計算</td><td>0.13491秒</td></tr>
+    <tr><td>造形と三角形データの保存</td><td>0.864秒</td></tr>
+    <tr><td>本編、解説と表紙の描画（1681枚）</td><td>62.7秒</td></tr>
+    <tr><td>本編のMP4書き出し・確認</td><td>12.41秒</td></tr>
+    <tr><td>解説のMP4書き出し・確認</td><td>14.84秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep113-00.64s.jpg" alt="第113回の検証フレーム"><figcaption>ep113-00.64s</figcaption></figure>
+    <figure><img src="assets/ep113-03.40s.jpg" alt="第113回の検証フレーム"><figcaption>ep113-03.40s</figcaption></figure>
+    <figure><img src="assets/ep113-08.62s.jpg" alt="第113回の検証フレーム"><figcaption>ep113-08.62s</figcaption></figure>
+    <figure><img src="assets/ep113-13.50s.jpg" alt="第113回の検証フレーム"><figcaption>ep113-13.50s</figcaption></figure>
+    <figure><img src="assets/ep113-18.52s.jpg" alt="第113回の検証フレーム"><figcaption>ep113-18.52s</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>豆腐と皿の音は合成による再現です。手元で録った台所の音との比較はしていません。</li>
+    <li>恐竜は架空のデザインです。足音や森の響きは映像に合わせて作った演出です。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    映像はCGです。豆腐と皿の音は合成で再現しました。実物の録音は使っていません。恐竜の姿や足音、森の響きは演出です。
+提供資料「15 道具の組み合わせ」32番をもとに制作。書体はNoto Sans JP、Noto Serif JP。恐竜と台所の造形、効果音はこの映像用に制作しました。台本と制作コードに生成AIを、解説にIrodori-TTSの男性声Bを使用しています。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>

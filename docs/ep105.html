@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 105｜AIの朝ごはん100枚。本当の朝と、どこがちがう？</title>
+<meta name="description" content="100枚の朝ごはんの中に、パンが見える絵は何枚？
+印をつけ終わると、隣の席にもう一つの朝が見えてきます。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第105回　AIの朝ごはん100枚。本当の朝と、どこがちがう？</h1>
+  <p class="sub">100枚の朝ごはんの中に、パンが見える絵は何枚？
+印をつけ終わると、隣の席にもう一つの朝が見えてきます。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover105.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.105.0/video-ep105.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">1080×1920 / 32秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 22.25 MB。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.105.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep104.html">第104回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>前回は引っ越しの3週間を3歩に重ねました。今回は同じ注文で描いた100枚の朝ごはんを、1枚ずつ紙のように見せてから机いっぱいに並べます。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>朝ごはんを頼む</td><td>日本の家庭にある朝食のイラストを指定。料理名を入れず、乱数の種だけを変えて100枚を生成しました。</td></tr>
+    <tr><td>パンを探す</td><td>生成順に縦横10枚ずつ並べます。パンと判別できたら絵に一つだけ印を付け、迷うものは別に記録しました。</td></tr>
+    <tr><td>空のお皿を置く</td><td>木の机に格子柄の布を敷き、光と影を計算して、朝食の絵の横に何ものっていないお皿を見せます。</td></tr>
+    <tr><td>調査の答えを見せる</td><td>朝食を食べる頻度は別の場面で紹介します。調査名、年、回答者の範囲と人数を添えました。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-105">リポジトリの project-105 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>100枚の生成処理の合計（試作を除く）</td><td>2505.195秒</td></tr>
+    <tr><td>本編、解説と表紙の描画（1681枚）</td><td>34.8秒</td></tr>
+    <tr><td>本編のMP4書き出し・確認</td><td>11.3秒</td></tr>
+    <tr><td>解説のMP4書き出し・確認</td><td>13.09秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep105-01.42s.jpg" alt="第105回の検証フレーム"><figcaption>ep105-01.42s</figcaption></figure>
+    <figure><img src="assets/ep105-06.17s.jpg" alt="第105回の検証フレーム"><figcaption>ep105-06.17s</figcaption></figure>
+    <figure><img src="assets/ep105-10.53s.jpg" alt="第105回の検証フレーム"><figcaption>ep105-10.53s</figcaption></figure>
+    <figure><img src="assets/ep105-13.37s.jpg" alt="第105回の検証フレーム"><figcaption>ep105-13.37s</figcaption></figure>
+    <figure><img src="assets/ep105-17.51s.jpg" alt="第105回の検証フレーム"><figcaption>ep105-17.51s</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>パンかどうかは絵を見た判断です。パンケーキなどとの区別が難しいものは、確認できた枚数に含めていません。</li>
+    <li>画像は1種類のモデルと1通りの指示で描かせた例です。食卓を描くように指定した100枚から、実際に朝食を食べる人の割合はわかりません。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    この100枚のうち、パンと確認できた絵は33枚。複数あっても1枚と数え、パンかどうか迷った43枚は含めていません。今回のモデルと指示で描いた絵に限った数です。
+
+朝食の頻度の出典　農林水産省「食育に関する意識調査報告書」（2026年3月） 24頁、問6、図2-5
+https://www.maff.go.jp/j/syokuiku/ishiki/r08/pdf/houkoku_3_2.pdf#page=9
+調査概要　https://www.maff.go.jp/j/syokuiku/ishiki/r08/pdf/houkoku_2_3.pdf#page=1
+2025年に全国の20歳以上を対象に行った調査で、回答者2,391人の11.0％が、朝食を「ほとんど食べない」と答えました。パンを描いた絵の枚数と、朝食を食べる頻度についての回答は別の数字です。
+提供資料「15 道具の組み合わせ」108番をもとに制作。書体はNoto Sans JP、Noto Serif JP。イラストはComfyUIとAnimaで生成。構成、台本、制作コードと画像の判定にも生成AIを使いました。解説の声はIrodori-TTSの男性声Bです。音楽と効果音は独自に合成しました。食卓と空の皿は実写撮影の代わりにCGで制作しています。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>

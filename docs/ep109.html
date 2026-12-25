@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 109｜鉛筆の道がつながると、町に電気がつく</title>
+<meta name="description" content="鉛筆が白い隙間を埋めると、紙の家の窓が一軒ずつともります。
+一本の曲線をもとに、芯の動き、点灯、紙に映る光を作る手順です。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第109回　鉛筆の道がつながると、町に電気がつく</h1>
+  <p class="sub">鉛筆が白い隙間を埋めると、紙の家の窓が一軒ずつともります。
+一本の曲線をもとに、芯の動き、点灯、紙に映る光を作る手順です。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover109.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.109.0/video-ep109.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">1080×1920 / 32秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 24.81 MB。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.109.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep108.html">第108回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>前回は歯車が軸に収まる瞬間に秒針と音を合わせました。今回は鉛筆の線がどの家まで続いているかを調べて、窓の光と三つの音を合わせました。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>道を描く</td><td>Illustratorで三軒の家を一本の線でつなぎ、家の手前で線を切ります。</td></tr>
+    <tr><td>町を組み立てる</td><td>壁と屋根を別々に作り、三軒の家を曲線に沿って置きます。</td></tr>
+    <tr><td>芯と線をそろえる</td><td>描く線の端と鉛筆の先を同じ座標で動かします。最後の隙間で一度、芯を紙から離します。</td></tr>
+    <tr><td>窓をともす</td><td>始点から道がつながった家だけを明るくし、紙にも窓枠の形に合わせて光を広げます。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-109">リポジトリの project-109 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>描線と点灯の判定・保存</td><td>0.0502秒</td></tr>
+    <tr><td>紙の町の形状を生成・保存</td><td>0.434秒</td></tr>
+    <tr><td>本編、解説と表紙の描画（1681枚）</td><td>58.24秒</td></tr>
+    <tr><td>本編のMP4書き出し・確認</td><td>12.13秒</td></tr>
+    <tr><td>解説のMP4書き出し・確認</td><td>14.44秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep109-00.83s.jpg" alt="第109回の検証フレーム"><figcaption>ep109-00.83s</figcaption></figure>
+    <figure><img src="assets/ep109-01.43s.jpg" alt="第109回の検証フレーム"><figcaption>ep109-01.43s</figcaption></figure>
+    <figure><img src="assets/ep109-06.66s.jpg" alt="第109回の検証フレーム"><figcaption>ep109-06.66s</figcaption></figure>
+    <figure><img src="assets/ep109-15.20s.jpg" alt="第109回の検証フレーム"><figcaption>ep109-15.20s</figcaption></figure>
+    <figure><img src="assets/ep109-20.16s.jpg" alt="第109回の検証フレーム"><figcaption>ep109-20.16s</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>実物の通電と紙の町の撮影はCGで表現しました。鉛筆の線に流れる電流や窓の明るさは未検証です。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    紙の町、鉛筆、消しゴム、窓の点灯はCGです。描いた線がつながったかを座標で判定しています。電源は使わず、実物の通電や明るさは検証していません。
+提供資料「15 道具の組み合わせ」81番をもとに制作。書体はNoto Sans JP、Noto Serif JP。町と道はオリジナルのデザインです。音楽と効果音はこの作品用に合成しました。台本と制作コードには生成AIを使用し、解説にはIrodori-TTSの男性声Bを使用しました。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>

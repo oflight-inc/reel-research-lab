@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 108｜欠けた歯車を、作り直す</title>
+<meta name="description" content="止まった時計にぐっと寄ると、朱色の歯車に小さな隙間が。
+歯を一枚戻した図面から立体を作り、軸に収まる瞬間に秒針と音を合わせます。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第108回　欠けた歯車を、作り直す</h1>
+  <p class="sub">止まった時計にぐっと寄ると、朱色の歯車に小さな隙間が。
+歯を一枚戻した図面から立体を作り、軸に収まる瞬間に秒針と音を合わせます。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover108.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.108.0/video-ep108.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">1080×1920 / 32秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 27.75 MB。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.108.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep107.html">第107回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>前回は付せんの位置を一枚ずつ入れ替えました。今回は三つの歯車の回転角を歯数から決め、連動する秒針と音で、時計が動き出す瞬間を描きました。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>欠けた場所を探す</td><td>止まった秒針から歯車の隙間へ寄り、失われた歯の輪郭を重ねます。</td></tr>
+    <tr><td>一周を24等分する</td><td>23枚に欠けた1枚を足し、15度ずつ同じ形を並べます。中央には直径4ミリの穴をあけます。</td></tr>
+    <tr><td>図面を立体にする</td><td>0.2ミリずつ12層に分けて、厚さが2.4ミリになる様子をCGで描きます。</td></tr>
+    <tr><td>時を刻む</td><td>歯車が軸に収まる17.60秒に最初の音を置きます。上と下の歯車は時計回り、中央は反時計回りに動かします。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-108">リポジトリの project-108 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>歯車の設計と形状の検査</td><td>0.558秒</td></tr>
+    <tr><td>Blenderでの形状・動きの作成と保存</td><td>0.857秒</td></tr>
+    <tr><td>本編、解説と表紙の描画（1681枚）</td><td>54.87秒</td></tr>
+    <tr><td>本編のMP4書き出し・確認</td><td>12.29秒</td></tr>
+    <tr><td>解説のMP4書き出し・確認</td><td>12.49秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep108-00.23s.jpg" alt="第108回の検証フレーム"><figcaption>ep108-00.23s</figcaption></figure>
+    <figure><img src="assets/ep108-03.40s.jpg" alt="第108回の検証フレーム"><figcaption>ep108-03.40s</figcaption></figure>
+    <figure><img src="assets/ep108-08.77s.jpg" alt="第108回の検証フレーム"><figcaption>ep108-08.77s</figcaption></figure>
+    <figure><img src="assets/ep108-13.90s.jpg" alt="第108回の検証フレーム"><figcaption>ep108-13.90s</figcaption></figure>
+    <figure><img src="assets/ep108-18.40s.jpg" alt="第108回の検証フレーム"><figcaption>ep108-18.40s</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>実物の造形や取り付け、修理は未検証です。映像用の模型で、動力や歯にかかる力は計算していません。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    架空の時計で部品の造形と交換を描いた映像です。実物の3Dプリントや修理、耐久性の確認は行っていません。
+提供資料「15 道具の組み合わせ」50番をもとに制作。書体はNoto Sans JP、Noto Serif JP。時計と歯車はオリジナルのCGです。台本と制作コードに生成AIを使用しました。解説の声はIrodori-TTSの男性声Bです。時計の音や旋律はこの映像用に合成しました。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>

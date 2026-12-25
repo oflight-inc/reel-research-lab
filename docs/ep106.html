@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 106｜音が、山になる</title>
+<meta name="description" content="にんじんを切るたび、まな板に小さな山が一つ。
+七つの打音を同じ基準で測って、雪の残る山並みを作ります。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第106回　音が、山になる</h1>
+  <p class="sub">にんじんを切るたび、まな板に小さな山が一つ。
+七つの打音を同じ基準で測って、雪の残る山並みを作ります。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover106.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.106.0/video-ep106.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">1080×1920 / 32秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 23.05 MB。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.106.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep105.html">第105回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>前回の朝食の絵に続いて、今回は台所の音に注目しました。七つの音から一つずつ山を作り、その間をカメラで巡ります。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>まな板の音を選ぶ</td><td>にんじんを切る録音から、強さの異なる七つの音を選び、聞き比べられる順に並べました。</td></tr>
+    <tr><td>音の強さを測る</td><td>左右の音を平均し、100分の1秒ごとに波の実効値を計算。各音の最大値に同じ倍率を掛けて山の高さを決めました。</td></tr>
+    <tr><td>尾根を刻む</td><td>打音を含む48区間を頂の周りに順番に並べ、値を斜面の凹凸に使います。Blenderで七つの山を作り、打音に合わせて高さを動かしました。</td></tr>
+    <tr><td>音の正体を見せる</td><td>木目、雪、緑の斜面を描き、最後に山があった場所でにんじんの輪切りを七つ見せます。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-106">リポジトリの project-106 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>音の解析と書き出し</td><td>0.139秒</td></tr>
+    <tr><td>Blenderでの形状・動きの作成と保存</td><td>0.832秒</td></tr>
+    <tr><td>本編、解説と表紙の描画（1681枚）</td><td>45.99秒</td></tr>
+    <tr><td>本編のMP4書き出し・確認</td><td>12.96秒</td></tr>
+    <tr><td>解説のMP4書き出し・確認</td><td>12.7秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep106-01.70s.jpg" alt="第106回の検証フレーム"><figcaption>ep106-01.70s</figcaption></figure>
+    <figure><img src="assets/ep106-06.30s.jpg" alt="第106回の検証フレーム"><figcaption>ep106-06.30s</figcaption></figure>
+    <figure><img src="assets/ep106-14.93s.jpg" alt="第106回の検証フレーム"><figcaption>ep106-14.93s</figcaption></figure>
+    <figure><img src="assets/ep106-17.50s.jpg" alt="第106回の検証フレーム"><figcaption>ep106-17.50s</figcaption></figure>
+    <figure><img src="assets/ep106-22.20s.jpg" alt="第106回の検証フレーム"><figcaption>ep106-22.20s</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>一つの録音の中での相対的な強さを使いました。実際の音圧や標高を表すものではありません。</li>
+    <li>斜面には波の強弱に加えて、岩らしい凹凸を付けています。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    録音　Erbsland-Music「Cutting a Carrot」／ Freesound（CC0 1.0）
+https://freesound.org/people/Erbsland-Music/sounds/634119/
+https://creativecommons.org/publicdomain/zero/1.0/
+公開試聴用の音源から七つの打音を抜き出し、順番と間隔を変えて使用しました。山の高さは、選んだ音の中での相対的な強さを表しています。
+提供資料「15 道具の組み合わせ」13番をもとに制作。書体はNoto Sans JP、Noto Serif JP。まな板、山、にんじんはCGです。台本と制作コードに生成AIを使用しました。解説の声はIrodori-TTSの男性声Bです。打音に添えた風や鳥の声、音楽は独自に合成しました。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>
