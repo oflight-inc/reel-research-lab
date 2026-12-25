@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 134｜本物と3Dを、1コマごと</title>
+<meta name="description" content="しま模様のフェルト玉が、木琴の上を跳ねていきます。
+12秒でぴたりと止め、隣り合う2コマを並べると、玉が入れ替わっていたことがわかります。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第134回　本物と3Dを、1コマごと</h1>
+  <p class="sub">しま模様のフェルト玉が、木琴の上を跳ねていきます。
+12秒でぴたりと止め、隣り合う2コマを並べると、玉が入れ替わっていたことがわかります。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover134.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.134.0/video-ep134.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">1080×1920 / 32秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 25.14 MB。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.134.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep133.html">第133回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>前回は実写の机にドット絵の住人を合成しました。今回は同じ玉を写真と3Dで用意し、形、明るさ、回転の角度を近づけて1コマごとに切り替えました。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>実物の輪郭を拾う</td><td>写真の右手前の玉を選びました。縁に沿って35点を取り、少しつぶれた形を残して切り抜きます。</td></tr>
+    <tr><td>縞に毛を重ねる</td><td>Blenderで輪郭をふくらませ、写真から取った縞の色を映しました。表面に沿って短く曲がる毛を27,000本重ねました。</td></tr>
+    <tr><td>明るさをそろえる</td><td>立体を描いた結果と写真を小さな範囲ごとに比べて、明るさと色を調整しました。交互に出すときは輪郭も共通にします。</td></tr>
+    <tr><td>木琴に合わせて弾ませる</td><td>玉の向きから一番下にくる点を計算し、鍵に触れる位置で木琴の音を鳴らします。同じ位置と角度で2コマを組にし、写真、3Dの順に並べました。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-134">リポジトリの project-134 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>写真の輪郭と色の抽出</td><td>0.373秒</td></tr>
+    <tr><td>立体作成・保存・描画（Blender起動を除く）</td><td>1.884秒</td></tr>
+    <tr><td>明るさと色の補正</td><td>0.4668秒</td></tr>
+    <tr><td>姿勢と鍵の接触の計算</td><td>0.4545秒</td></tr>
+    <tr><td>本編、解説と表紙の描画（1681枚）</td><td>69.28秒</td></tr>
+    <tr><td>本編の書き出しと容量確認</td><td>10.86秒</td></tr>
+    <tr><td>解説の書き出しと容量確認</td><td>13.16秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep134-00.54s.jpg" alt="第134回の検証フレーム"><figcaption>ep134-00.54s</figcaption></figure>
+    <figure><img src="assets/ep134-04.84s.jpg" alt="第134回の検証フレーム"><figcaption>ep134-04.84s</figcaption></figure>
+    <figure><img src="assets/ep134-09.58s.jpg" alt="第134回の検証フレーム"><figcaption>ep134-09.58s</figcaption></figure>
+    <figure><img src="assets/ep134-16.63s.jpg" alt="第134回の検証フレーム"><figcaption>ep134-16.63s</figcaption></figure>
+    <figure><img src="assets/ep134-20.40s.jpg" alt="第134回の検証フレーム"><figcaption>ep134-20.40s</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>実物を撮影した写真1枚を使ったコマアニメです。写真側の毛は回転しても形が変わりません。</li>
+    <li>写真で見えない裏側の模様は仮のものです。立体を回す場面では、形がわかるように網目を重ねています。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    玉の写真　Danielle Keller「Felted balls.jpg」
+Wikimedia Commons（Public domain (PD-self)）
+https://commons.wikimedia.org/wiki/File:Felted_balls.jpg
+実物を撮った写真1枚から右手前の玉を切り抜き、コマアニメにしました。3Dの縞の色にも同じ写真を使い、交互に映すときは輪郭と明るさを合わせています。木琴と背景はCGです。
+提供資料「15 道具の組み合わせ」22番をもとに制作。書体はNoto Sans JP。構成、台本、立体や映像、音の制作コードに生成AIを使用。音楽と効果音はこの動画用に合成しました。解説の声はIrodori-TTSの男性声Bです。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>

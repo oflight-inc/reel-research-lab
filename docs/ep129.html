@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 129｜折り紙が、泳ぐ</title>
+<meta name="description" content="赤い紙がひとりでに折れ、金魚になって泳ぎ出します。
+尾びれが残した波紋を追うと、金魚はそっと手のひらへ。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第129回　折り紙が、泳ぐ</h1>
+  <p class="sub">赤い紙がひとりでに折れ、金魚になって泳ぎ出します。
+尾びれが残した波紋を追うと、金魚はそっと手のひらへ。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover129.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.129.0/video-ep129.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">1080×1920 / 32秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 44.77 MB。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.129.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep128.html">第128回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>前回の猫は、刺しゅうの図案を10枚並べて動かしました。今回は１枚の紙を折る途中も見せ、ひと振りごとに波紋を残しながら、金魚がぐるりと泳ぐようにしました。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>展開図を作る</td><td>154×100ミリの紙の上下から39ミリずつ切り込む形を考えました。真ん中は22ミリ残し、尾びれの付け根にします。</td></tr>
+    <tr><td>角を折る</td><td>Blenderで折り目を回転の軸にしました。左の角は奥へ、背中とお腹、尾びれは手前へ。上下を少しずらして動かします。</td></tr>
+    <tr><td>表と裏を描き分ける</td><td>表には朱色の地に梅の花を、裏には金のうろこと白い模様を描きました。折り返す途中で裏の柄が見えてきます。</td></tr>
+    <tr><td>波紋を残す</td><td>尾びれの先が振り切れた位置を記録し、そこを中心に輪を広げました。手のひらへ着くと尾の振り幅を小さくします。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-129">リポジトリの project-129 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>Blenderの折り動作、展開図と形状の保存（起動を除く）</td><td>0.205秒</td></tr>
+    <tr><td>本編、解説と表紙の描画（1681枚）</td><td>32.58秒</td></tr>
+    <tr><td>本編の書き出しと容量調整</td><td>32.7秒</td></tr>
+    <tr><td>解説の書き出しと容量確認</td><td>15.04秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep129-04.40s.jpg" alt="第129回の検証フレーム"><figcaption>ep129-04.40s</figcaption></figure>
+    <figure><img src="assets/ep129-07.80s.jpg" alt="第129回の検証フレーム"><figcaption>ep129-07.80s</figcaption></figure>
+    <figure><img src="assets/ep129-10.70s.jpg" alt="第129回の検証フレーム"><figcaption>ep129-10.70s</figcaption></figure>
+    <figure><img src="assets/ep129-13.30s.jpg" alt="第129回の検証フレーム"><figcaption>ep129-13.30s</figcaption></figure>
+    <figure><img src="assets/ep129-19.60s.jpg" alt="第129回の検証フレーム"><figcaption>ep129-19.60s</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>実物の紙での折りやすさや折った形の保ち方は未確認です。</li>
+    <li>泳ぐ動きと波紋はアニメーションで表現しました。紙が実際に水に浮くことは確認していません。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    切り折り紙の形と模様は今回のために考案しました。作図はコードで、折る動きはBlenderで制作。紙と水面、手のひらはすべてCGです。実物を使った撮影はしていません。
+提供資料「15 道具の組み合わせ」11番をもとに制作。書体はNoto Sans JPとNoto Serif JP。本編と解説の構成、台本、描画と音の制作コードに生成AIを使いました。音楽・効果音は本作用に合成。解説はIrodori-TTSの男性声Bです。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>

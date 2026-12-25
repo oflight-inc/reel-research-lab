@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 126｜昼に食べたおにぎりは、いまどこ？</title>
+<meta name="description" content="お昼のおにぎりをひとくち。前掛けに映った光が、胃から小腸へと進みます。
+窓辺にまた昼が来ると、残った光はどこにいるでしょう？">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第126回　昼に食べたおにぎりは、いまどこ？</h1>
+  <p class="sub">お昼のおにぎりをひとくち。前掛けに映った光が、胃から小腸へと進みます。
+窓辺にまた昼が来ると、残った光はどこにいるでしょう？</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover126.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.126.0/video-ep126.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">1080×1920 / 32秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 22.05 MB。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.126.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep125.html">第125回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>前回の主役は上下するカメラ。今回は動く人物の肩と腰を追い、前掛けのしわに沿って光の道を曲げました。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>目安を調べる</td><td>消化の順番を確認し、時間は目安で個人差があることを字幕にしました。</td></tr>
+    <tr><td>光を分ける</td><td>Blenderで通り道を4本の曲線にし、吸収される栄養を淡い緑の光で、残って先に進むものを黄色の光で示しました。</td></tr>
+    <tr><td>布に合わせる</td><td>CGの人物の肩と腰につけた目印を映像用の別画像から検出。4点で囲んだ布を格子状に区切り、しわに沿わせました。</td></tr>
+    <tr><td>次の日のお昼へ</td><td>窓辺の時計と空の色を変えて、一日を進めます。翌日の昼に、大腸に残った光に寄ります。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-126">リポジトリの project-126 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>Blenderでの経路作成と出力（アプリの起動を除く）</td><td>0.33秒</td></tr>
+    <tr><td>4点の検出と投影先の計算</td><td>4.305秒</td></tr>
+    <tr><td>本編、解説と表紙の描画（1681枚）</td><td>56.6秒</td></tr>
+    <tr><td>本編のMP4書き出し・確認</td><td>9.99秒</td></tr>
+    <tr><td>解説のMP4書き出し・確認</td><td>11.94秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep126-00.06s.jpg" alt="第126回の検証フレーム"><figcaption>ep126-00.06s</figcaption></figure>
+    <figure><img src="assets/ep126-03.47s.jpg" alt="第126回の検証フレーム"><figcaption>ep126-03.47s</figcaption></figure>
+    <figure><img src="assets/ep126-06.57s.jpg" alt="第126回の検証フレーム"><figcaption>ep126-06.57s</figcaption></figure>
+    <figure><img src="assets/ep126-14.20s.jpg" alt="第126回の検証フレーム"><figcaption>ep126-14.20s</figcaption></figure>
+    <figure><img src="assets/ep126-20.26s.jpg" alt="第126回の検証フレーム"><figcaption>ep126-20.26s</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>消化にかかる時間や残る量には個人差があります。おにぎりの消化を実測した映像ではありません。</li>
+    <li>目印はCGの中で追跡しています。実際に人が着た服への投影や、手で目印が隠れる場合の追跡は未検証です。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    この映像は消化の仕組みを簡略化した模式図です。胃と小腸を通る平均約6時間という目安は一般的な食事についてのものです。時間は食事の内容や量、人によって変わります。翌日の昼にも一部が大腸に残る場合を描きました。光の数や位置は演出です。人物の撮影と実際の投影はCGに置き換えました。
+
+参考資料
+Mayo Clinic　Digestion: How long does it take?
+https://www.mayoclinic.org/diseases-conditions/indigestion/expert-answers/digestive-system/faq-20058340
+NIDDK　Your Digestive System &amp; How it Works
+https://www.niddk.nih.gov/health-information/digestive-diseases/digestive-system-how-it-works
+提供資料「15 道具の組み合わせ」111番をもとに制作。書体はNoto Sans JP。本編と解説の構成、台本、描画と音の制作コードに生成AIを使いました。音楽・効果音は本作用に合成。解説はIrodori-TTSの男性声Bです。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>

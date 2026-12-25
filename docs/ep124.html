@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 124｜どこまでけずったら、折れる？</title>
+<meta name="description" content="棚受けの材料を70％、44％、24％残して、同じ本を一冊ずつ載せます。
+たわみの目盛りが赤い線に届いたら、パキッ。CGの中だけのルールで、三つの形を比べました。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第124回　どこまでけずったら、折れる？</h1>
+  <p class="sub">棚受けの材料を70％、44％、24％残して、同じ本を一冊ずつ載せます。
+たわみの目盛りが赤い線に届いたら、パキッ。CGの中だけのルールで、三つの形を比べました。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover124.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.124.0/video-ep124.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">1080×1920 / 32秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 10.10 MB。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.124.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep123.html">第123回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>前回は小さな印字が紙の切れ目を飛び越えました。今回は三つの立体を同時に見せ、たわみの目盛りと本の冊数を並べました。最後の一つは、折れる瞬間をゆっくり見せます。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>力をかける位置を決める</td><td>棚受けを横から見た長方形を72×42のマスに分け、左端を固定。右上の同じ場所に、本の重みがかかるようにしました。</td></tr>
+    <tr><td>残す形を探す</td><td>マスごとに材料の量を変えてたわみを計算します。材料の合計を決め、たわみが小さくなるように配置を変えました。</td></tr>
+    <tr><td>立体にする</td><td>三つの断面に同じ厚みを付け、黄色、青緑、朱色に塗り分けました。横から見やすいように、透明なケースに一つずつ並べます。</td></tr>
+    <tr><td>折れる瞬間を描く</td><td>たわみが共通の目盛りに届いたときに、ギザギザの境目で部品を二つに分けます。散る破片や落ちる本もCGで動かしました。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-124">リポジトリの project-124 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>断面3種類の計算</td><td>16.884秒</td></tr>
+    <tr><td>3Dモデルの生成・検査</td><td>0.101秒</td></tr>
+    <tr><td>本編、解説と表紙の描画（1681枚）</td><td>74.44秒</td></tr>
+    <tr><td>本編のMP4書き出し・確認</td><td>9.06秒</td></tr>
+    <tr><td>解説のMP4書き出し・確認</td><td>11.34秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep124-01.30s.jpg" alt="第124回の検証フレーム"><figcaption>ep124-01.30s</figcaption></figure>
+    <figure><img src="assets/ep124-07.40s.jpg" alt="第124回の検証フレーム"><figcaption>ep124-07.40s</figcaption></figure>
+    <figure><img src="assets/ep124-08.83s.jpg" alt="第124回の検証フレーム"><figcaption>ep124-08.83s</figcaption></figure>
+    <figure><img src="assets/ep124-18.03s.jpg" alt="第124回の検証フレーム"><figcaption>ep124-18.03s</figcaption></figure>
+    <figure><img src="assets/ep124-21.50s.jpg" alt="第124回の検証フレーム"><figcaption>ep124-21.50s</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>たわみの比較には簡略化した平面の計算を使い、画面では変形の大きさを調整しています。</li>
+    <li>折れる線や破片の動きは演出です。実物の造形や破壊試験は行っていません。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    3Dプリンターでの造形と破壊試験はCGで表現しました。たわみの境目はこのアニメのために決めたものです。表示する冊数から実物の耐荷重は分かりません。
+提供資料「15 道具の組み合わせ」98番をもとに制作。書体はNoto Sans JP。本編と解説の構成、台本、描画と音の制作コードに生成AIを使いました。音楽・効果音は本作用に合成。解説はIrodori-TTSの男性声Bです。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>

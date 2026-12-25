@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 135｜かくした「あとでやる」が、上がってくる</title>
+<meta name="description" content="「あとでやる」と書いた紙の奥に、赤いだるまがひとつ。
+豆の下に隠したはずが、金曜にはてっぺんで「ただいま。」">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第135回　かくした「あとでやる」が、上がってくる</h1>
+  <p class="sub">「あとでやる」と書いた紙の奥に、赤いだるまがひとつ。
+豆の下に隠したはずが、金曜にはてっぺんで「ただいま。」</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover135.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.135.0/video-ep135.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">1080×1920 / 32秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 31.20 MB。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.135.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep134.html">第134回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>前回はフェルトの玉を写真と3Dで交互に見せました。今回は台の動きと粒の衝突を計算し、赤い玉が豆の間から顔を出す動きを物語にしました。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>用事に顔を描く</td><td>後回しにした用事を、赤い木の玉に見立てました。玉の回転に合わせて、だるまの眉やほっぺた、金の模様も傾きます。</td></tr>
+    <tr><td>びんの断面を作る</td><td>赤い玉を底に置き、大きさの少しずつ違う182粒を上から落としました。横から断面を見せ、底の玉が見えるようにします。</td></tr>
+    <tr><td>台を揺らす</td><td>重力、壁や粒との衝突、こすれ合いを計算しました。赤い玉には上向きの力を別途加えず、台の振幅や摩擦を変えて、顔が出る動きを選びました。</td></tr>
+    <tr><td>一週間に仕立てる</td><td>スローと早送りを組み合わせ、曜日ごとに同じ長さの間を置きます。解説では1粒に輪をつけ、玉の下に移るところを追います。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-135">リポジトリの project-135 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>粒と振動台の計算・データの保存</td><td>1.6593秒</td></tr>
+    <tr><td>再生位置の割り当てと確認</td><td>0.018秒</td></tr>
+    <tr><td>本編、解説と表紙の描画（1681枚）</td><td>39.69秒</td></tr>
+    <tr><td>本編の書き出しと容量確認</td><td>13.28秒</td></tr>
+    <tr><td>解説の書き出しと容量確認</td><td>14.74秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep135-01.18s.jpg" alt="第135回の検証フレーム"><figcaption>ep135-01.18s</figcaption></figure>
+    <figure><img src="assets/ep135-03.90s.jpg" alt="第135回の検証フレーム"><figcaption>ep135-03.90s</figcaption></figure>
+    <figure><img src="assets/ep135-10.90s.jpg" alt="第135回の検証フレーム"><figcaption>ep135-10.90s</figcaption></figure>
+    <figure><img src="assets/ep135-18.75s.jpg" alt="第135回の検証フレーム"><figcaption>ep135-18.75s</figcaption></figure>
+    <figure><img src="assets/ep135-21.15s.jpg" alt="第135回の検証フレーム"><figcaption>ep135-21.15s</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>奥行きを省いた断面の計算です。立体のびんで同じように動くかは確かめていません。</li>
+    <li>粒を丸い形で近似しました。衝突した瞬間には、計算の刻み幅による小さな重なりが残ります。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    びん、木の玉、豆、振動台はすべてCGです。実物の撮影と電子工作の代わりに、びんの断面で粒の動きを計算しました。食材やガラスは使っていません。曜日は物語の演出です。
+提供資料「15 道具の組み合わせ」76番をもとに制作。書体はNoto Sans JPとNoto Serif JP。構成と台本、物理計算、CG、音の制作コードに生成AIを使いました。音楽と効果音はこの作品用に合成し、解説の声にはIrodori-TTSの男性声Bを使用しました。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>

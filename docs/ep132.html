@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 132｜線がふくらむ</title>
+<meta name="description" content="案内マークの線がふくらみ、急に影が落ちます。
+看板が揺れる「雲のりば」に、絵とそっくりのゴンドラがやってきました。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第132回　線がふくらむ</h1>
+  <p class="sub">案内マークの線がふくらみ、急に影が落ちます。
+看板が揺れる「雲のりば」に、絵とそっくりのゴンドラがやってきました。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover132.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.132.0/video-ep132.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">1080×1920 / 32秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 31.64 MB。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.132.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep131.html">第131回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>前回はくぎが皿に落ちる瞬間と音を合わせました。今回は線を手前に浮かび上がらせ、その形から影を計算しました。最後は看板の絵と空を走るゴンドラが一緒に見える構図にしました。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>雲からつるす</td><td>Illustratorで雲とゴンドラのマークを描きました。14本の線の曲がり方と色を、立体を作るためのデータとして書き出します。</td></tr>
+    <tr><td>丸い断面をつなぐ</td><td>Blenderに曲線を読み込み、線の太さに合わせて丸い断面をつなぎます。端には小さな丸みを加えました。</td></tr>
+    <tr><td>影を落とす</td><td>最初は奥行きをほぼゼロにし、短い間にふくらませます。光の方向からも線を描き、看板のどこに影が落ちるかを求めます。</td></tr>
+    <tr><td>金色の下地を見せる</td><td>Photoshopで細かな粒やひっかき傷を４層に分けて重ねました。線の縁で塗装がすれ、金色が見えるようにしました。</td></tr>
+    <tr><td>空を走らせる</td><td>看板の上の金具に２本のつりひもを合わせます。奥の雲と山が見えてきたら、空を走る赤いゴンドラへ視線を移します。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-132">リポジトリの project-132 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>Illustratorの原画と制御点の保存</td><td>1.975秒</td></tr>
+    <tr><td>Blenderのモデル作成・保存（起動を除く）</td><td>0.482秒</td></tr>
+    <tr><td>Photoshopの質感作成と保存</td><td>5.209秒</td></tr>
+    <tr><td>本編、解説と表紙の描画（1681枚）</td><td>33.64秒</td></tr>
+    <tr><td>本編の書き出しと容量確認</td><td>13.05秒</td></tr>
+    <tr><td>解説の書き出しと容量確認</td><td>13.06秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep132-00.16s.jpg" alt="第132回の検証フレーム"><figcaption>ep132-00.16s</figcaption></figure>
+    <figure><img src="assets/ep132-01.40s.jpg" alt="第132回の検証フレーム"><figcaption>ep132-01.40s</figcaption></figure>
+    <figure><img src="assets/ep132-06.83s.jpg" alt="第132回の検証フレーム"><figcaption>ep132-06.83s</figcaption></figure>
+    <figure><img src="assets/ep132-12.76s.jpg" alt="第132回の検証フレーム"><figcaption>ep132-12.76s</figcaption></figure>
+    <figure><img src="assets/ep132-17.94s.jpg" alt="第132回の検証フレーム"><figcaption>ep132-17.94s</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>「雲のりば」は架空の乗り場です。雲、山、乗り物、看板の動きはすべてCGです。</li>
+    <li>看板は立体モデルです。空のゴンドラは正面から見た形を元に作画し、奥行きに合わせて大きさを変えています。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    「雲のりば」はこの作品のために作った架空の案内マークです。Illustratorで線を描き、Blenderで立体にして、Photoshopで塗装のすれを作りました。空と山、看板の揺れや光、ゴンドラは自作のCGです。
+提供資料「15 道具の組み合わせ」１番をもとに制作。書体はNoto Sans JP。構成と台本、原画・立体・動画・音を作るコードに生成AIを使いました。音楽と効果音はこの作品用に合成。解説はIrodori-TTSの男性声Bです。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>

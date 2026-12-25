@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 131｜ろうそくが、会議を終わらせる</title>
+<meta name="description" content="会議を短くするには、どうすればいい？
+ろうそくから最後のくぎが落ちる前に、あと１点だけ話したい人がいます。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第131回　ろうそくが、会議を終わらせる</h1>
+  <p class="sub">会議を短くするには、どうすればいい？
+ろうそくから最後のくぎが落ちる前に、あと１点だけ話したい人がいます。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover131.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.131.0/video-ep131.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">1080×1920 / 32秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 16.03 MB。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.131.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep130.html">第130回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>前回は鳥の長靴が地面に着く瞬間に体を沈ませました。今回は金属の音を鳴らすコマを先に決め、そこに向けて３本のくぎの落ち方と、発言しかける指の動きを作りました。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>話を区切る３つの音</td><td>冒頭で１本、議題が出たところで２本目、最後に人差し指が上がったところで３本目。皿が鳴るコマを先に決めます。</td></tr>
+    <tr><td>ろうそくを短くする</td><td>画面の中で上端を一定の速さで下げます。落ちるのに必要なコマ数を逆算して、くぎを置く高さを決めます。</td></tr>
+    <tr><td>皿の底を探す</td><td>くぎの向きと速さを変えながら、頭と先端のどちらが先に皿に届くかを計算します。２回目は小さく跳ねて止まります。</td></tr>
+    <tr><td>音の尾を残す</td><td>鋭い音と長く響く音を重ね、最初に皿に触れる瞬間と２回の跳ね返りに合わせます。最後の音の前で伴奏を休ませます。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-131">リポジトリの project-131 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>動きの計算と保存</td><td>0.107秒</td></tr>
+    <tr><td>本編、解説と表紙の描画（1681枚）</td><td>29.52秒</td></tr>
+    <tr><td>本編の書き出しと容量確認</td><td>12.76秒</td></tr>
+    <tr><td>解説の書き出しと容量確認</td><td>11.4秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep131-00.10s.jpg" alt="第131回の検証フレーム"><figcaption>ep131-00.10s</figcaption></figure>
+    <figure><img src="assets/ep131-01.07s.jpg" alt="第131回の検証フレーム"><figcaption>ep131-01.07s</figcaption></figure>
+    <figure><img src="assets/ep131-07.06s.jpg" alt="第131回の検証フレーム"><figcaption>ep131-07.06s</figcaption></figure>
+    <figure><img src="assets/ep131-16.94s.jpg" alt="第131回の検証フレーム"><figcaption>ep131-16.94s</figcaption></figure>
+    <figure><img src="assets/ep131-20.80s.jpg" alt="第131回の検証フレーム"><figcaption>ep131-20.80s</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>架空の会議を描いたCGアニメです。実際の火やくぎは使っていません。</li>
+    <li>くぎの落ち方は画面の中で作った動きです。ろうそくの燃焼時間や実際の落下速度は測っていません。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    台本のある架空の会議です。炎もくぎの落下もCGで表現しました。実際の火やくぎを使わず、燃焼時間も演出に合わせて設定しています。
+提供資料「15 道具の組み合わせ」78番をもとに制作。書体はNoto Sans JPとNoto Serif JP。構成、台本、映像と音を作るコードに生成AIを使いました。本編のセリフと解説の声はIrodori-TTSの男性声Bです。効果音と音楽はこの作品用に合成しました。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 127｜3Dを、紙に印刷してぬる</title>
+<meta name="description" content="スプーンがプリンに触れると、サクランボが少し遅れて揺れます。
+同じ動きを20枚のぬり絵にして、カラメルの光沢が鉛筆のざらつきに変わる瞬間を見せます。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第127回　3Dを、紙に印刷してぬる</h1>
+  <p class="sub">スプーンがプリンに触れると、サクランボが少し遅れて揺れます。
+同じ動きを20枚のぬり絵にして、カラメルの光沢が鉛筆のざらつきに変わる瞬間を見せます。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover127.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.127.0/video-ep127.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">1080×1920 / 32秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 30.47 MB。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.127.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep126.html">第126回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>前回は動く前掛けに光を映しました。今回は同じプリンを二通りに描き、皿のふちと赤い実の位置をそろえて質感の違いを見せます。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>上だけ揺らす</td><td>Blenderで底を皿に固定し、上に行くほど大きく曲がるように設定。サクランボの反応を少し遅らせました。</td></tr>
+    <tr><td>20枚を選ぶ</td><td>2秒分の動きを毎秒30コマで作り、3コマに1枚ずつ輪郭を取り出しました。ぬり絵はA4相当の画像1枚に4コマ、全部で5枚です。</td></tr>
+    <tr><td>紙と鉛筆を描く</td><td>線の向き、紙の粒、色の濃さを少しずつ変えて、ぬりむらを作りました。</td></tr>
+    <tr><td>揺れを重ねる</td><td>1枚を3コマずつ映し、毎秒10枚で再生。立体と色鉛筆を上下に並べてから、同じ画面で境目を動かします。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-127">リポジトリの project-127 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>Blenderでの形と動きの生成・保存（起動を除く）</td><td>0.583秒</td></tr>
+    <tr><td>立体60コマと輪郭20枚の描画</td><td>7.73秒</td></tr>
+    <tr><td>色鉛筆画と印刷シートの作成</td><td>1.3秒</td></tr>
+    <tr><td>本編、解説と表紙の合成（1681枚）</td><td>75.57秒</td></tr>
+    <tr><td>本編のMP4書き出し・確認</td><td>11.91秒</td></tr>
+    <tr><td>解説のMP4書き出し・確認</td><td>13.76秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep127-00.21s.jpg" alt="第127回の検証フレーム"><figcaption>ep127-00.21s</figcaption></figure>
+    <figure><img src="assets/ep127-06.94s.jpg" alt="第127回の検証フレーム"><figcaption>ep127-06.94s</figcaption></figure>
+    <figure><img src="assets/ep127-08.53s.jpg" alt="第127回の検証フレーム"><figcaption>ep127-08.53s</figcaption></figure>
+    <figure><img src="assets/ep127-10.21s.jpg" alt="第127回の検証フレーム"><figcaption>ep127-10.21s</figcaption></figure>
+    <figure><img src="assets/ep127-14.21s.jpg" alt="第127回の検証フレーム"><figcaption>ep127-14.21s</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>実際に印刷して手で色をぬった場合の発色や紙の反りは未検証です。</li>
+    <li>揺れは見た目を調整したアニメーションです。実物のプリンの硬さを測定していません。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    印刷、手で色をぬる工程、コマ撮りはCGで再現しています。撮影のための紙やインクは使っていません。プリンや皿、背景はすべてオリジナルです。
+提供資料「15 道具の組み合わせ」7番をもとに制作。書体はNoto Sans JP。本編と解説の構成、台本、描画と音の制作コードに生成AIを使いました。音楽・効果音は本作用に合成。解説はIrodori-TTSの男性声Bです。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>

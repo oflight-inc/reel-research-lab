@@ -1,0 +1,56 @@
+{
+  "episode": 126,
+  "title": "昼に食べたおにぎりは、いまどこ？",
+  "youtube_title": "おにぎりの旅を前掛けに映す。Blenderと４つの目印で作る消化のアニメ｜リール動画作成研究 126",
+  "youtube_description": "きょうのお昼に食べたおにぎり。あしたの同じ時間には、どこまで進んでいるでしょう？\n\nひとくちを光の丸に置き換えて、食道から胃、小腸、大腸へ。小腸で吸収される栄養と、残って先に進むものを、二つの色で描き分けました。\n\n解説では、Blenderで光の道を描き、肩と腰の４点を手がかりに前掛けのしわに沿わせる工程を紹介します。窓の空と時計で、次の昼までの一日を表しました。\n\nこの映像は消化の仕組みを簡略化した模式図です。胃と小腸を通る平均約6時間という目安は一般的な食事についてのものです。時間は食事の内容や量、人によって変わります。翌日の昼にも一部が大腸に残る場合を描きました。光の数や位置は演出です。人物の撮影と実際の投影はCGに置き換えました。\n\n参考資料\nMayo Clinic　Digestion: How long does it take?\nhttps://www.mayoclinic.org/diseases-conditions/indigestion/expert-answers/digestive-system/faq-20058340\nNIDDK　Your Digestive System & How it Works\nhttps://www.niddk.nih.gov/health-information/digestive-diseases/digestive-system-how-it-works\n\n本編と解説の構成、台本、描画と音の制作コードに生成AIを使いました。音楽・効果音は本作用に合成。解説はIrodori-TTSの男性声Bです。\n\n#Blender #アニメーション #動画の作り方",
+  "summary": "お昼のおにぎりをひとくち。前掛けに映った光が、胃から小腸へと進みます。\n窓辺にまた昼が来ると、残った光はどこにいるでしょう？",
+  "specs": "1080×1920 / 32秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 22.05 MB",
+  "changes": "前回の主役は上下するカメラ。今回は動く人物の肩と腰を追い、前掛けのしわに沿って光の道を曲げました。",
+  "how": [
+    [
+      "目安を調べる",
+      "消化の順番を確認し、時間は目安で個人差があることを字幕にしました。"
+    ],
+    [
+      "光を分ける",
+      "Blenderで通り道を4本の曲線にし、吸収される栄養を淡い緑の光で、残って先に進むものを黄色の光で示しました。"
+    ],
+    [
+      "布に合わせる",
+      "CGの人物の肩と腰につけた目印を映像用の別画像から検出。4点で囲んだ布を格子状に区切り、しわに沿わせました。"
+    ],
+    [
+      "次の日のお昼へ",
+      "窓辺の時計と空の色を変えて、一日を進めます。翌日の昼に、大腸に残った光に寄ります。"
+    ]
+  ],
+  "timings": [
+    [
+      "Blenderでの経路作成と出力（アプリの起動を除く）",
+      "0.33秒"
+    ],
+    [
+      "4点の検出と投影先の計算",
+      "4.305秒"
+    ],
+    [
+      "本編、解説と表紙の描画（1681枚）",
+      "56.6秒"
+    ],
+    [
+      "本編のMP4書き出し・確認",
+      "9.99秒"
+    ],
+    [
+      "解説のMP4書き出し・確認",
+      "11.94秒"
+    ]
+  ],
+  "issues": [
+    "消化にかかる時間や残る量には個人差があります。おにぎりの消化を実測した映像ではありません。",
+    "目印はCGの中で追跡しています。実際に人が着た服への投影や、手で目印が隠れる場合の追跡は未検証です。"
+  ],
+  "sources_note": "この映像は消化の仕組みを簡略化した模式図です。胃と小腸を通る平均約6時間という目安は一般的な食事についてのものです。時間は食事の内容や量、人によって変わります。翌日の昼にも一部が大腸に残る場合を描きました。光の数や位置は演出です。人物の撮影と実際の投影はCGに置き換えました。\n\n参考資料\nMayo Clinic　Digestion: How long does it take?\nhttps://www.mayoclinic.org/diseases-conditions/indigestion/expert-answers/digestive-system/faq-20058340\nNIDDK　Your Digestive System & How it Works\nhttps://www.niddk.nih.gov/health-information/digestive-diseases/digestive-system-how-it-works\n提供資料「15 道具の組み合わせ」111番をもとに制作。書体はNoto Sans JP。本編と解説の構成、台本、描画と音の制作コードに生成AIを使いました。音楽・効果音は本作用に合成。解説はIrodori-TTSの男性声Bです。",
+  "ai_audio": true,
+  "paid_promotion": false
+}
