@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 117｜1台が1秒止まると、最後の車は？</title>
+<meta name="description" content="車は時計回り。赤いランプはその逆へ。
+10台の模型で、発進までの待ち時間を4コマ変えたときの違いを見比べます。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第117回　1台が1秒止まると、最後の車は？</h1>
+  <p class="sub">車は時計回り。赤いランプはその逆へ。
+10台の模型で、発進までの待ち時間を4コマ変えたときの違いを見比べます。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover117.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.117.0/video-ep117.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">1080×1920 / 32秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 5.56 MB。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.117.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep116.html">第116回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>前回は画面のすき間で一人の姿を隠しました。今回は車の位置とランプに同じ計算結果を使い、車の進む向きと停止が伝わる向きを一画面で追えるようにしました。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>輪の道を作る</td><td>Blenderで走路と時計を作り、真上から見た模型に番号の付いた車を十台並べます。</td></tr>
+    <tr><td>前の車との間隔を調べる</td><td>全車の位置を一コマずつ計算します。中心どうしの間隔が38目盛り以下になると停止し、間隔が開いてから25コマ待ちます。</td></tr>
+    <tr><td>赤いランプを付ける</td><td>最初の車を一秒だけ止めます。十台それぞれが止まっている間だけ赤いランプを点灯させます。</td></tr>
+    <tr><td>時間を比べる</td><td>最初に止まったコマから再発進までを数えます。待ち時間を21コマにした場合も同じ手順で計算します。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-117">リポジトリの project-117 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>模型の追従計算と記録</td><td>0.16755秒</td></tr>
+    <tr><td>Blenderで走路を造形・描画</td><td>37.875秒</td></tr>
+    <tr><td>本編、解説と表紙の描画（1681枚）</td><td>26.43秒</td></tr>
+    <tr><td>本編のMP4書き出し・確認</td><td>8.67秒</td></tr>
+    <tr><td>解説のMP4書き出し・確認</td><td>9.21秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep117-01.47s.jpg" alt="第117回の検証フレーム"><figcaption>ep117-01.47s</figcaption></figure>
+    <figure><img src="assets/ep117-04.20s.jpg" alt="第117回の検証フレーム"><figcaption>ep117-04.20s</figcaption></figure>
+    <figure><img src="assets/ep117-08.70s.jpg" alt="第117回の検証フレーム"><figcaption>ep117-08.70s</figcaption></figure>
+    <figure><img src="assets/ep117-10.30s.jpg" alt="第117回の検証フレーム"><figcaption>ep117-10.30s</figcaption></figure>
+    <figure><img src="assets/ep117-18.77s.jpg" alt="第117回の検証フレーム"><figcaption>ep117-18.77s</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>発進と停止の二つの状態だけを使った模型です。加速や減速の途中の動きは省略しました。</li>
+    <li>模型の実機を使った計測は行っていません。車間や発進の決まりを変えると結果も変わります。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    模型はCGで表現しています。秒数はこの模型のルールで計算した値です。実際の道路での渋滞や停止時間を予測するものではありません。
+提供資料「15 道具の組み合わせ」80番をもとに制作。書体はNoto Sans JP。コース、車、音楽と効果音はこの作品用に制作しました。台本と制作コードに生成AIを、解説にIrodori-TTSの男性声Bを使用しています。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>

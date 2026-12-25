@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 116｜12枚の画面を、走りぬける</title>
+<meta name="description" content="赤い帽子を追って、朝から夜まで12枚の画面を駆け抜けます。
+人だけがすき間に消える瞬間を、切り抜く前の絵と見比べます。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第116回　12枚の画面を、走りぬける</h1>
+  <p class="sub">赤い帽子を追って、朝から夜まで12枚の画面を駆け抜けます。
+人だけがすき間に消える瞬間を、切り抜く前の絵と見比べます。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover116.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.116.0/video-ep116.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">1080×1920 / 32秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 13.24 MB。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.116.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep115.html">第115回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>前回は机と画面に同じカップを映して、時間をずらして消しました。今回は町の一枚絵を同時に十二の画面に映し、画面と画面の間に人を隠します。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>町を描く</td><td>空の色が朝から夜へ変わる四段の通りを一枚に描きます。</td></tr>
+    <tr><td>道を決める</td><td>十二台の画面を順に通り、最後は左端を風に乗って上るコースを作ります。</td></tr>
+    <tr><td>帽子を先に飛ばす</td><td>角では帽子が顔の外側を回り込むように動かします。</td></tr>
+    <tr><td>すき間に隠す</td><td>町を画面の形に切り抜きます。上段の一か所を広くとり、走る子が隠れた間も帽子が先に見えるようにします。</td></tr>
+    <tr><td>音を付ける</td><td>画面内での着地を拾い、そのコマに足音を合わせます。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-116">リポジトリの project-116 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>町の原画を描画・保存</td><td>0.7407秒</td></tr>
+    <tr><td>移動経路の計算と保存</td><td>0.03182秒</td></tr>
+    <tr><td>本編、解説と表紙の描画（1681枚）</td><td>30.0秒</td></tr>
+    <tr><td>本編のMP4書き出し・確認</td><td>15.02秒</td></tr>
+    <tr><td>解説のMP4書き出し・確認</td><td>11.22秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep116-01.97s.jpg" alt="第116回の検証フレーム"><figcaption>ep116-01.97s</figcaption></figure>
+    <figure><img src="assets/ep116-03.14s.jpg" alt="第116回の検証フレーム"><figcaption>ep116-03.14s</figcaption></figure>
+    <figure><img src="assets/ep116-05.97s.jpg" alt="第116回の検証フレーム"><figcaption>ep116-05.97s</figcaption></figure>
+    <figure><img src="assets/ep116-10.34s.jpg" alt="第116回の検証フレーム"><figcaption>ep116-10.34s</figcaption></figure>
+    <figure><img src="assets/ep116-21.77s.jpg" alt="第116回の検証フレーム"><figcaption>ep116-21.77s</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>机と端末をCGで再現したため、実際の端末を十二台使ったときの画面の明るさや再生時刻の差は検証していません。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    机と12台の端末はCGです。画面はすべてこの作品のためにデザインしました。
+提供資料「15 道具の組み合わせ」53番をもとに制作。書体はNoto Sans JP。登場人物や町の絵、音楽と効果音は今回のために制作しました。台本と制作コードに生成AIを、解説の声にIrodori-TTSの男性声Bを使用しています。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 122｜40枚の紙に、明かり</title>
+<meta name="description" content="白い紙を40枚。横から見ると、切り抜いた枝も橋も一枚ずつ離れています。
+奥の光がともると、山の間に月が浮かび、川にも金色の光が続きます。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第122回　40枚の紙に、明かり</h1>
+  <p class="sub">白い紙を40枚。横から見ると、切り抜いた枝も橋も一枚ずつ離れています。
+奥の光がともると、山の間に月が浮かび、川にも金色の光が続きます。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover122.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.122.0/video-ep122.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">1080×1920 / 32秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 18.43 MB。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.122.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep121.html">第121回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>前回はカメラが段ボールの町の中を進みました。今回は額を横から見せ、紙の間隔と切り口の重なりで、手前の枝から遠い山までの奥行きを作りました。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>図案を分ける</td><td>両側に枝を伸ばし、川の奥に町と山を置きました。月の中心と川の光が縦に並ぶように構図を決めました。</td></tr>
+    <tr><td>40枚を重ねる</td><td>自作の輪郭をIllustratorで一枚ずつ別のレイヤーに組みました。窓や水面の光が通る部分は穴として残します。</td></tr>
+    <tr><td>明かりをともす</td><td>月の穴を奥の紙ほど少し小さくし、縁に淡い光の輪を描きました。次に家の窓と橋の明かりをともします。</td></tr>
+    <tr><td>川に光を映す</td><td>手前から23枚目の紙に細長い切れ目を並べ、光の筋が橋の下から手前に続くようにしました。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-122">リポジトリの project-122 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>Illustratorのレイヤー作成・保存（起動を除く）</td><td>2.706秒</td></tr>
+    <tr><td>輪郭の確認と40枚の画像化</td><td>0.593秒</td></tr>
+    <tr><td>切り口と影の描画準備</td><td>1.46秒</td></tr>
+    <tr><td>本編、解説と表紙の描画（1681枚）</td><td>32.84秒</td></tr>
+    <tr><td>本編のMP4書き出し・確認</td><td>10.86秒</td></tr>
+    <tr><td>解説のMP4書き出し・確認</td><td>11.32秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep122-00.80s.jpg" alt="第122回の検証フレーム"><figcaption>ep122-00.80s</figcaption></figure>
+    <figure><img src="assets/ep122-04.35s.jpg" alt="第122回の検証フレーム"><figcaption>ep122-04.35s</figcaption></figure>
+    <figure><img src="assets/ep122-09.30s.jpg" alt="第122回の検証フレーム"><figcaption>ep122-09.30s</figcaption></figure>
+    <figure><img src="assets/ep122-13.50s.jpg" alt="第122回の検証フレーム"><figcaption>ep122-13.50s</figcaption></figure>
+    <figure><img src="assets/ep122-17.55s.jpg" alt="第122回の検証フレーム"><figcaption>ep122-17.55s</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>紙の厚みや光の色は、画面の中で景色を見分けやすくするために調整しています。紙の透過率を測定したものではありません。</li>
+    <li>枝先や星には細い形があります。実物の紙で切り出せるかは未確認です。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    図案はこの作品のために描きました。紙の切り出し、重ね合わせ、照明はCGです。紙や照明の実物、火は使っていません。
+提供資料「15 道具の組み合わせ」29番をもとに制作。書体はNoto Sans JP、Noto Serif JP。本編と解説の構成、台本、描画と音の制作コードに生成AIを使いました。音楽・効果音は本作用に合成。解説はIrodori-TTSの男性声Bです。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 121｜段ボールの町に、入る</title>
+<meta name="description" content="赤鉛筆の先にある小さな入口をくぐると、紙の電車が大通りを横切ります。
+机から時計台の上まで、カメラを一度も切り替えずに旅します。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第121回　段ボールの町に、入る</h1>
+  <p class="sub">赤鉛筆の先にある小さな入口をくぐると、紙の電車が大通りを横切ります。
+机から時計台の上まで、カメラを一度も切り替えずに旅します。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover121.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.121.0/video-ep121.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">1080×1920 / 32秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 32.98 MB。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.121.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep120.html">第120回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>前回は町を上から眺め、地形と道を見比べました。今回は机の高さから町の中に入り、手前の旗と遠くの時計台の見え方が変わる様子で、通りの奥行きを伝えます。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>段ボールを組む</td><td>色の違う紙の板で家を組み、入口の上には波形の紙を挟みました。横に赤鉛筆を置いて、大きさを想像できるようにします。</td></tr>
+    <tr><td>小さな入口を通る</td><td>Unityで町の形を箱に置き換え、カメラを机の近くまで下げます。入口を通る間に壁や天井に触れないことを確かめました。</td></tr>
+    <tr><td>鐘を二度鳴らす</td><td>紙の電車を左から右へ走らせ、通りの中央を横切る瞬間に二度目の鐘を合わせました。車輪の音も左から右へ動きます。</td></tr>
+    <tr><td>空から机へ戻る</td><td>時計台を見上げてから、屋根を越えて引いていきます。カメラと赤い秒針の最後の位置を冒頭に合わせました。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-121">リポジトリの project-121 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>Unityでのシーン作成と動きの保存（起動を除く）</td><td>0.0572秒</td></tr>
+    <tr><td>町の造形と保存</td><td>0.125秒</td></tr>
+    <tr><td>本編、解説と表紙の描画（1681枚）</td><td>34.98秒</td></tr>
+    <tr><td>本編のMP4書き出し・確認</td><td>12.67秒</td></tr>
+    <tr><td>解説のMP4書き出し・確認</td><td>14.37秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep121-00.70s.jpg" alt="第121回の検証フレーム"><figcaption>ep121-00.70s</figcaption></figure>
+    <figure><img src="assets/ep121-04.30s.jpg" alt="第121回の検証フレーム"><figcaption>ep121-04.30s</figcaption></figure>
+    <figure><img src="assets/ep121-08.70s.jpg" alt="第121回の検証フレーム"><figcaption>ep121-08.70s</figcaption></figure>
+    <figure><img src="assets/ep121-11.90s.jpg" alt="第121回の検証フレーム"><figcaption>ep121-11.90s</figcaption></figure>
+    <figure><img src="assets/ep121-17.30s.jpg" alt="第121回の検証フレーム"><figcaption>ep121-17.30s</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>段ボールの切り口や繊維はCGで表現しました。実物を切ったときのたわみや糊の跡までは再現していません。</li>
+    <li>最後に町から離れる間は、ループに合わせて時計の秒針を早回しにしています。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    この町は架空のCG模型です。実物の段ボールを撮影・スキャンする工程は、紙の層や通りを立体で組み立てる方法に置き換えました。
+提供資料「15 道具の組み合わせ」23番をもとに制作。書体はNoto Sans JP、Noto Serif JP。本編と解説の構成、台本、描画と音の制作コードに生成AIを使いました。音楽・効果音は本作用に合成。解説はIrodori-TTSの男性声Bです。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>

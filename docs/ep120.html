@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 120｜なぜ、この道だけ曲がっているのか</title>
+<meta name="description" content="原宿をくねくねと通る遊歩道。町の模型から建物を外し、水をひとすじ流してみました。
+今の道と水の線を見比べて、昔の川の手がかりを探します。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第120回　なぜ、この道だけ曲がっているのか</h1>
+  <p class="sub">原宿をくねくねと通る遊歩道。町の模型から建物を外し、水をひとすじ流してみました。
+今の道と水の線を見比べて、昔の川の手がかりを探します。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover120.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.120.0/video-ep120.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">1080×1920 / 32秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 23.37 MB。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.120.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep119.html">第119回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>前回は息を光の粒で描きました。今回は標高を立体に起こし、模型を真上から傾けて谷を見せます。上からの画面に戻ると、同じ場所に昔の空中写真が重なります。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>道をなぞる</td><td>標準地図で、表参道と交わる旧渋谷川遊歩道の一部を読み取り、黄色の線で示しました。</td></tr>
+    <tr><td>模型を作る</td><td>標高の抜けを周りの値で補い、表面をなめらかにしました。低い帯を見つけやすいよう、高さを強調して描きます。</td></tr>
+    <tr><td>水を流す</td><td>くぼみは水があふれる高さまで満たし、周囲八方向で下りが最も急な方へ進みます。道の位置はこの計算に使いません。</td></tr>
+    <tr><td>二本の線を重ねる</td><td>今の道と模型の流れが離れる場所に寄ります。道の来歴は、昔の空中写真と渋谷区の資料を合わせて確認しました。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-120">リポジトリの project-120 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>地形と水の経路の計算・保存</td><td>0.773秒</td></tr>
+    <tr><td>町の形と道の描画準備</td><td>0.97秒</td></tr>
+    <tr><td>本編、解説と表紙の描画（1681枚）</td><td>32.42秒</td></tr>
+    <tr><td>本編のMP4書き出し・確認</td><td>9.7秒</td></tr>
+    <tr><td>解説のMP4書き出し・確認</td><td>11.0秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep120-01.10s.jpg" alt="第120回の検証フレーム"><figcaption>ep120-01.10s</figcaption></figure>
+    <figure><img src="assets/ep120-07.10s.jpg" alt="第120回の検証フレーム"><figcaption>ep120-07.10s</figcaption></figure>
+    <figure><img src="assets/ep120-13.60s.jpg" alt="第120回の検証フレーム"><figcaption>ep120-13.60s</figcaption></figure>
+    <figure><img src="assets/ep120-18.90s.jpg" alt="第120回の検証フレーム"><figcaption>ep120-18.90s</figcaption></figure>
+    <figure><img src="assets/ep120-22.30s.jpg" alt="第120回の検証フレーム"><figcaption>ep120-22.30s</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>家や並木は模式的に配置しました。黄色の線は地図から読み取った遊歩道のおおよその位置です。</li>
+    <li>水色の線は現在の標高を加工した模型での計算です。過去の川の正確な位置や、今の排水の様子は示しません。</li>
+    <li>空中写真は1936〜1942年頃の資料で、撮影年は特定していません。写真だけでは川筋を追いにくい部分があります。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    旧渋谷川遊歩道の一部を扱っています。実写に代えてCGの町を作り、古地図の代わりに空中写真を使いました。町は模式図で、地形の高さを強調しています。水の線は模型の上の計算です。昔の川の正確な位置や実際の水の流れを示すものではありません。
+
+出典　国土地理院の地理院タイル（標高タイル・標準地図・1936〜1942年頃の空中写真）を加工して作成
+https://maps.gsi.go.jp/development/ichiran.html
+
+遊歩道と渋谷川の来歴
+渋谷区「通りの名前」旧渋谷川遊歩道
+https://www.city.shibuya.tokyo.jp/bunka/bunkazai/bunkazai/street.html
+渋谷区立図書館「渋谷の川筋をたどってみる一冊」
+https://www.lib.city.shibuya.tokyo.jp/shibuya/shibuya-more/river-line/
+提供資料「15 道具の組み合わせ」109番をもとに制作。書体はNoto Sans JP、Noto Serif JP。本編と解説の構成、台本、描画と音の制作コードに生成AIを使いました。音楽・効果音は本作用に合成。解説はIrodori-TTSの男性声Bです。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>

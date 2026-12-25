@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 119｜ろうそくを消せる、ひらがなはどれ？</title>
+<meta name="description" content="四つのひらがなが、ろうそくと対決。最後に飛び出したのは、水色に輝く息の玉。
+火が消えた後の白い煙が、勝った一文字の一部になります。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第119回　ろうそくを消せる、ひらがなはどれ？</h1>
+  <p class="sub">四つのひらがなが、ろうそくと対決。最後に飛び出したのは、水色に輝く息の玉。
+火が消えた後の白い煙が、勝った一文字の一部になります。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover119.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.119.0/video-ep119.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">1080×1920 / 32秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 14.20 MB。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.119.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep118.html">第118回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>前回は手順メモに合わせて人形の手を動かしました。今回は一音ごとに口もとと粒の形を変え、輪を描く息にカメラを寄せて、動きをゆっくり見せています。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>口もとを描く</td><td>四つの音が始まるコマに合わせて、横から見た唇の開きと突き出し方を変えます。</td></tr>
+    <tr><td>息を光の粒にする</td><td>水色の粒を一度に最大1,200個動かします。先に散る粒、細い筋、広がる波を別々の形で描きました。</td></tr>
+    <tr><td>輪の内側を見せる</td><td>「ぱ」では輪に沿って粒を回しながら、まとまりごと前に進めます。解説では三つの粒を追いかけ、通った道に線を引きました。</td></tr>
+    <tr><td>火を消す</td><td>炎を横へ曲げて短くし、ろうの明るさも一緒に落とします。煙の輪が「ぱ」の丸印になるように、最後の文字を配置しました。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-119">リポジトリの project-119 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>粒の軌道と炎の動きの計算・保存</td><td>0.534秒</td></tr>
+    <tr><td>本編、解説と表紙の描画（1681枚）</td><td>37.44秒</td></tr>
+    <tr><td>本編のMP4書き出し・確認</td><td>8.17秒</td></tr>
+    <tr><td>解説のMP4書き出し・確認</td><td>9.05秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep119-01.40s.jpg" alt="第119回の検証フレーム"><figcaption>ep119-01.40s</figcaption></figure>
+    <figure><img src="assets/ep119-06.63s.jpg" alt="第119回の検証フレーム"><figcaption>ep119-06.63s</figcaption></figure>
+    <figure><img src="assets/ep119-09.43s.jpg" alt="第119回の検証フレーム"><figcaption>ep119-09.43s</figcaption></figure>
+    <figure><img src="assets/ep119-13.20s.jpg" alt="第119回の検証フレーム"><figcaption>ep119-13.20s</figcaption></figure>
+    <figure><img src="assets/ep119-20.90s.jpg" alt="第119回の検証フレーム"><figcaption>ep119-20.90s</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>ひらがなごとの息の広がりや勝ち負けは、物語のために決めた設定です。実際の発音の違いを測っていません。</li>
+    <li>息を粒の動き、炎と煙を画面上の形と光で表現しました。燃焼や気流の数値解析は行っていません。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    火や息の見え方、勝ち負けはこの作品だけの設定です。すべてCGで描いた空想の対決です。実際に火を使った撮影や、息の強さの測定は行っていません。
+提供資料「15 道具の組み合わせ」96番をもとに制作。書体はNoto Sans JP、Noto Serif JP。台本と制作コードに生成AIを使用しました。作画、音楽、効果音は本作用に制作。本編の四音と解説のナレーションはIrodori-TTSの男性声Bです。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>
