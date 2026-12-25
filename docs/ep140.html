@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 140｜歩いた道が、1頭の犬になる</title>
+<meta name="description" content="赤い帽子の散歩人が、隣の通りを何度も引き返します。
+町の真上までカメラを引くと、遠回りの理由が一目でわかります。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第140回　歩いた道が、1頭の犬になる</h1>
+  <p class="sub">赤い帽子の散歩人が、隣の通りを何度も引き返します。
+町の真上までカメラを引くと、遠回りの理由が一目でわかります。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover140.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.140.0/video-ep140.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">1080×1920 / 32秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 14.05 MB。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.140.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep139.html">第139回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>前回は地層とケーキの切り口を正面から見比べました。今回は歩く人を斜め上から追い、最後に町を真上から見て、赤い線に隠れた犬を見つける構成です。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>町に道を引く</td><td>縦横の通りに公園の斜め道を加え、1,155か所の交差点をつないで架空の町を作りました。</td></tr>
+    <tr><td>下絵を道に合わせる</td><td>横を向いた犬の下絵に33個の目印を置き、近くの交差点に移しました。目印から次の目印までは、距離が短く、下絵から離れにくい道を優先して探します。</td></tr>
+    <tr><td>赤いひもを作る</td><td>交差点で少しずつ方向が変わるように角を丸め、Blenderで線に沿って円形の断面を並べました。</td></tr>
+    <tr><td>散歩の跡を残す</td><td>赤い帽子の人が進んだ分だけひもを見せました。カメラは少し遠くからついていき、曲がるたびに画面が大きく揺れないようにしました。</td></tr>
+    <tr><td>真上へ引く</td><td>出発点で線が閉じたら、カメラを上げて町の色を淡くします。犬の目と鼻に続けて、青緑の首輪に小さな名札をつけました。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-140">リポジトリの project-140 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>地図・経路の生成と経路の確認</td><td>0.07914秒</td></tr>
+    <tr><td>Blenderでひもを作成・保存（起動を除く）</td><td>0.2277秒</td></tr>
+    <tr><td>町と歩行者の立体モデルの生成</td><td>0.341秒</td></tr>
+    <tr><td>移動の記録と足元の確認</td><td>0.3082秒</td></tr>
+    <tr><td>本編、解説と表紙の描画（1681枚）</td><td>80.89秒</td></tr>
+    <tr><td>本編の書き出しと容量確認</td><td>9.87秒</td></tr>
+    <tr><td>解説の書き出しと容量確認</td><td>10.89秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep140-00.37s.jpg" alt="第140回の検証フレーム"><figcaption>ep140-00.37s</figcaption></figure>
+    <figure><img src="assets/ep140-03.86s.jpg" alt="第140回の検証フレーム"><figcaption>ep140-03.86s</figcaption></figure>
+    <figure><img src="assets/ep140-09.63s.jpg" alt="第140回の検証フレーム"><figcaption>ep140-09.63s</figcaption></figure>
+    <figure><img src="assets/ep140-17.97s.jpg" alt="第140回の検証フレーム"><figcaption>ep140-17.97s</figcaption></figure>
+    <figure><img src="assets/ep140-20.10s.jpg" alt="第140回の検証フレーム"><figcaption>ep140-20.10s</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>道路と軌跡は作品用に作ったものです。実際に歩ける距離や所要時間は示していません。</li>
+    <li>早送り部分は足の動きが見えるように歩数を間引き、町や人の縮尺も変えています。しっぽが動くところは犬の絵になってからの演出です。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    地図はこの作品のために作った架空の町です。散歩とGPSの軌跡をCGで表現しました。実際の位置情報や外部の地図は使用していません。
+提供資料「15 道具の組み合わせ」68番をもとに制作。書体はNoto Sans JP。構成と台本、CGと音の制作コードに生成AIを使用しました。音楽と効果音はこの作品用に合成し、解説にはIrodori-TTSの男性声Bを使いました。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 147｜ねんどの人形、AIの世界</title>
+<meta name="description" content="机の上の小さなおにぎりが、緑の紙を踏んで森へ。
+同じポーズで景色を切り替え、頭の双葉をおみやげにして帰ってきます。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第147回　ねんどの人形、AIの世界</h1>
+  <p class="sub">机の上の小さなおにぎりが、緑の紙を踏んで森へ。
+同じポーズで景色を切り替え、頭の双葉をおみやげにして帰ってきます。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover147.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.147.0/video-ep147.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">1080×1920 / 32秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 15.88 MB。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.147.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep146.html">第146回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>前回は短い音を引きのばし、せんべいにひびを走らせました。今回は人形の姿勢を3コマずつ止め、着地した一瞬に舞台を入れ替えました。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>ねんどを表現する</td><td>丸みのある三角形に、細かな押し跡と指紋、のりと赤い頬を加えます。表面の向きを別の画像に記録して、後から光を当てられるようにしました。</td></tr>
+    <tr><td>3コマずつ歩く</td><td>同じ絵を3コマずつ使い、足を交互に持ち上げます。靴が机に触れている間は足元の位置を保ちます。</td></tr>
+    <tr><td>森を用意する</td><td>ComfyUIで木漏れ日の森を生成。手前に苔の地面を描き、人形が立つ場所を作ります。</td></tr>
+    <tr><td>机と森をつなぐ</td><td>6秒と18秒で背景を入れ替えます。前後で靴の位置と顔の角度をそろえ、森では人形に緑の光と木漏れ日を当てました。</td></tr>
+    <tr><td>双葉を持ち帰る</td><td>芽が風でひと回りしたら、茎の根元を頭に合わせます。机に戻っても葉が揺れ続けるようにしました。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-147">リポジトリの project-147 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>ねんどの本体と凹凸の生成</td><td>2.676秒</td></tr>
+    <tr><td>専用のComfyUI起動と森の背景生成</td><td>182.149秒</td></tr>
+    <tr><td>描画と連番の保存（表紙込み1681枚）</td><td>14.78秒</td></tr>
+    <tr><td>本編の書き出しと容量確認</td><td>10.89秒</td></tr>
+    <tr><td>解説の書き出しと容量確認</td><td>13.17秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep147-01.30s.jpg" alt="第147回の検証フレーム"><figcaption>ep147-01.30s</figcaption></figure>
+    <figure><img src="assets/ep147-05.90s.jpg" alt="第147回の検証フレーム"><figcaption>ep147-05.90s</figcaption></figure>
+    <figure><img src="assets/ep147-06.10s.jpg" alt="第147回の検証フレーム"><figcaption>ep147-06.10s</figcaption></figure>
+    <figure><img src="assets/ep147-13.90s.jpg" alt="第147回の検証フレーム"><figcaption>ep147-13.90s</figcaption></figure>
+    <figure><img src="assets/ep147-18.50s.jpg" alt="第147回の検証フレーム"><figcaption>ep147-18.50s</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>人形は紙ねんどの質感を描いたCGです。実物の粘土を撮影する工程はありません。</li>
+    <li>ひとつの視点に合わせた人形なので、大きく横を向く動きは入れていません。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    おにぎりは紙ねんどのコマ撮りをイメージしたCGです。森の背景画だけを、ComfyUIとIllustrious-XL-v0.1を使って生成しました。
+提供資料「15 道具の組み合わせ」3番をもとに制作。書体はNoto Sans JP、Noto Serif JP。構成と台本、CGと音の制作コードに生成AIを使用しました。音楽と効果音はこの作品用に合成し、解説にはIrodori-TTSの男性声Bを使いました。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 137｜画面から、手のひらへ</title>
+<meta name="description" content="川から流れてきたのは、おばあさんから桃太郎への便り。
+立体の桃が小さな画面のふちを越え、差し出した手のひらに弾みます。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第137回　画面から、手のひらへ</h1>
+  <p class="sub">川から流れてきたのは、おばあさんから桃太郎への便り。
+立体の桃が小さな画面のふちを越え、差し出した手のひらに弾みます。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover137.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.137.0/video-ep137.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">1080×1920 / 32秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 24.62 MB。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.137.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep136.html">第136回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>前回は3人の寝姿を真上から見て文字に変えました。今回は手前と奥を行き来する桃を主役にして、画面のふちで何が隠れるかを切り替えました。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>架空の端末を描く</td><td>朱塗りの枠に桃の花をひとつ。内側には青緑の川と波紋を描き、手のひらを差し出せるように下を空けました。</td></tr>
+    <tr><td>実と葉を作る</td><td>Blenderの球に近い形の上部をへこませ、正面に縦のくぼみをつけました。実の表面の色むらが回転についてくるよう、桃の表面の位置から色を決めています。</td></tr>
+    <tr><td>ふちを飛び越す</td><td>桃を沈めたときに下端を枠で隠し、上に跳んで全体が川に戻った瞬間に手前へ切り替えました。落ちるときは桃が枠を隠します。</td></tr>
+    <tr><td>手で受け取る</td><td>5本の指をそれぞれ3区間で動かし、手のひらに近づくほど影を濃くしました。着地に少し遅れて手が沈み、実が一度跳ね返ります。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-137">リポジトリの project-137 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>Blenderの形状生成と保存（起動を除く）</td><td>0.569秒</td></tr>
+    <tr><td>動きの計算と各コマの座標保存</td><td>0.0139秒</td></tr>
+    <tr><td>本編、解説と表紙の描画（1681枚）</td><td>121.01秒</td></tr>
+    <tr><td>本編の書き出しと容量確認</td><td>11.84秒</td></tr>
+    <tr><td>解説の書き出しと容量確認</td><td>14.43秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep137-00.70s.jpg" alt="第137回の検証フレーム"><figcaption>ep137-00.70s</figcaption></figure>
+    <figure><img src="assets/ep137-07.87s.jpg" alt="第137回の検証フレーム"><figcaption>ep137-07.87s</figcaption></figure>
+    <figure><img src="assets/ep137-10.63s.jpg" alt="第137回の検証フレーム"><figcaption>ep137-10.63s</figcaption></figure>
+    <figure><img src="assets/ep137-11.23s.jpg" alt="第137回の検証フレーム"><figcaption>ep137-11.23s</figcaption></figure>
+    <figure><img src="assets/ep137-17.87s.jpg" alt="第137回の検証フレーム"><figcaption>ep137-17.87s</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>実際に手で桃を受けたときの計測値は使っていません。手の沈み込みと跳ね返りはアニメ用に決めた動きです。</li>
+    <li>影は画面と手に別々に描いた近似です。手に触れる瞬間の皮膚の変形は省いています。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    昔話の桃太郎を題材にした創作です。アプリと端末は架空で、画面のデザインはコードで描きました。手と端末の実写撮影はCGに置き換えました。
+提供資料「15 道具の組み合わせ」17番をもとに制作。書体はNoto Sans JPとNoto Serif JP。構成と台本、CGと音の制作コードに生成AIを使用しました。音楽と効果音はこの作品用に合成し、解説にはIrodori-TTSの男性声Bを使いました。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>

@@ -849,3 +849,87 @@
 - 完成動画: [Release v0.135.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.135.0)（1080×1920 / 32秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 31.20 MB）
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep135.html
 - 制作過程: [project-135/](project-135/)
+
+## 第136回　「川の字」で寝た家族は、朝、何の字？
+
+- 完成動画: [Release v0.136.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.136.0)（1080×1920 / 32秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 17.49 MB）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep136.html
+- 制作過程: [project-136/](project-136/)
+
+## 第137回　画面から、手のひらへ
+
+- 完成動画: [Release v0.137.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.137.0)（1080×1920 / 32秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 24.62 MB）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep137.html
+- 制作過程: [project-137/](project-137/)
+
+## 第138回　めくる本から、外へ出る
+
+- 完成動画: [Release v0.138.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.138.0)（1080×1920 / 32秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 10.47 MB）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep138.html
+- 制作過程: [project-138/](project-138/)
+
+## 第139回　町の地下を、ケーキにして切る
+
+- 完成動画: [Release v0.139.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.139.0)（1080×1920 / 32秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 18.76 MB）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep139.html
+- 制作過程: [project-139/](project-139/)
+
+## 第140回　歩いた道が、1頭の犬になる
+
+- 完成動画: [Release v0.140.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.140.0)（1080×1920 / 32秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 14.05 MB）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep140.html
+- 制作過程: [project-140/](project-140/)
+
+## 第141回　曲をひく、玉の機械
+
+- 完成動画: [Release v0.141.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.141.0)（1080×1920 / 32秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 13.82 MB）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep141.html
+- 制作過程: [project-141/](project-141/)
+
+## 第142回　回すと動く、木の円盤
+
+- 完成動画: [Release v0.142.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.142.0)（1080×1920 / 32秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 14.09 MB）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep142.html
+- 制作過程: [project-142/](project-142/)
+
+## 第143回　大きな町が、オーブンで縮む
+
+- 完成動画: [Release v0.143.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.143.0)（1080×1920 / 32秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 17.59 MB）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep143.html
+- 制作過程: [project-143/](project-143/)
+
+## 第144回　水で洗うと、絵が出る
+
+- 完成動画: [Release v0.144.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.144.0)（1080×1920 / 32秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 28.54 MB）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep144.html
+- 制作過程: [project-144/](project-144/)
+
+## 第145回　消えた「決定」が、冷凍庫でもどる
+
+- 完成動画: [Release v0.145.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.145.0)（1080×1920 / 32秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 21.05 MB）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep145.html
+- 制作過程: [project-145/](project-145/)
+
+## 第146回　「パリッ」は、1回じゃなかった
+
+- 完成動画: [Release v0.146.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.146.0)（1080×1920 / 32秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 17.49 MB）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep146.html
+- 制作過程: [project-146/](project-146/)
+
+## 第147回　ねんどの人形、AIの世界
+
+- 完成動画: [Release v0.147.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.147.0)（1080×1920 / 32秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 15.88 MB）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep147.html
+- 制作過程: [project-147/](project-147/)
+
+## 第148回　画面の線を、機械のペンがかく
+
+- 完成動画: [Release v0.148.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.148.0)（1080×1920 / 32秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 13.32 MB）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep148.html
+- 制作過程: [project-148/](project-148/)
+
+## 第149回　音が、紙の線になる
+
+- 完成動画: [Release v0.149.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.149.0)（1080×1920 / 32秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 25.06 MB）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep149.html
+- 制作過程: [project-149/](project-149/)

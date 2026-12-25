@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 136｜「川の字」で寝た家族は、朝、何の字？</title>
+<meta name="description" content="同じ布団に、しま模様と水玉と星柄の3人。夜中にひとり、ごろん。
+頭と足を筆で結ぶと、家族の寝相が一文字になります。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第136回　「川の字」で寝た家族は、朝、何の字？</h1>
+  <p class="sub">同じ布団に、しま模様と水玉と星柄の3人。夜中にひとり、ごろん。
+頭と足を筆で結ぶと、家族の寝相が一文字になります。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover136.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.136.0/video-ep136.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">1080×1920 / 32秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 17.49 MB。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.136.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep135.html">第135回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>前回はびんの中で豆とだるまの動きを計算しました。今回は真上からの視点を固定し、寝返りで変わる体の向きと長さを、そのまま筆の線に使いました。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>寝室を描く</td><td>PythonとPillowで、月明かりが差す畳の部屋を描きました。3人の寝間着にそれぞれ違う柄を入れ、寝返りを打っても誰の線か追えるようにしました。</td></tr>
+    <tr><td>寝返りをつける</td><td>先にひざを曲げ、次に体を回します。3人の頭、腕、脚などを円で近似し、寝返りの途中で人と人が重ならないかを調べました。</td></tr>
+    <tr><td>寝相を文字にする</td><td>頭の中心と左右のつま先の中点を結びます。Ｈの横棒は両側の縦線まで伸ばし、朝は真ん中の人のひざを深く曲げて、短い線にしました。</td></tr>
+    <tr><td>墨にかすれを出す</td><td>1画に470本の細い線を引き、筆圧や毛先の向きを少しずつ変えました。朝の字を右へ90度回し、最初の寝姿に重ねてループさせました。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-136">リポジトリの project-136 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>寝返りの計算と重なりの検査</td><td>1.518秒</td></tr>
+    <tr><td>筆線3種類の生成と試し書き</td><td>0.3347秒</td></tr>
+    <tr><td>本編、解説と表紙の描画（1681枚）</td><td>114.49秒</td></tr>
+    <tr><td>本編の書き出しと容量確認</td><td>11.49秒</td></tr>
+    <tr><td>解説の書き出しと容量確認</td><td>14.45秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep136-00.10s.jpg" alt="第136回の検証フレーム"><figcaption>ep136-00.10s</figcaption></figure>
+    <figure><img src="assets/ep136-01.60s.jpg" alt="第136回の検証フレーム"><figcaption>ep136-01.60s</figcaption></figure>
+    <figure><img src="assets/ep136-06.80s.jpg" alt="第136回の検証フレーム"><figcaption>ep136-06.80s</figcaption></figure>
+    <figure><img src="assets/ep136-09.94s.jpg" alt="第136回の検証フレーム"><figcaption>ep136-09.94s</figcaption></figure>
+    <figure><img src="assets/ep136-19.07s.jpg" alt="第136回の検証フレーム"><figcaption>ep136-19.07s</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>真上から見た平面のアニメです。腕と脚の前後関係は描く順番で表現しました。</li>
+    <li>Ｈの横棒は読みやすさを優先し、頭と足を結んだ線より長くしています。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    登場するのは架空の家族です。真上からの撮影を大人3人のCGに置き換え、一晩の寝相をアニメで表現しました。実在する人の寝姿や睡眠記録は使っていません。
+提供資料「15 道具の組み合わせ」95番をもとに制作。書体はNoto Sans JPとNoto Serif JP。構成と台本、CGと音の制作コードに生成AIを使用しました。音楽と効果音はこの作品用に合成し、解説にはIrodori-TTSの男性声Bを使いました。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>

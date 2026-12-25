@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 139｜町の地下を、ケーキにして切る</title>
+<meta name="description" content="お菓子の町を切ると、いちごのゼリーが一か所だけずっと下まで届いています。
+千葉県北部の地質断面図と切り口を並べて、２つのくぼみを見比べます。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第139回　町の地下を、ケーキにして切る</h1>
+  <p class="sub">お菓子の町を切ると、いちごのゼリーが一か所だけずっと下まで届いています。
+千葉県北部の地質断面図と切り口を並べて、２つのくぼみを見比べます。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover139.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.139.0/video-ep139.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">1080×1920 / 32秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 18.76 MB。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.139.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep138.html">第138回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>前回は紙飛行機が絵から飛び出しました。今回は公開されている地質断面図を型紙にし、奥行きのあるケーキを作りました。カメラが正面に来ると図と切り口が同じ幅になります。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>くぼみを探す</td><td>千葉県北部の地質断面図から、左に浅いくぼみ、中央に深いくぼみがある部分を切り取りました。</td></tr>
+    <tr><td>型紙を描く</td><td>図の色の境に沿って線を引き、横幅を模型の18cmに合わせました。図の下から、抹茶、オレンジ、ブルーベリー、いちご、はちみつ色のスポンジに置き換えます。</td></tr>
+    <tr><td>町をのせる</td><td>Blenderで型紙に奥行きをつけ、切り分ける位置で２つに分けます。手前には白いクリームを塗り、奥にクッキーの家と木を並べます。</td></tr>
+    <tr><td>切り口を見せる</td><td>ナイフが皿に届いてから、手前のケーキを右にずらします。いちごの先までカメラを寄せ、少しずつ正面へ引きます。</td></tr>
+    <tr><td>図と重ねて確かめる</td><td>図を上、模型を下に配置。とがった先同士を点線で結び、左の小さなくぼみにも線を移しました。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-139">リポジトリの project-139 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>Blenderで町とケーキを作成・保存（起動を除く）</td><td>1.253秒</td></tr>
+    <tr><td>断面図の抜粋と型紙の照合</td><td>0.6485秒</td></tr>
+    <tr><td>移動の記録と8枚の試し描き</td><td>1.004秒</td></tr>
+    <tr><td>本編、解説と表紙の描画（1681枚）</td><td>43.95秒</td></tr>
+    <tr><td>本編の書き出しと容量確認</td><td>9.81秒</td></tr>
+    <tr><td>解説の書き出しと容量確認</td><td>11.52秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep139-01.07s.jpg" alt="第139回の検証フレーム"><figcaption>ep139-01.07s</figcaption></figure>
+    <figure><img src="assets/ep139-03.77s.jpg" alt="第139回の検証フレーム"><figcaption>ep139-03.77s</figcaption></figure>
+    <figure><img src="assets/ep139-07.33s.jpg" alt="第139回の検証フレーム"><figcaption>ep139-07.33s</figcaption></figure>
+    <figure><img src="assets/ep139-10.63s.jpg" alt="第139回の検証フレーム"><figcaption>ep139-10.63s</figcaption></figure>
+    <figure><img src="assets/ep139-17.27s.jpg" alt="第139回の検証フレーム"><figcaption>ep139-17.27s</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>図の縦方向は50倍に強調されています。ケーキは図に見える形を単純化した模型で、実際の地層の厚さや奥行きを示していません。</li>
+    <li>ケーキの固さや味は試していません。切り口はあらかじめ分けたモデルで、実際の調理や実写撮影はCGで表現しました。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    町は架空です。ケーキの調理と撮影をCGで表現しました。
+
+断面図の出典　産総研地質調査総合センター・千葉県環境研究センター（2018）都市域の地質地盤図「千葉県北部地域」（2026年12月25日閲覧）
+https://gbank.gsj.jp/urbangeol/ja/guide/index.html
+「地質断面図の作成・表示」の図を一部抜粋。元図は高さを50倍に強調しています。画像の色の境をもとに形を簡略化し、配色を変えて模型にしました。地層の数値データは使用していません。
+画像の利用条件　https://gbank.gsj.jp/urbangeol/ja/license/index.html
+提供資料「15 道具の組み合わせ」63番をもとに制作。書体はNoto Sans JPとNoto Serif JP。構成と台本、CGと音の制作コードに生成AIを使用しました。音楽と効果音はこの作品用に合成し、解説にはIrodori-TTSの男性声Bを使いました。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>

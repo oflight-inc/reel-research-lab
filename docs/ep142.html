@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 142｜回すと動く、木の円盤</title>
+<meta name="description" content="木の円盤をぐるりと囲む16匹のねこ。
+横に流れていた模様が、ある速さでいっせいに走り出します。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第142回　回すと動く、木の円盤</h1>
+  <p class="sub">木の円盤をぐるりと囲む16匹のねこ。
+横に流れていた模様が、ある速さでいっせいに走り出します。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover142.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.142.0/video-ep142.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">1080×1920 / 32秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 14.09 MB。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.142.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep141.html">第141回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>前回は楽譜に合わせて玉を落としました。今回は１枚の盤面を回し、カメラがとらえる瞬間をそろえて、ねこの走りを見せます。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>走りを描く</td><td>前足を伸ばし、体を縮め、後ろ足で蹴るところまでを16枚に分けました。腰より少し遅れて、しっぽの先が動きます。</td></tr>
+    <tr><td>木の円盤に並べる</td><td>ねこの絵を22.5度ずつ反時計回りに配置。木目を描き、線の片側に影をつけて彫り跡を表現しました。</td></tr>
+    <tr><td>撮影と回転を合わせる</td><td>毎秒30コマで、撮るたびに盤面が時計回りに22.5度進むようにします。１秒あたり1.875回転です。</td></tr>
+    <tr><td>足の動きを確かめる</td><td>本編の12〜21秒を１コマずつ調べ、盤の上端に来る絵が元の16枚と同じ順番か確認しました。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-142">リポジトリの project-142 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>16姿勢と円盤の作図</td><td>1.247秒</td></tr>
+    <tr><td>回転角とカメラの記録</td><td>0.00962秒</td></tr>
+    <tr><td>本編、解説と表紙の描画（1681枚）</td><td>37.02秒</td></tr>
+    <tr><td>本編の書き出しと容量確認</td><td>12.94秒</td></tr>
+    <tr><td>解説の書き出しと容量確認</td><td>11.55秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep142-01.30s.jpg" alt="第142回の検証フレーム"><figcaption>ep142-01.30s</figcaption></figure>
+    <figure><img src="assets/ep142-08.20s.jpg" alt="第142回の検証フレーム"><figcaption>ep142-08.20s</figcaption></figure>
+    <figure><img src="assets/ep142-10.60s.jpg" alt="第142回の検証フレーム"><figcaption>ep142-10.60s</figcaption></figure>
+    <figure><img src="assets/ep142-16.30s.jpg" alt="第142回の検証フレーム"><figcaption>ep142-16.30s</figcaption></figure>
+    <figure><img src="assets/ep142-19.20s.jpg" alt="第142回の検証フレーム"><figcaption>ep142-19.20s</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>実物では撮影の間隔、シャッターの開く長さ、回転の速さで見え方が変わります。</li>
+    <li>全体を映すと一匹が小さくなるため、後半で上端に寄り、半分の速さでも見せています。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    ねこの図案は今回のために描き、木の彫刻と回転台、撮影をCGで再現しました。実物を加工したり撮影したりした映像ではありません。
+提供資料「15 道具の組み合わせ」51番をもとに制作。書体はNoto Sans JP。構成と台本、CGと音の制作コードに生成AIを使用しました。音楽と効果音はこの作品用に合成し、解説にはIrodori-TTSの男性声Bを使いました。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>

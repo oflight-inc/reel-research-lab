@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 146｜「パリッ」は、1回じゃなかった</title>
+<meta name="description" content="一瞬の「パリッ」を12秒に引きのばすと、六つの音の山が見えてきます。
+手作りの合成音から山を拾い、せんべいのひびと重ねた映像です。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第146回　「パリッ」は、1回じゃなかった</h1>
+  <p class="sub">一瞬の「パリッ」を12秒に引きのばすと、六つの音の山が見えてきます。
+手作りの合成音から山を拾い、せんべいのひびと重ねた映像です。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover146.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.146.0/video-ep146.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">1080×1920 / 32秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 17.49 MB。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.146.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep145.html">第145回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>前回は重ね書きした文字を二色で見せました。今回は短い音を時間で分け、採用した山を数えるたびにひびが進むようにしました。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>最初に決めたルール</td><td>音を1ミリ秒ごとに区切って、振幅の二乗平均平方根を計算します。最大の25%以上になった区間の始まりを拾い、直前に採用した山から8ミリ秒未満ならまとめます。</td></tr>
+    <tr><td>せんべいを描く</td><td>焼きむら、気泡とごまを重ね、真ん中にギザギザの割れ目を通しました。</td></tr>
+    <tr><td>音を作って数える</td><td>短いノイズと高さの違う響きを重ねて0.1秒の音を作りました。最初に決めた条件で数えると、候補は八つ、残る山は六つです。</td></tr>
+    <tr><td>時間を引きのばす</td><td>0.1秒の音を12秒かけて再生。山の始まりに短い音と番号を足し、ひびが広がってかけらが跳ねる動きを合わせました。</td></tr>
+    <tr><td>聴き比べる</td><td>本編の最初と最後に同じ長さの音をもう一度鳴らし、元の速さで聴けるようにします。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-146">リポジトリの project-146 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>せんべいの作画と割れ目の生成</td><td>3.5913秒</td></tr>
+    <tr><td>破砕音の合成と検出</td><td>0.0474秒</td></tr>
+    <tr><td>本編、解説と表紙の描画（1681枚）</td><td>43.62秒</td></tr>
+    <tr><td>本編の書き出しと容量確認</td><td>9.69秒</td></tr>
+    <tr><td>解説の書き出しと容量確認</td><td>11.89秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep146-01.10s.jpg" alt="第146回の検証フレーム"><figcaption>ep146-01.10s</figcaption></figure>
+    <figure><img src="assets/ep146-04.40s.jpg" alt="第146回の検証フレーム"><figcaption>ep146-04.40s</figcaption></figure>
+    <figure><img src="assets/ep146-09.70s.jpg" alt="第146回の検証フレーム"><figcaption>ep146-09.70s</figcaption></figure>
+    <figure><img src="assets/ep146-14.50s.jpg" alt="第146回の検証フレーム"><figcaption>ep146-14.50s</figcaption></figure>
+    <figure><img src="assets/ep146-19.20s.jpg" alt="第146回の検証フレーム"><figcaption>ep146-19.20s</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>合成音に決めた条件を当てはめた結果です。実物のせんべいの割れ方や回数を測ったものではありません。</li>
+    <li>音の高さも下がるため、スローの場面には小さなスピーカーでも山の位置が分かるように目印の音を加えています。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    せんべいと手はCGで描き、割れる音も合成しました。六つという数は、この音に今回の条件を当てた結果です。実物の録音や高速度撮影はしていません。
+提供資料「15 道具の組み合わせ」105番をもとに制作。書体はNoto Sans JP。構成と台本、CGと音の制作コードに生成AIを使用しました。音楽と効果音はこの作品用に合成し、解説にはIrodori-TTSの男性声Bを使いました。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>

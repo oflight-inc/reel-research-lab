@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 138｜めくる本から、外へ出る</title>
+<meta name="description" content="赤い機首の紙飛行機が、パラパラ漫画の空を飛びます。
+60枚目でページをめくる手が止まると、翼の下に小さな影が現れます。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第138回　めくる本から、外へ出る</h1>
+  <p class="sub">赤い機首の紙飛行機が、パラパラ漫画の空を飛びます。
+60枚目でページをめくる手が止まると、翼の下に小さな影が現れます。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover138.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.138.0/video-ep138.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">1080×1920 / 32秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 10.47 MB。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.138.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep137.html">第137回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>前回は桃が端末の枠を越えて手に届きました。今回は60枚の絵をめくり、最後の絵と立体の機体が重なる瞬間を作りました。本の中の町と窓の外に同じ景色を描いています。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>折り目を作る</td><td>Blenderで左右の翼と中央の谷を組みました。白い翼が雲の中でも見えるように、輪郭と色のついた翼端を加えました。</td></tr>
+    <tr><td>絵を60枚用意する</td><td>機体の位置と傾きを少しずつ変え、雲と屋根の上を飛ぶ姿を１枚ずつ描きました。最後は機首をページの右上に向けます。</td></tr>
+    <tr><td>上辺をとじる</td><td>絵を細かく区切った紙にのせ、上をリングでとじました。下の縁からしならせ、４コマごとに次の絵を見せます。</td></tr>
+    <tr><td>絵を立体に戻す</td><td>60枚目の絵に機首と左右の翼端を合わせ、背景と機体を分けます。影を少しずつ離しながら、機首から先に本の外へ。</td></tr>
+    <tr><td>窓を抜ける</td><td>机から窓へ視点を動かすと、本に描いたのと同じ町が現れます。白い翼を手前まで寄せ、画面を覆ったところで１枚目に戻しました。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-138">リポジトリの project-138 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>Blenderで機体を生成・保存（起動を除く）</td><td>0.1164秒</td></tr>
+    <tr><td>60枚の絵と背景の制作</td><td>2.29秒</td></tr>
+    <tr><td>全コマの位置と角度を計算</td><td>0.3793秒</td></tr>
+    <tr><td>本編、解説と表紙の描画（1681枚）</td><td>119.52秒</td></tr>
+    <tr><td>本編の書き出しと容量確認</td><td>8.95秒</td></tr>
+    <tr><td>解説の書き出しと容量確認</td><td>11.4秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep138-01.03s.jpg" alt="第138回の検証フレーム"><figcaption>ep138-01.03s</figcaption></figure>
+    <figure><img src="assets/ep138-04.74s.jpg" alt="第138回の検証フレーム"><figcaption>ep138-04.74s</figcaption></figure>
+    <figure><img src="assets/ep138-10.90s.jpg" alt="第138回の検証フレーム"><figcaption>ep138-10.90s</figcaption></figure>
+    <figure><img src="assets/ep138-12.65s.jpg" alt="第138回の検証フレーム"><figcaption>ep138-12.65s</figcaption></figure>
+    <figure><img src="assets/ep138-18.50s.jpg" alt="第138回の検証フレーム"><figcaption>ep138-18.50s</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>本をめくる指や、リングの裏に回る紙は形を単純化しました。印刷した紙の厚さや摩擦は再現していません。</li>
+    <li>機体の飛び方と影の広がり方は演出用に決めました。実際の飛行距離や速度を示す映像ではありません。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    パラパラ漫画「青空飛行」は本作用に描いた架空の本です。印刷、製本、紙をめくる手や紙飛行機の飛行をCGで表現しました。
+提供資料「15 道具の組み合わせ」60番をもとに制作。書体はNoto Sans JP。構成と台本、CGと音の制作コードに生成AIを使用しました。音楽と効果音はこの作品用に合成し、解説にはIrodori-TTSの男性声Bを使いました。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>

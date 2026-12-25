@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 144｜水で洗うと、絵が出る</title>
+<meta name="description" content="緑が水にほどけると、青い町に白い窓が灯ります。
+橋を渡る夜行列車の上を、大きなくじらが泳いでいます。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第144回　水で洗うと、絵が出る</h1>
+  <p class="sub">緑が水にほどけると、青い町に白い窓が灯ります。
+橋を渡る夜行列車の上を、大きなくじらが泳いでいます。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover144.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.144.0/video-ep144.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">1080×1920 / 32秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 28.54 MB。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.144.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep143.html">第143回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>前回は町を描いた板を丸めて縮めました。今回は紙を置いたまま、緑の流れに合わせて町の明かりを見せました。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>夜の町を描く</td><td>窓と高架橋を細い白線で描き、空には三日月とくじらを置きます。</td></tr>
+    <tr><td>白と黒を反転</td><td>紙に白く残すところを黒くしたフィルムを用意し、紙と重なる様子を描きます。</td></tr>
+    <tr><td>緑を水に移す</td><td>紙に残る色と、離れて水に流れる色を分けて計算しました。渦の位置を少しずつ変えて、紙の縁から流れ出す緑を見せます。</td></tr>
+    <tr><td>水の揺れをつける</td><td>しずくが落ちた場所から波紋を広げ、紙の線と反射が水面に合わせて揺れるようにしました。</td></tr>
+    <tr><td>窓から空へ</td><td>列車が見えたところに車輪の響きを重ね、空に寄ってから一枚の青写真に戻ります。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-144">リポジトリの project-144 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>夜行くじらの作図と白黒の反転</td><td>0.408秒</td></tr>
+    <tr><td>紙に残る色と水に移る色の計算</td><td>1.665秒</td></tr>
+    <tr><td>本編、解説と表紙の描画（1681枚）</td><td>43.66秒</td></tr>
+    <tr><td>本編の書き出しと容量確認</td><td>11.71秒</td></tr>
+    <tr><td>解説の書き出しと容量確認</td><td>13.33秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep144-03.90s.jpg" alt="第144回の検証フレーム"><figcaption>ep144-03.90s</figcaption></figure>
+    <figure><img src="assets/ep144-08.30s.jpg" alt="第144回の検証フレーム"><figcaption>ep144-08.30s</figcaption></figure>
+    <figure><img src="assets/ep144-11.10s.jpg" alt="第144回の検証フレーム"><figcaption>ep144-11.10s</figcaption></figure>
+    <figure><img src="assets/ep144-13.40s.jpg" alt="第144回の検証フレーム"><figcaption>ep144-13.40s</figcaption></figure>
+    <figure><img src="assets/ep144-19.60s.jpg" alt="第144回の検証フレーム"><figcaption>ep144-19.60s</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>緑が抜ける時間と順序は演出に合わせて決めました。薬品の反応や実際の所要時間を示すものではありません。</li>
+    <li>細かい窓やくじらの模様は、全体を引いて見ると小さいので途中で寄って見せています。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    原画「夜行くじら」は今回描いた架空の町です。フィルムを重ね、日光に当て、水で洗う青写真の工程をCGで再現しました。実際の薬品は使っていません。
+提供資料「15 道具の組み合わせ」66番をもとに制作。書体はNoto Serif JPとNoto Sans JP。構成と台本、CGと音の制作コードに生成AIを使用しました。音楽と効果音はこの作品用に合成し、解説にはIrodori-TTSの男性声Bを使いました。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>
