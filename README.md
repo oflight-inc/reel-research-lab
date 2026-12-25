@@ -565,3 +565,27 @@
 - 完成動画: [Release v0.88.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.88.0)（1080×1920 / 32秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 14.96 MB）
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep88.html
 - 制作過程: [project-88/](project-88/)
+
+## 第89回　ガラス1枚で、昔の駅前に
+
+- 完成動画: [Release v0.89.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.89.0)（1080×1920 / 32秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 11.13 MB）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep89.html
+- 制作過程: [project-89/](project-89/)
+
+## 第90回　会議のスライドが、映画の予告
+
+- 完成動画: [Release v0.90.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.90.0)（1080×1920 / 32秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 7.85 MB）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep90.html
+- 制作過程: [project-90/](project-90/)
+
+## 第91回　山に、水をそそぐ
+
+- 完成動画: [Release v0.91.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.91.0)（1080×1920 / 32秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 46.60 MB）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep91.html
+- 制作過程: [project-91/](project-91/)
+
+## 第92回　パンの表面が、惑星
+
+- 完成動画: [Release v0.92.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.92.0)（1080×1920 / 32秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 35.39 MB）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep92.html
+- 制作過程: [project-92/](project-92/)

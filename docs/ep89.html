@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 89｜ガラス1枚で、昔の駅前に</title>
+<meta name="description" content="駅の時計はそのまま。黄色い車のかわりに、赤いひさしの駄菓子屋が現れます。
+斜めのガラスとふたつの模型を使った仕掛けを、上からの図とCGで解説します。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第89回　ガラス1枚で、昔の駅前に</h1>
+  <p class="sub">駅の時計はそのまま。黄色い車のかわりに、赤いひさしの駄菓子屋が現れます。
+斜めのガラスとふたつの模型を使った仕掛けを、上からの図とCGで解説します。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover89.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.89.0/video-ep89.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">1080×1920 / 32秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 11.13 MB。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.89.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep88.html">第88回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>前回はカメラが机の下に降りて船を動かす台を見せました。今回は小さな駅前を見下ろす高さまで上がって、ガラスに映り込むもうひとつの町を見せます。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>駅の時計をそろえる</td><td>架空の鈴雲駅をふたつ作り、同じ位置に同じ大きさの時計を付けます。隣には駐車場と駄菓子屋をそれぞれ置きます。</td></tr>
+    <tr><td>昔の町を映す</td><td>ガラスの面を上から見て45度に配置。昔の模型はガラスを境に反転して右側に置き、映った時計と正面の時計の中心が重なるか計算しました。</td></tr>
+    <tr><td>灯りで時代を変える</td><td>正面の光を弱くする間に横の灯りを強くして、青い標識から赤と白のひさしへと、同じ場所に見えるものを変えました。</td></tr>
+    <tr><td>カメラを上げる</td><td>本編はカメラ一台で24秒。ガラスの縁が見える高さまで上がり、ふたつの町の位置関係を見せてから最初の景色に戻ります。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-89">リポジトリの project-89 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>Blenderで720コマを描画（各コマの処理時間の合計）</td><td>7110.72秒</td></tr>
+    <tr><td>本編・解説・表紙の合成（1681枚の描画・保存時間の合計）</td><td>105.922秒</td></tr>
+    <tr><td>本編のMP4書き出しと容量調整・確認</td><td>9.17秒</td></tr>
+    <tr><td>解説のMP4書き出しと容量調整・確認</td><td>9.18秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep89-00.00s.jpg" alt="第89回の検証フレーム"><figcaption>ep89-00.00s</figcaption></figure>
+    <figure><img src="assets/ep89-01.03s.jpg" alt="第89回の検証フレーム"><figcaption>ep89-01.03s</figcaption></figure>
+    <figure><img src="assets/ep89-02.37s.jpg" alt="第89回の検証フレーム"><figcaption>ep89-02.37s</figcaption></figure>
+    <figure><img src="assets/ep89-13.20s.jpg" alt="第89回の検証フレーム"><figcaption>ep89-13.20s</figcaption></figure>
+    <figure><img src="assets/ep89-20.47s.jpg" alt="第89回の検証フレーム"><figcaption>ep89-20.47s</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>模型を製作して実写で撮る原案を、今回はCGで再現しました。</li>
+    <li>反射と透過を同じ割合とし、ガラスの厚みや二重像は省略しています。光が届く模型を照明ごとに指定しています。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    提供資料「15 道具の組み合わせ」90番をもとに架空の駅前とガラスをBlenderでCG再現。書体はNoto Sans JPとNoto Serif JPです。構成・台本・制作コードに生成AIを使用しました。図と文字はCanvasで描き、効果音と音楽は本作のために合成しました。解説の声はIrodori-TTS 男性Bです。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>
