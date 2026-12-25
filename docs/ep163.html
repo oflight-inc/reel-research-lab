@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 163｜歩く人に、絵がついてくる</title>
+<meta name="description" content="歩く人の黄色いかばんに結んだ白いひもが、猫のしっぽになります。
+留め具の色から位置を読み、歩調に合わせて白い線を動かす方法を紹介します。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第163回　歩く人に、絵がついてくる</h1>
+  <p class="sub">歩く人の黄色いかばんに結んだ白いひもが、猫のしっぽになります。
+留め具の色から位置を読み、歩調に合わせて白い線を動かす方法を紹介します。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover163.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.163.0/video-ep163.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">1080×1920 / 32秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 15.14 MB。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.163.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep162.html">第162回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>前回は自転車の断面を重ねて光の立体を作りました。今回は絵の中からひとつの色を追いかけ、別に描いた線の始まりをそこに結びました。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>歩き方</td><td>足が着く位置と腰の動きから、ひざの位置を計算。夕暮れの街並みを歩調に合わせて流します。</td></tr>
+    <tr><td>色の追跡</td><td>ひもを描く前の画像から青い画素を取り出し、その平均位置を記録します。</td></tr>
+    <tr><td>ひもと猫</td><td>ひもの根元は留め具の下端に合わせ、先は７コマ前の位置を参考に動かします。先を曲げ、耳、背中、足を描き足します。</td></tr>
+    <tr><td>目が合う瞬間</td><td>人が立ち止まってから少し遅れて猫も止まります。耳を動かし、正面を向いてまばたきします。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-163">リポジトリの project-163 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>歩行の計算と検査</td><td>0.0267秒</td></tr>
+    <tr><td>留め具の検出と記録</td><td>4.731秒</td></tr>
+    <tr><td>描画と連番の保存（表紙込み1681枚）</td><td>59.22秒</td></tr>
+    <tr><td>本編の書き出しと容量確認</td><td>10.94秒</td></tr>
+    <tr><td>解説の書き出しと容量確認</td><td>14.03秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep163-00.80s.jpg" alt="第163回の検証フレーム"><figcaption>ep163-00.80s</figcaption></figure>
+    <figure><img src="assets/ep163-04.40s.jpg" alt="第163回の検証フレーム"><figcaption>ep163-04.40s</figcaption></figure>
+    <figure><img src="assets/ep163-07.10s.jpg" alt="第163回の検証フレーム"><figcaption>ep163-07.10s</figcaption></figure>
+    <figure><img src="assets/ep163-10.20s.jpg" alt="第163回の検証フレーム"><figcaption>ep163-10.20s</figcaption></figure>
+    <figure><img src="assets/ep163-15.70s.jpg" alt="第163回の検証フレーム"><figcaption>ep163-15.70s</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>留め具の色がほかの物と重ならない場面を作りました。同じ青が複数ある場合や、留め具が隠れる場合の追跡は試していません。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    人物と街はこの作品のために作った架空のCGです。実写と手描きの工程をPythonとPycairoで再現しました。留め具の位置はCG画像から取得し、白い線と猫を重ねています。音楽、足音、猫の鳴き声も独自に合成しました。
+提供資料「15 道具の組み合わせ」59番をもとに制作。書体はNoto Sans JP。構成、台本、制作コードに生成AIを使いました。解説の声はIrodori-TTSの男性声Bです。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>

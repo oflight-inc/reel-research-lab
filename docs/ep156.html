@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 156｜いちばん人が多い道で、写ったのは1人</title>
+<meta name="description" content="人が行き交う道を、空き缶のカメラで８秒間。
+写真に浮かんだのは、ひとつの傘と、何人も通り過ぎたあとに残る薄い筋です。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第156回　いちばん人が多い道で、写ったのは1人</h1>
+  <p class="sub">人が行き交う道を、空き缶のカメラで８秒間。
+写真に浮かんだのは、ひとつの傘と、何人も通り過ぎたあとに残る薄い筋です。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover156.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.156.0/video-ep156.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">1080×1920 / 32秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 14.04 MB。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.156.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep155.html">第155回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>前回は１個のみかんを小さな立方体に分けました。今回は同じ通りの240コマを１枚に重ね、動いた人と立ち止まった人がどう写るかを比べました。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>空き缶を描く</td><td>小さな穴のある無地の缶を道の手前に置きました。解説は缶の断面を描き、光が穴で交差して紙に届く様子を見せます。</td></tr>
+    <tr><td>８秒の動きを作る</td><td>５列の通行人が異なる速さで行き交います。中央に１人だけ、赤い傘を差したまま立ち止まっている人を描きました。</td></tr>
+    <tr><td>光を足す</td><td>毎秒30コマで８秒、合計240コマ。画面の同じ位置に届いた光を足し、コマ数で割って明るさの平均を求めました。</td></tr>
+    <tr><td>紙に浮かべる</td><td>明暗を逆にした画像が赤い光の中に現れるようにして、現像の様子を表現しました。</td></tr>
+    <tr><td>比べる</td><td>光が紙を横切ると、白と黒がもう一度入れ替わります。１コマの写真と８秒の平均で、通行人の輪郭の違いを比べました。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-156">リポジトリの project-156 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>通りの作画と240コマの積算</td><td>15.146秒</td></tr>
+    <tr><td>描画と連番の保存（表紙込み1681枚）</td><td>43.48秒</td></tr>
+    <tr><td>本編の書き出しと容量確認</td><td>10.73秒</td></tr>
+    <tr><td>解説の書き出しと容量確認</td><td>11.5秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep156-00.57s.jpg" alt="第156回の検証フレーム"><figcaption>ep156-00.57s</figcaption></figure>
+    <figure><img src="assets/ep156-03.00s.jpg" alt="第156回の検証フレーム"><figcaption>ep156-03.00s</figcaption></figure>
+    <figure><img src="assets/ep156-14.47s.jpg" alt="第156回の検証フレーム"><figcaption>ep156-14.47s</figcaption></figure>
+    <figure><img src="assets/ep156-16.51s.jpg" alt="第156回の検証フレーム"><figcaption>ep156-16.51s</figcaption></figure>
+    <figure><img src="assets/ep156-19.88s.jpg" alt="第156回の検証フレーム"><figcaption>ep156-19.88s</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>８秒はこのCGで光を重ねた時間です。実際の空き缶カメラで必要な露光時間を示すものではありません。</li>
+    <li>写真の粒や現像の速度、液面の波は演出です。光の通り道を示す断面図は模式図で、写真は見比べやすいように正立で表示しています。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    通りと人物は架空です。空き缶のカメラ、長時間露光、現像、読み取りはCGで表現しました。実際の撮影や薬品の使用はありません。音楽と効果音もこの作品のために合成しました。
+提供資料「15 道具の組み合わせ」87番をもとに制作。書体はNoto Sans JP、游明朝。構成、台本、制作コードに生成AIを使いました。解説の声はIrodori-TTSの男性声Bです。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>

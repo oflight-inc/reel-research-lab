@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 153｜くもった窓をふくと、夕焼けの町</title>
+<meta name="description" content="指でぬぐった屋根の線に、夕空が透けます。
+日が沈むと、ガラスに描いた小さな家の窓に明かりがともります。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第153回　くもった窓をふくと、夕焼けの町</h1>
+  <p class="sub">指でぬぐった屋根の線に、夕空が透けます。
+日が沈むと、ガラスに描いた小さな家の窓に明かりがともります。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover153.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.153.0/video-ep153.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">1080×1920 / 32秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 17.43 MB。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.153.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep152.html">第152回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>前回は木の板に時間を刻みました。今回はガラスのくもりをぬぐって絵を作ります。街灯と窓がぴったり重なるように、同じ目印から景色と型紙を作りました。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>海辺の夕暮れを描く</td><td>雲が流れ、海面に夕日が映る様子をCGで作り、手前の岸に街灯を1本立てました。</td></tr>
+    <tr><td>街灯に窓を合わせる</td><td>画面の左上から右へ540、下へ1004ピクセルの位置に電球の中心を置き、その周りにアーチ形の窓を描きました。</td></tr>
+    <tr><td>屋根をなぞる</td><td>白いくもりに大きさの違う水滴を重ねました。指の通り道に沿って、最初にふれた時刻からガラスを透明にします。</td></tr>
+    <tr><td>空と窓を開ける</td><td>型紙を使って屋根より上の空を見せ、両隣の小窓と中央の窓を順にふき取ります。</td></tr>
+    <tr><td>日没と点灯を合わせる</td><td>夕暮れに街灯がともります。くもりを取り去ると同じ場所に柱が見え、光の正体が分かります。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-153">リポジトリの project-153 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>型紙と時刻の計算</td><td>0.568秒</td></tr>
+    <tr><td>指の形と質感の作成</td><td>1.677秒</td></tr>
+    <tr><td>描画と連番の保存（表紙込み1681枚）</td><td>37.53秒</td></tr>
+    <tr><td>本編の書き出しと容量確認</td><td>8.97秒</td></tr>
+    <tr><td>解説の書き出しと容量確認</td><td>12.14秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep153-01.37s.jpg" alt="第153回の検証フレーム"><figcaption>ep153-01.37s</figcaption></figure>
+    <figure><img src="assets/ep153-05.90s.jpg" alt="第153回の検証フレーム"><figcaption>ep153-05.90s</figcaption></figure>
+    <figure><img src="assets/ep153-12.34s.jpg" alt="第153回の検証フレーム"><figcaption>ep153-12.34s</figcaption></figure>
+    <figure><img src="assets/ep153-13.68s.jpg" alt="第153回の検証フレーム"><figcaption>ep153-13.68s</figcaption></figure>
+    <figure><img src="assets/ep153-20.10s.jpg" alt="第153回の検証フレーム"><figcaption>ep153-20.10s</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>海辺の景色や時間の移り変わりは架空です。日没の速さと点灯の時刻は演出に合わせました。</li>
+    <li>くもりの消え方は指の座標と型紙から計算しています。実際のガラスでのふき取りや結露は試していません。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    夕暮れの海辺、街灯、ガラスと手はすべてCGです。実在の家や窓は撮影していません。音楽と効果音はこの作品のために合成しました。
+提供資料「15 道具の組み合わせ」91番をもとに制作。書体はNoto Sans JP、游明朝。構成、台本、制作コードに生成AIを使いました。解説の声はIrodori-TTSの男性声Bです。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 164｜時計が、とける</title>
+<meta name="description" content="朝７時の目覚ましが下へ伸び、数字まで波打ちます。
+スキャナーで読む一行ごとの時刻をずらし、時計の動きと記録に残る形を見比べます。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第164回　時計が、とける</h1>
+  <p class="sub">朝７時の目覚ましが下へ伸び、数字まで波打ちます。
+スキャナーで読む一行ごとの時刻をずらし、時計の動きと記録に残る形を見比べます。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover164.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.164.0/video-ep164.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">1080×1920 / 32秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 12.83 MB。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.164.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep163.html">第163回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>前回はかばんの留め具を追跡して絵を動かしました。今回は時計の位置を一行ずつ記録し、固い物が垂れて見える仕掛けを作りました。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>原画</td><td>角の丸いデジタル時計を設計し、７時を示す光る数字、つまみ、スピーカーを描きます。</td></tr>
+    <tr><td>走査</td><td>仮想の読み取り面を1,344行に分割し、光の線が各行を通過した時の時計の位置を記録します。</td></tr>
+    <tr><td>ゆがみ</td><td>上を読み終えるまで時計は静止。途中から光を追って下へ動かし、左右の振れも足します。</td></tr>
+    <tr><td>比較</td><td>解説では時計自体が移動する場面と、読み取った行を残す場面を同じ順序で並べます。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-164">リポジトリの project-164 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>描画と連番の保存（表紙込み1681枚）</td><td>31.98秒</td></tr>
+    <tr><td>本編の書き出しと容量確認</td><td>10.34秒</td></tr>
+    <tr><td>解説の書き出しと容量確認</td><td>12.93秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep164-00.08s.jpg" alt="第164回の検証フレーム"><figcaption>ep164-00.08s</figcaption></figure>
+    <figure><img src="assets/ep164-06.83s.jpg" alt="第164回の検証フレーム"><figcaption>ep164-06.83s</figcaption></figure>
+    <figure><img src="assets/ep164-10.50s.jpg" alt="第164回の検証フレーム"><figcaption>ep164-10.50s</figcaption></figure>
+    <figure><img src="assets/ep164-16.12s.jpg" alt="第164回の検証フレーム"><figcaption>ep164-16.12s</figcaption></figure>
+    <figure><img src="assets/ep164-20.50s.jpg" alt="第164回の検証フレーム"><figcaption>ep164-20.50s</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>時計とスキャナーをCGで再現した映像です。走査の速さや時計の移動量は映像用に設定し、実機による測定は行っていません。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    時計もスキャナーもこの作品のために設計したCGです。実機の撮影は行わず、PythonとGLSLで読み取りを再現し、FFmpegで動画にしました。目覚ましと駆動音、音楽も独自に合成しています。
+提供資料「15 道具の組み合わせ」69番をもとに制作。書体はNoto Sans JP。構成、台本、制作コードに生成AIを使いました。解説の声はIrodori-TTSの男性声Bです。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>

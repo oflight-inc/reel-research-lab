@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 151｜絵を回すと、曲になる</title>
+<meta name="description" content="ねこの顔を描いた66個の穴を左から読んで、オルゴールの曲にしました。
+ひげは二つの音が重なり、左右の耳のてっぺんでは同じ高い「ド」が鳴ります。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第151回　絵を回すと、曲になる</h1>
+  <p class="sub">ねこの顔を描いた66個の穴を左から読んで、オルゴールの曲にしました。
+ひげは二つの音が重なり、左右の耳のてっぺんでは同じ高い「ド」が鳴ります。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover151.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.151.0/video-ep151.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">1080×1920 / 32秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 11.10 MB。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.151.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep150.html">第150回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>前回は二本の指先をうさぎの耳に見立てました。今回はねこの耳の形から旋律を作り、穴が光る瞬間と音が鳴る瞬間を合わせました。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>ねこを描く</td><td>横31列、縦17段の紙に66個の点を置きます。顔の左半分を描いてから左右を対称にし、点を穴に変えました。</td></tr>
+    <tr><td>穴を読む</td><td>左のひげから0.4秒で1列ずつ読みます。同じ列の穴は一緒に鳴らし、穴のない列では次の音まで間を空けます。</td></tr>
+    <tr><td>音階を整える</td><td>絵の形を保って曲にするため、ド・レ・ミ・ソ・ラの五音を使いました。上の段ほど音が高くなります。</td></tr>
+    <tr><td>音を作る</td><td>金属の歯をはじいた音を、少しずつ高さの違う響きと短い打音で合成。低い音ほど長く余韻を残しました。</td></tr>
+    <tr><td>仕掛けを動かす</td><td>読み取り線が穴を通る瞬間に、対応する金属の歯を震わせます。解説の最後は、ほかの穴の音を取り除いて耳だけを聴き比べます。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-151">リポジトリの project-151 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>図案と曲の作成</td><td>0.62秒</td></tr>
+    <tr><td>描画と連番の保存（表紙込み1681枚）</td><td>40.05秒</td></tr>
+    <tr><td>本編の書き出しと容量確認</td><td>10.38秒</td></tr>
+    <tr><td>解説の書き出しと容量確認</td><td>12.98秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep151-00.50s.jpg" alt="第151回の検証フレーム"><figcaption>ep151-00.50s</figcaption></figure>
+    <figure><img src="assets/ep151-03.40s.jpg" alt="第151回の検証フレーム"><figcaption>ep151-03.40s</figcaption></figure>
+    <figure><img src="assets/ep151-11.30s.jpg" alt="第151回の検証フレーム"><figcaption>ep151-11.30s</figcaption></figure>
+    <figure><img src="assets/ep151-15.70s.jpg" alt="第151回の検証フレーム"><figcaption>ep151-15.70s</figcaption></figure>
+    <figure><img src="assets/ep151-17.70s.jpg" alt="第151回の検証フレーム"><figcaption>ep151-17.70s</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>紙を送る機構と金属の歯は演出用のCGです。実機での穴の間隔や同時に鳴らせる数は確認していません。</li>
+    <li>図案はこの作品用の音階に合わせています。付属のSVGは位置の確認用で、市販のオルゴール向けの型紙には寸法を合わせていません。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    紙のオルゴールはCGで描き、音は合成しました。絵の点の位置を変えずに曲にするため、ド・レ・ミ・ソ・ラの五音をもとに音階を調整しています。ねこの絵と曲はこの作品のために作りました。
+提供資料「15 道具の組み合わせ」54番をもとに制作。書体はNoto Sans JP。構成、台本、制作コードに生成AIを使いました。解説の声はIrodori-TTSの男性声Bです。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>

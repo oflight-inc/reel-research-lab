@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 154｜ねこは、日なたの場所を知っている？</title>
+<meta name="description" content="朝、昼、午後。窓から光をのばして、茶トラの寝場所を３回予想します。
+午後の白い丸に来たのは、日なただけでした。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第154回　ねこは、日なたの場所を知っている？</h1>
+  <p class="sub">朝、昼、午後。窓から光をのばして、茶トラの寝場所を３回予想します。
+午後の白い丸に来たのは、日なただけでした。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover154.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.154.0/video-ep154.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">1080×1920 / 32秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 13.38 MB。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.154.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep153.html">第153回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>前回は街灯の位置に窓の絵を合わせました。今回は窓と光の向きから床の日なたを先に求め、そこへねこがやって来るかを見せるお話にしました。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>部屋を描く</td><td>木の床に小さな窓と空き箱を描き、真上から見下ろす構図にしました。</td></tr>
+    <tr><td>床まで光をのばす</td><td>架空の窓の四隅から同じ向きに線をのばし、床と交わる４点を結びました。</td></tr>
+    <tr><td>寝場所を予想する</td><td>朝、昼、午後で光の向きを変えます。床にできる日なたの中心に白い丸を置きました。</td></tr>
+    <tr><td>茶トラを歩かせる</td><td>歩幅に合わせて足を交互に動かし、眠るときは体を丸くしてしっぽを巻きました。</td></tr>
+    <tr><td>答えを比べる</td><td>判定時にねこの胴の中心が丸の中なら当たり。午後だけは、日なたより空き箱を選ぶ筋書きです。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-154">リポジトリの project-154 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>窓の投影と３回分の記録</td><td>0.03586秒</td></tr>
+    <tr><td>室内の描画と保存</td><td>0.53秒</td></tr>
+    <tr><td>描画と連番の保存（表紙込み1681枚）</td><td>41.75秒</td></tr>
+    <tr><td>本編の書き出しと容量確認</td><td>10.99秒</td></tr>
+    <tr><td>解説の書き出しと容量確認</td><td>12.28秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep154-01.74s.jpg" alt="第154回の検証フレーム"><figcaption>ep154-01.74s</figcaption></figure>
+    <figure><img src="assets/ep154-06.84s.jpg" alt="第154回の検証フレーム"><figcaption>ep154-06.84s</figcaption></figure>
+    <figure><img src="assets/ep154-10.07s.jpg" alt="第154回の検証フレーム"><figcaption>ep154-10.07s</figcaption></figure>
+    <figure><img src="assets/ep154-17.20s.jpg" alt="第154回の検証フレーム"><figcaption>ep154-17.20s</figcaption></figure>
+    <figure><img src="assets/ep154-19.20s.jpg" alt="第154回の検証フレーム"><figcaption>ep154-19.20s</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>日なたは架空の窓と光の向きから求めました。特定の日付や場所の太陽を再現したものではありません。</li>
+    <li>茶トラの動きと２回当たる展開は台本による演出です。実際のねこの行動を予測するものではありません。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    部屋とねこはCGです。光の向きは架空の設定で、寝場所と正解数は物語の演出です。実際の動物の撮影や誘導はしていません。音楽と効果音もこの作品のために合成しました。
+提供資料「15 道具の組み合わせ」100番をもとに制作。書体はNoto Sans JP。構成、台本、制作コードに生成AIを使いました。解説の声はIrodori-TTSの男性声Bです。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>

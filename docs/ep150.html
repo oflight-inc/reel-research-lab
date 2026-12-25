@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 150｜手の影が、走り去る</title>
+<meta name="description" content="手を開いても、壁の影には二本の耳が残っています。
+影だけがうさぎになって走り出し、ぐるりと舞台を回って指先に帰ってきます。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第150回　手の影が、走り去る</h1>
+  <p class="sub">手を開いても、壁の影には二本の耳が残っています。
+影だけがうさぎになって走り出し、ぐるりと舞台を回って指先に帰ってきます。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover150.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.150.0/video-ep150.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">1080×1920 / 32秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 9.63 MB。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.150.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep149.html">第149回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>前回は雨音に合わせてペンを動かしました。今回は手と影を別々に描き、途中で二つの動きがずれる瞬間を見せました。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>指を動かす</td><td>左手をCGで作り、二本指から五本指へ順に関節を伸ばします。壁には二本指の形を残しました。</td></tr>
+    <tr><td>耳を重ねる</td><td>影の中指と人差し指の先に、うさぎの耳の先端を合わせます。光が下から上へ走り、足元から順にうさぎの形に変わります。</td></tr>
+    <tr><td>影の動きを拾う</td><td>うさぎの白黒の絵だけをWan2.2で動かし、13コマの暗い部分から鼻、しっぽ、背中、額、耳の動きを読み取りました。</td></tr>
+    <tr><td>跳ねさせる</td><td>測った動きを元の絵の曲線に移し、跳ぶ前のためと着地の動きを加えました。手を3秒間止めて、影だけを先に走らせます。</td></tr>
+    <tr><td>音と動きを合わせる</td><td>9回の着地に合わせて、小さな足音を左右に振り分けました。うさぎが指先に戻るときは、登場時の鈴の音を逆の順に鳴らします。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-150">リポジトリの project-150 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>うさぎの動画生成（起動と終了を含む）</td><td>174.516秒</td></tr>
+    <tr><td>動きの読み取り</td><td>0.194秒</td></tr>
+    <tr><td>手の113種類のポーズ</td><td>35.03秒</td></tr>
+    <tr><td>描画と連番の保存（表紙込み1681枚）</td><td>39.72秒</td></tr>
+    <tr><td>本編の書き出しと容量確認</td><td>9.0秒</td></tr>
+    <tr><td>解説の書き出しと容量確認</td><td>10.47秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep150-03.70s.jpg" alt="第150回の検証フレーム"><figcaption>ep150-03.70s</figcaption></figure>
+    <figure><img src="assets/ep150-07.60s.jpg" alt="第150回の検証フレーム"><figcaption>ep150-07.60s</figcaption></figure>
+    <figure><img src="assets/ep150-10.30s.jpg" alt="第150回の検証フレーム"><figcaption>ep150-10.30s</figcaption></figure>
+    <figure><img src="assets/ep150-13.10s.jpg" alt="第150回の検証フレーム"><figcaption>ep150-13.10s</figcaption></figure>
+    <figure><img src="assets/ep150-19.90s.jpg" alt="第150回の検証フレーム"><figcaption>ep150-19.90s</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>手と舞台はCGです。壁に投影した二本指の形から意図的に離れる影絵を演出しています。</li>
+    <li>生成映像に背景のにじみや輪郭の乱れがあったため、動きを測って使いました。跳躍の距離やタイミングは別に設計しました。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    手と舞台はCGです。うさぎの絵だけをローカルのComfyUIとWan2.2で動かし、生成した13コマの動きを元の絵に移しました。音楽と効果音はこの作品のために合成しました。
+提供資料「15 道具の組み合わせ」41番をもとに制作。書体はNoto Sans JP、游明朝。生成AIは構成、台本、制作コードと、うさぎの影の動きに使いました。解説の声はIrodori-TTSの男性声Bです。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>
