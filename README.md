@@ -99,6 +99,7 @@
 ## 第11回　REDLINE　水を裂く
 
 - 完成動画: [Release v0.11.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.11.0)（1080×1920 / 56.8秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- YouTube Shorts: https://youtube.com/shorts/pA5YyDp7CR8
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep11.html
 - 制作過程: [project-11/](project-11/)
 
