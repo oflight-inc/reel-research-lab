@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 95｜「ありがとう」から「すみません」まで、何歩？</title>
+<meta name="description" content="「ありがとう」から3歩進んだ靴が、出発線まで巻き戻ります。
+1つのAIの数値で歩数を決めたら、予想と違う答えに。計算の偏りも確かめました。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第95回　「ありがとう」から「すみません」まで、何歩？</h1>
+  <p class="sub">「ありがとう」から3歩進んだ靴が、出発線まで巻き戻ります。
+1つのAIの数値で歩数を決めたら、予想と違う答えに。計算の偏りも確かめました。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover95.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.95.0/video-ep95.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">1080×1920 / 32秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 10.62 MB。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.95.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep94.html">第94回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>前回は紙の模様を重ねて大きな字を浮かべました。今回は文字を床に映し、言葉の数値に合わせてゴールを決めました。スニーカーの足運びと巻き戻しには同じ軌道を使っています。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>式を先に決める</td><td>劇中の予想を3歩、換算式を「12 ×（1 − コサイン類似度）」とし、最後に四捨五入するルールを保存しました。</td></tr>
+    <tr><td>モデルから数を取り出す</td><td>Qwen3 0.6B Baseに2つの言葉を別々に入力。14層目で各成分の平均を取り、言葉ごとに1024個の数を得ました。</td></tr>
+    <tr><td>結果を確かめる</td><td>コサイン類似度は約0.99992。別のプログラムでも同じモデルと入力を使い、どちらの結果も四捨五入で0歩になることを確認しました。</td></tr>
+    <tr><td>スニーカーを動かす</td><td>CGの靴で予想の3歩をたどります。カメラを引いて出発線を光らせ、足跡を巻き戻すと、同じ位置に2つの言葉が現れます。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-95">リポジトリの project-95 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>モデル読み込みと2語の計算</td><td>1.755秒</td></tr>
+    <tr><td>別実装での再計算</td><td>2.368秒</td></tr>
+    <tr><td>靴の形状の生成</td><td>0.132秒</td></tr>
+    <tr><td>足運びの計算と検査</td><td>0.026秒</td></tr>
+    <tr><td>本編、解説と表紙の描画（1681枚）</td><td>50.81秒</td></tr>
+    <tr><td>本編のMP4書き出し・確認</td><td>10.45秒</td></tr>
+    <tr><td>解説のMP4書き出し・確認</td><td>11.08秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep95-00.15s.jpg" alt="第95回の検証フレーム"><figcaption>ep95-00.15s</figcaption></figure>
+    <figure><img src="assets/ep95-03.40s.jpg" alt="第95回の検証フレーム"><figcaption>ep95-03.40s</figcaption></figure>
+    <figure><img src="assets/ep95-06.77s.jpg" alt="第95回の検証フレーム"><figcaption>ep95-06.77s</figcaption></figure>
+    <figure><img src="assets/ep95-10.58s.jpg" alt="第95回の検証フレーム"><figcaption>ep95-10.58s</figcaption></figure>
+    <figure><img src="assets/ep95-16.98s.jpg" alt="第95回の検証フレーム"><figcaption>ep95-16.98s</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>2組の数のどちらでも、二乗和の約98.5％が同じ1成分に集中しました。意味の近さの目安としては使えません。</li>
+    <li>モデル、入力の区切り方、取り出す層、換算式によって歩数は変わり得ます。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    この作品だけの換算です。Qwen3 0.6B Baseの14層目を使い、12 ×（1 − コサイン類似度）を計算しました。床への投影と歩行は3DCGで再現しました。
+提供資料「15 道具の組み合わせ」104番をもとに制作。書体はNoto Sans JP。構成・台本と制作コードに生成AIを使いました。解説の声はIrodori-TTS 男性Bです。本編は声なし。音楽と効果音はこの作品のために合成しました。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>

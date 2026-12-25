@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 102｜等高線が、木の山になる</title>
+<meta name="description" content="木目の上に引いた等高線が、下から一枚ずつ浮かび上がります。
+火口をのぞき込んで、最後は小さな山を両手に載せます。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第102回　等高線が、木の山になる</h1>
+  <p class="sub">木目の上に引いた等高線が、下から一枚ずつ浮かび上がります。
+火口をのぞき込んで、最後は小さな山を両手に載せます。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover102.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.102.0/video-ep102.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">1080×1920 / 32秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 43.26 MB。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.102.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep101.html">第101回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>前回は机の上で積み木を動かして、架空の店の行列を計算しました。今回は実際の山の標高をもとに板の形を決め、真上の地図から立体の模型まで、ひと続きの動きにしました。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>山の高さを読む</td><td>米国地質調査所の標高データから、セントヘレンズ山の周辺約9km四方を取り出しました。</td></tr>
+    <tr><td>輪郭を引く</td><td>標高1,000mから2,500mまで、100mごとに、その高さ以上の場所を囲みました。</td></tr>
+    <tr><td>木の板を重ねる</td><td>Blenderで輪郭を立体にしました。離れた尾根を分けると16段で23個の部品になります。</td></tr>
+    <tr><td>火口を見せる</td><td>縦の縮尺を横の2倍にし、上から回り込んで、開いた火口の縁を見せます。解説では元の比率と並べました。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-102">リポジトリの project-102 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>地形の補間と等高線の抽出</td><td>0.94秒</td></tr>
+    <tr><td>Blenderでの立体化と保存</td><td>0.677秒</td></tr>
+    <tr><td>本編、解説と表紙の描画（1681枚）</td><td>61.45秒</td></tr>
+    <tr><td>本編のMP4書き出し・確認</td><td>39.91秒</td></tr>
+    <tr><td>解説のMP4書き出し・確認</td><td>16.32秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep102-00.43s.jpg" alt="第102回の検証フレーム"><figcaption>ep102-00.43s</figcaption></figure>
+    <figure><img src="assets/ep102-07.42s.jpg" alt="第102回の検証フレーム"><figcaption>ep102-07.42s</figcaption></figure>
+    <figure><img src="assets/ep102-11.73s.jpg" alt="第102回の検証フレーム"><figcaption>ep102-11.73s</figcaption></figure>
+    <figure><img src="assets/ep102-14.69s.jpg" alt="第102回の検証フレーム"><figcaption>ep102-14.69s</figcaption></figure>
+    <figure><img src="assets/ep102-18.95s.jpg" alt="第102回の検証フレーム"><figcaption>ep102-18.95s</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>標高は補間してなめらかにし、小さな区画を一部省略しました。100m刻みなので、個々の斜面や最高点の標高を正確には表せません。</li>
+    <li>木の質感、手袋、作業机はCGです。部品の接着や加工機での切り出しは試していません。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    出典　米国地質調査所（USGS）3DEP、1秒メッシュ N47W123 の標高データを加工。約9km四方を切り出して補間し、模型の高さを横の縮尺の2倍に強調しました。木の板と手はCGで、実物の加工や撮影はしていません。
+https://www.usgs.gov/3dep-product-news
+https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1/TIFF/current/n47w123/USGS_1_n47w123.tif
+提供資料「15 道具の組み合わせ」42番をもとに制作。書体はNoto Sans JP、Noto Serif JP。構成、台本と制作コードに生成AIを使いました。解説の声はIrodori-TTSの男性声Bです。音楽と効果音はこの作品のために合成しました。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>

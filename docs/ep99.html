@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 99｜朝の台所の音を、1つずつ消す</title>
+<meta name="description" content="まな板、カップ、フライパン。缶のふたを閉めると音がひとつずつ消えます。
+4つを混ぜて分ける試みと、鼻歌だけを残す演出を紹介します。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第99回　朝の台所の音を、1つずつ消す</h1>
+  <p class="sub">まな板、カップ、フライパン。缶のふたを閉めると音がひとつずつ消えます。
+4つを混ぜて分ける試みと、鼻歌だけを残す演出を紹介します。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover99.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.99.0/video-ep99.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">1080×1920 / 32秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 10.66 MB。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.99.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep98.html">第98回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>前回はパン生地の変化を目で追いました。今回は音に合わせて缶の周りの線を動かし、耳でも目でも消えた音を追えるようにしました。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>朝の台所を作る</td><td>まな板をたたく音、カップを混ぜる音、焼く音と、倍音を重ねた鼻歌を別々に作ります。</td></tr>
+    <tr><td>混ぜて分ける</td><td>4つの音の特徴をあらかじめ調べてから、混合音の中でそれぞれの特徴がどのくらい強いかを求めます。</td></tr>
+    <tr><td>聴き比べる</td><td>分離したまな板の音には、ほかの音が少し残りました。缶には元の音をひとつずつ割り当てます。</td></tr>
+    <tr><td>ふたに合わせる</td><td>ふたが閉じきる直前から音量を下げます。最後の缶に寄ると、音に反応していた線が音符に変わります。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-99">リポジトリの project-99 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>4音の合成と分離試験</td><td>3.967秒</td></tr>
+    <tr><td>本編、解説と表紙の描画（1681枚）</td><td>36.72秒</td></tr>
+    <tr><td>本編のMP4書き出し・確認</td><td>11.7秒</td></tr>
+    <tr><td>解説のMP4書き出し・確認</td><td>11.65秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep99-00.32s.jpg" alt="第99回の検証フレーム"><figcaption>ep99-00.32s</figcaption></figure>
+    <figure><img src="assets/ep99-01.35s.jpg" alt="第99回の検証フレーム"><figcaption>ep99-01.35s</figcaption></figure>
+    <figure><img src="assets/ep99-07.42s.jpg" alt="第99回の検証フレーム"><figcaption>ep99-07.42s</figcaption></figure>
+    <figure><img src="assets/ep99-12.17s.jpg" alt="第99回の検証フレーム"><figcaption>ep99-12.17s</figcaption></figure>
+    <figure><img src="assets/ep99-16.43s.jpg" alt="第99回の検証フレーム"><figcaption>ep99-16.43s</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>同じ素材から特徴を学習した分離試験です。実際の台所の録音での分離は試していません。</li>
+    <li>スピーカーやふたの連動はCGで表現しました。実物の缶では動作を確認していません。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    音はすべて合成しました。実際の録音や電子工作は行わず、4つの缶と手の動きをCGで試作しました。
+提供資料「15 道具の組み合わせ」99番をもとに制作。書体はNoto Sans JP。構成、台本と制作コードに生成AIを使いました。解説の声はIrodori-TTSの男性声Bです。本編の鼻歌は自作の旋律に倍音を重ねた合成音です。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>
