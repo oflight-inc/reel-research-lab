@@ -106,6 +106,7 @@
 ## 第12回　REDLINE　水の反撃
 
 - 完成動画: [Release v0.12.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.12.0)（1080×1920 / 56.8秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- YouTube Shorts: https://youtube.com/shorts/CpScwLSzIn8
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep12.html
 - 制作過程: [project-12/](project-12/)
 
