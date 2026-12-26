@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 183｜三年前の私から、伝言です</title>
+<meta name="description" content="なぞの式に「さわらないで」のメモ。書いた人をさがすと、自分だった。
+付せんをめくる手の演出を、実際のカットに沿って紹介します。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第183回　三年前の私から、伝言です</h1>
+  <p class="sub">なぞの式に「さわらないで」のメモ。書いた人をさがすと、自分だった。
+付せんをめくる手の演出を、実際のカットに沿って紹介します。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover183.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.183.0/video-ep183.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">1080×1920 / 15.8秒 / 30 fps / H.264 + AAC / 48 kHz モノラル / 3.84 MB。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.183.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep182.html">第182回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>前回は「赤い丸と10枚の紙を動かす」を取り上げました。今回は「付せんをめくる手の演出」が見どころです。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>文字を先に組む</td><td>まず、手が重ならない場所に、文字を置きます。</td></tr>
+    <tr><td>筆先の影を動かす</td><td>ペンが紙から離れるときに、影を薄くします。</td></tr>
+    <tr><td>指先に紙を追わせる</td><td>指先に合わせて、上の紙と、その影を動かします。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-183">リポジトリの project-183 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>解説の合成と書き出し</td><td>7.8秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep183-01_f0053.jpg" alt="第183回の検証フレーム"><figcaption>ep183-01_f0053</figcaption></figure>
+    <figure><img src="assets/ep183-03_f0396.jpg" alt="第183回の検証フレーム"><figcaption>ep183-03_f0396</figcaption></figure>
+    <figure><img src="assets/ep183-05_f0722.jpg" alt="第183回の検証フレーム"><figcaption>ep183-05_f0722</figcaption></figure>
+    <figure><img src="assets/ep183-07_f1142.jpg" alt="第183回の検証フレーム"><figcaption>ep183-07_f1142</figcaption></figure>
+    <figure><img src="assets/ep183-08_f1313.jpg" alt="第183回の検証フレーム"><figcaption>ep183-08_f1313</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>実写風の原画を動かしているため、大きく向きを変える動作や指先の細部には合成感が残ります。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    オリジナルの架空の物語です。人物と背景の原画にOpenAIの画像生成、表情にMediaPipeとLivePortrait、声にIrodori-TTSを使用しました。効果音は独自に合成しました。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>

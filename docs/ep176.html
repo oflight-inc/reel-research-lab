@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 176｜バックアップ、あります</title>
+<meta name="description" content="消えた書類を戻そうとしたら、戻し方の紙に落とし穴があった。
+沈黙を4秒残す演出を、実際のカットに沿って紹介します。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第176回　バックアップ、あります</h1>
+  <p class="sub">消えた書類を戻そうとしたら、戻し方の紙に落とし穴があった。
+沈黙を4秒残す演出を、実際のカットに沿って紹介します。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover176.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.176.0/video-ep176.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">1080×1920 / 15.3秒 / 30 fps / H.264 + AAC / 48 kHz モノラル / 2.86 MB。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.176.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep175.html">第175回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>前回の写真を使った奥行き表現から、今回は職場を舞台にした短いドラマに移りました。今回は「沈黙を4秒残す演出」が見どころです。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>先に声を置く</td><td>まず、声の切れ目に合わせて、唇を閉じます。</td></tr>
+    <tr><td>問いを投げる</td><td>箱に手をかけたところで、質問を入れます。</td></tr>
+    <tr><td>湯のみを置いて待つ</td><td>湯のみを置く音を残して、四秒間、答えを待ちます。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-176">リポジトリの project-176 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>解説の合成と書き出し</td><td>5.57秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep176-01_f0040.jpg" alt="第176回の検証フレーム"><figcaption>ep176-01_f0040</figcaption></figure>
+    <figure><img src="assets/ep176-03_f0263.jpg" alt="第176回の検証フレーム"><figcaption>ep176-03_f0263</figcaption></figure>
+    <figure><img src="assets/ep176-07_f0730.jpg" alt="第176回の検証フレーム"><figcaption>ep176-07_f0730</figcaption></figure>
+    <figure><img src="assets/ep176-11_f1343.jpg" alt="第176回の検証フレーム"><figcaption>ep176-11_f1343</figcaption></figure>
+    <figure><img src="assets/ep176-12_f1463.jpg" alt="第176回の検証フレーム"><figcaption>ep176-12_f1463</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>実写風の原画を動かしているため、大きく向きを変える動作や指先の細部には合成感が残ります。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    オリジナルの架空の物語です。人物と背景の原画にOpenAIの画像生成、表情にMediaPipeとLivePortrait、声にIrodori-TTSを使用しました。効果音は独自に合成しました。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>

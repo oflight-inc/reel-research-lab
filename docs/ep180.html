@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 180｜AIは「できます」と書いた</title>
+<meta name="description" content="AIが書いた返事を送る直前に、守れない約束を見つける。
+送信ボタンに触れる瞬間を、実際のカットに沿って紹介します。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第180回　AIは「できます」と書いた</h1>
+  <p class="sub">AIが書いた返事を送る直前に、守れない約束を見つける。
+送信ボタンに触れる瞬間を、実際のカットに沿って紹介します。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover180.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.180.0/video-ep180.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">1080×1920 / 16.4秒 / 30 fps / H.264 + AAC / 48 kHz モノラル / 3.61 MB。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.180.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep179.html">第179回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>前回は「一本の電話で二人を演じ分ける」を取り上げました。今回は「送信ボタンに触れる瞬間」が見どころです。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>押す直前で止める</td><td>最初は、送信ボタンの手前で、指を止めます。</td></tr>
+    <tr><td>ペン先に文字を合わせる</td><td>ペンの先に合わせて、返事を書き直していきます。</td></tr>
+    <tr><td>押した瞬間をそろえる</td><td>指が触れた瞬間に、ボタンを沈めて、音を合わせます。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-180">リポジトリの project-180 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>解説の合成と書き出し</td><td>9.19秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep180-01_f0053.jpg" alt="第180回の検証フレーム"><figcaption>ep180-01_f0053</figcaption></figure>
+    <figure><img src="assets/ep180-03_f0349.jpg" alt="第180回の検証フレーム"><figcaption>ep180-03_f0349</figcaption></figure>
+    <figure><img src="assets/ep180-05_f0736.jpg" alt="第180回の検証フレーム"><figcaption>ep180-05_f0736</figcaption></figure>
+    <figure><img src="assets/ep180-08_f1253.jpg" alt="第180回の検証フレーム"><figcaption>ep180-08_f1253</figcaption></figure>
+    <figure><img src="assets/ep180-09_f1373.jpg" alt="第180回の検証フレーム"><figcaption>ep180-09_f1373</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>実写風の原画を動かしているため、大きく向きを変える動作や指先の細部には合成感が残ります。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    オリジナルの架空の物語です。人物と背景の原画にOpenAIの画像生成、表情にMediaPipeとLivePortrait、声にIrodori-TTSを使用しました。効果音は独自に合成しました。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>

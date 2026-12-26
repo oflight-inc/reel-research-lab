@@ -1,0 +1,34 @@
+[
+  {
+    "file": "video.mp4",
+    "bytes": 31533034,
+    "seconds": 47.0,
+    "frames": 1410,
+    "codec": [
+      "h264",
+      "aac"
+    ],
+    "specs": "1080×1920 / 47秒 / 30 fps / H.264 + AAC / 48 kHz モノラル / 31.53 MB",
+    "sha256": "a73493e5968834c172099919b274e771baaf6e62f828c3c019a487c2139e269d",
+    "sample_peak_dbfs": -2.115,
+    "voice": "Irodori-TTS take404, take89",
+    "ai_voice": true,
+    "spoken_parts": 8
+  },
+  {
+    "file": "project/making.mp4",
+    "bytes": 6681581,
+    "seconds": 16.8,
+    "frames": 504,
+    "codec": [
+      "h264",
+      "aac"
+    ],
+    "specs": "1080×1920 / 16.8秒 / 30 fps / H.264 + AAC / 48 kHz モノラル / 6.68 MB",
+    "sha256": "8e180866844b06d1b3c34e92d754bb8b49b07f97f1d86915c97686f7ebd1bf48",
+    "sample_peak_dbfs": -2.122,
+    "voice": "Irodori-TTS take89",
+    "ai_voice": true,
+    "spoken_parts": 3
+  }
+]
