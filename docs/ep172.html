@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 172｜帰った時刻で編む、1か月のマフラー</title>
+<meta name="description" content="この赤は、夜11時に帰った日の色。今日は、くたくた。
+架空の30日分の帰宅時刻を、マフラーのしま模様にしました。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第172回　帰った時刻で編む、1か月のマフラー</h1>
+  <p class="sub">この赤は、夜11時に帰った日の色。今日は、くたくた。
+架空の30日分の帰宅時刻を、マフラーのしま模様にしました。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover172.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.172.0/video-ep172.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">1080×1920 / 32秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 43.19 MB。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.172.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep171.html">第171回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>前回はみかんのドット絵を積み木に変えました。今回は時刻を色と段数に変え、毛糸のねじれが見える距離から１か月分の模様までカメラを引きます。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>帰宅メモを作る</td><td>架空の30日間について、17時を基準に帰るまでの時間を数えました。</td></tr>
+    <tr><td>編み図を書く</td><td>30分につき１段。21時以降は赤、それより早い日は奇数日に青緑、偶数日に生成りを使います。</td></tr>
+    <tr><td>毛糸を描く</td><td>２本の糸を斜めに並べた形を繰り返し、ねじれに沿って明暗をつけました。</td></tr>
+    <tr><td>全体を見せる</td><td>画面いっぱいの編み目からカメラを引きます。30日分の159段に両端の房を加え、３日目の赤い帯に戻ります。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-172">リポジトリの project-172 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>段数の計算と編み図の保存</td><td>0.0364秒</td></tr>
+    <tr><td>描画と連番の保存（表紙込み1681枚）</td><td>46.82秒</td></tr>
+    <tr><td>本編の書き出しと容量確認</td><td>13.65秒</td></tr>
+    <tr><td>解説の書き出しと容量確認</td><td>16.4秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep172-00.46s.jpg" alt="第172回の検証フレーム"><figcaption>ep172-00.46s</figcaption></figure>
+    <figure><img src="assets/ep172-05.30s.jpg" alt="第172回の検証フレーム"><figcaption>ep172-05.30s</figcaption></figure>
+    <figure><img src="assets/ep172-08.37s.jpg" alt="第172回の検証フレーム"><figcaption>ep172-08.37s</figcaption></figure>
+    <figure><img src="assets/ep172-14.40s.jpg" alt="第172回の検証フレーム"><figcaption>ep172-14.40s</figcaption></figure>
+    <figure><img src="assets/ep172-20.20s.jpg" alt="第172回の検証フレーム"><figcaption>ep172-20.20s</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>帰宅時刻も「今日は、くたくた。」というひとことも創作です。疲れの度合いを測るものではありません。</li>
+    <li>CGで編み目を表現しました。実際の編み方や仕上がり寸法の検証は行っていません。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    帰宅時刻や日記は創作です。実在の人の記録は使っていません。編み物と撮影はCGで表現しました。計算と絵作りにはPythonとGLSLを使い、伴奏、編み針や糸の音はこの作品のために合成しました。
+提供資料「15 道具の組み合わせ」70番をもとに制作。書体はNoto Sans JP、游明朝。構成、台本、制作コードに生成AIを使いました。解説の声はIrodori-TTSの男性声Bです。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>

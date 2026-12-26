@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 169｜休みを1さじずつ。沈んだ人が、うく</title>
+<meta name="description" content="伸びをする。窓を開ける。小さな休みを、塩に見立てて１さじずつ。
+３さじ目でも底についたままの赤い靴を、もう少しだけ見ていてください。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第169回　休みを1さじずつ。沈んだ人が、うく</h1>
+  <p class="sub">伸びをする。窓を開ける。小さな休みを、塩に見立てて１さじずつ。
+３さじ目でも底についたままの赤い靴を、もう少しだけ見ていてください。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover169.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.169.0/video-ep169.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">1080×1920 / 32秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 17.38 MB。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.169.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep168.html">第168回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>前回は相手に近づく速さを変えました。今回は人形の足を水槽の底にとどめて、動き始めるまでの間を見せます。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>人形を作る</td><td>黄色い潜水服と赤い靴をBlenderで造形。本体や手足に６つの回転軸を用意しました。</td></tr>
+    <tr><td>底を決める</td><td>毎コマの頂点から一番低い点を調べ、水槽の底にぴたりと合わせます。</td></tr>
+    <tr><td>休みを足す</td><td>金色のさじから光る粒を落とします。３さじ目のあとだけ次のさじまでの時間を倍にしました。</td></tr>
+    <tr><td>浮かせる</td><td>足元に寄り、かかとを先に浮かせてから、頭より高い位置まで靴を持ち上げます。最後は泡の中で姿勢を戻します。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-169">リポジトリの project-169 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>Blenderでの造形と保存</td><td>0.75秒</td></tr>
+    <tr><td>人形の振付と記録</td><td>1.403秒</td></tr>
+    <tr><td>描画と連番の保存（表紙込み1681枚）</td><td>39.26秒</td></tr>
+    <tr><td>本編の書き出しと容量確認</td><td>11.23秒</td></tr>
+    <tr><td>解説の書き出しと容量確認</td><td>12.76秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep169-02.10s.jpg" alt="第169回の検証フレーム"><figcaption>ep169-02.10s</figcaption></figure>
+    <figure><img src="assets/ep169-04.12s.jpg" alt="第169回の検証フレーム"><figcaption>ep169-04.12s</figcaption></figure>
+    <figure><img src="assets/ep169-13.50s.jpg" alt="第169回の検証フレーム"><figcaption>ep169-13.50s</figcaption></figure>
+    <figure><img src="assets/ep169-17.20s.jpg" alt="第169回の検証フレーム"><figcaption>ep169-17.20s</figcaption></figure>
+    <figure><img src="assets/ep169-20.67s.jpg" alt="第169回の検証フレーム"><figcaption>ep169-20.67s</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>４さじ目で浮くのはこの物語の設定です。人形の密度や浮力を測定したものではありません。</li>
+    <li>印刷した人形や実際の塩水は使っていません。塩水は飲まないでください。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    人形の３Ｄプリント、塩を入れる様子と水中撮影は自作のCGで表現しました。４さじで浮くのは架空の演出です。塩水は飲まないでください。音楽や泡、粒の音も作品用に合成しました。
+提供資料「15 道具の組み合わせ」77番をもとに制作。書体はNoto Sans JP。構成、台本、制作コードに生成AIを使いました。解説の声はIrodori-TTSの男性声Bです。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>

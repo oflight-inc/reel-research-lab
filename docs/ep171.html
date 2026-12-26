@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 171｜ドット絵が、机にころがる</title>
+<meta name="description" content="画面のみかんから、ひとマスだけが机に落ちた。
+181個の小さな積み木。いちばん先に抜けた１個に、最後の出番があります。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第171回　ドット絵が、机にころがる</h1>
+  <p class="sub">画面のみかんから、ひとマスだけが机に落ちた。
+181個の小さな積み木。いちばん先に抜けた１個に、最後の出番があります。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover171.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.171.0/video-ep171.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">1080×1920 / 32秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 17.98 MB。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.171.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep170.html">第170回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>前回は雨音から光の位置を決めました。今回は先に積み木の動きを作り、机に当たるたびに木の打音を重ねました。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>ドット絵を描く</td><td>葉と枝をつけたみかんを16×16マスで描き、色のある181マスを選びました。</td></tr>
+    <tr><td>積み木を作る</td><td>Blenderで１マスずつ色を移し、ふちを少し丸めた立方体にしました。</td></tr>
+    <tr><td>一個だけ落とす</td><td>はじめの１個が机に触れたところに音を置きます。小さく跳ねるたびに音を弱くしました。</td></tr>
+    <tr><td>集めて転がす</td><td>空いているマスに最後の１個をはめ込み、机に触れる角を支点にして、みかん全体を転がします。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-171">リポジトリの project-171 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>Blenderでの造形と保存</td><td>0.117秒</td></tr>
+    <tr><td>積み木の軌道の計算と保存</td><td>0.378秒</td></tr>
+    <tr><td>描画と連番の保存（表紙込み1681枚）</td><td>40.9秒</td></tr>
+    <tr><td>本編の書き出しと容量確認</td><td>12.55秒</td></tr>
+    <tr><td>解説の書き出しと容量確認</td><td>14.03秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep171-00.40s.jpg" alt="第171回の検証フレーム"><figcaption>ep171-00.40s</figcaption></figure>
+    <figure><img src="assets/ep171-02.40s.jpg" alt="第171回の検証フレーム"><figcaption>ep171-02.40s</figcaption></figure>
+    <figure><img src="assets/ep171-08.80s.jpg" alt="第171回の検証フレーム"><figcaption>ep171-08.80s</figcaption></figure>
+    <figure><img src="assets/ep171-12.40s.jpg" alt="第171回の検証フレーム"><figcaption>ep171-12.40s</figcaption></figure>
+    <figure><img src="assets/ep171-19.64s.jpg" alt="第171回の検証フレーム"><figcaption>ep171-19.64s</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>組み上がる順番と跳び方を演出しています。積み木同士の衝突や接着強度は計算していません。</li>
+    <li>実物の３Ｄ印刷や机上での撮影は行っていません。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    みかんのドット絵、積み木、机と表示器はオリジナルです。３Ｄ印刷と実物の撮影はCGで表現しました。音楽と木の打音はこの作品のために合成しました。
+提供資料「15 道具の組み合わせ」38番をもとに制作。書体はNoto Sans JP。構成、台本、制作コードに生成AIを使いました。解説の声はIrodori-TTSの男性声Bです。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 175｜1枚の写真に、奥行き</title>
+<meta name="description" content="白い縁に収まっていた写真が、画面いっぱいに広がります。
+湖の上を進んで橋を越え、富士山の雪の稜線まで寄っていく24秒です。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第175回　1枚の写真に、奥行き</h1>
+  <p class="sub">白い縁に収まっていた写真が、画面いっぱいに広がります。
+湖の上を進んで橋を越え、富士山の雪の稜線まで寄っていく24秒です。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover175.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.175.0/video-ep175.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">1080×1920 / 32秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 15.41 MB。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.175.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep174.html">第174回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>前回は描いた金魚を動かしました。今回は風景写真の中にカメラを入れ、橋と富士山の距離の差を使って奥行きを見せています。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>橋をなぞる</td><td>CC0の写真を選び、橋の上下の輪郭、アーチ、橋脚の位置を記録しました。</td></tr>
+    <tr><td>隠れた部分を補う</td><td>橋の裏にあるはずの岸と水面は周囲の色を手がかりに、想像で補いました。</td></tr>
+    <tr><td>写真に奥行きをつける</td><td>Blenderで山と岸、湖面、橋の４つに分け、最初の位置から撮ると元の写真に重なるよう座標を合わせました。</td></tr>
+    <tr><td>湖の上を進む</td><td>カメラを横に滑らせてから持ち上げ、橋を越えて山頂へ。最後は写真の白い縁まで戻ります。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-175">リポジトリの project-175 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>Blenderで投影面とカメラを作成</td><td>0.234秒</td></tr>
+    <tr><td>描画と連番の保存（表紙込み1681枚）</td><td>51.62秒</td></tr>
+    <tr><td>本編の書き出しと容量確認</td><td>11.51秒</td></tr>
+    <tr><td>解説の書き出しと容量確認</td><td>14.07秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep175-00.20s.jpg" alt="第175回の検証フレーム"><figcaption>ep175-00.20s</figcaption></figure>
+    <figure><img src="assets/ep175-05.17s.jpg" alt="第175回の検証フレーム"><figcaption>ep175-05.17s</figcaption></figure>
+    <figure><img src="assets/ep175-09.03s.jpg" alt="第175回の検証フレーム"><figcaption>ep175-09.03s</figcaption></figure>
+    <figure><img src="assets/ep175-13.77s.jpg" alt="第175回の検証フレーム"><figcaption>ep175-13.77s</figcaption></figure>
+    <figure><img src="assets/ep175-20.07s.jpg" alt="第175回の検証フレーム"><figcaption>ep175-20.07s</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>奥行き、橋の裏、水面の動きは想像です。実際の地形や現地で撮影した飛行経路を示すものではありません。</li>
+    <li>写真１枚から投影したため、橋に近づいたときは細部がややぼけ、背面や側面を直接見せることはできません。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    原写真「Fuji Kawaguchi 255.JPG」　Marion &amp; Christoph Aistleitner 撮影、2014年1月19日、Wikimedia Commons、CC0 1.0。
+https://commons.wikimedia.org/wiki/File:Fuji_Kawaguchi_255.JPG
+写真１枚をCGで加工しました。奥行きや、橋の裏に補った景色は想像です。風や水、シャッターの音と伴奏はこの作品のために合成しました。
+提供資料「15 道具の組み合わせ」18番をもとに制作。書体はNoto Sans JP、游明朝。構成、台本、制作コードに生成AIを使いました。解説の声はIrodori-TTSの男性声Bです。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>

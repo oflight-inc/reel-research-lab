@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 165｜5本のバスが、いっせいに来る時</title>
+<meta name="description" content="架空の時刻表で、５つの木の輪を回します。
+停留所で鳴るばらばらのベルが、ある時刻に一つの和音になります。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第165回　5本のバスが、いっせいに来る時</h1>
+  <p class="sub">架空の時刻表で、５つの木の輪を回します。
+停留所で鳴るばらばらのベルが、ある時刻に一つの和音になります。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover165.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.165.0/video-ep165.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">1080×1920 / 32秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 21.10 MB。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.165.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep164.html">第164回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>前回は時計の動きを走査線ごとにずらしました。今回は１分を10コマに縮め、５台の動きと音に同じ時計を使いました。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>時刻表</td><td>５路線の間隔と色、音の高さをCSVに記入。朝８時から９時までの通過時刻を計算しました。</td></tr>
+    <tr><td>木の時計</td><td>１周が１便の間隔です。木の輪ごとに違う角度まで回転させ、通過すると停留所の両側を光らせました。</td></tr>
+    <tr><td>音</td><td>通過のコマ番号を音声のサンプル位置に変換。８時半には３音、９時には５音が重なります。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-165">リポジトリの project-165 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>時刻表の計算と記録</td><td>0.271秒</td></tr>
+    <tr><td>描画と連番の保存（表紙込み1681枚）</td><td>45.23秒</td></tr>
+    <tr><td>本編の書き出しと容量確認</td><td>12.05秒</td></tr>
+    <tr><td>解説の書き出しと容量確認</td><td>12.84秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep165-00.00s.jpg" alt="第165回の検証フレーム"><figcaption>ep165-00.00s</figcaption></figure>
+    <figure><img src="assets/ep165-03.83s.jpg" alt="第165回の検証フレーム"><figcaption>ep165-03.83s</figcaption></figure>
+    <figure><img src="assets/ep165-10.50s.jpg" alt="第165回の検証フレーム"><figcaption>ep165-10.50s</figcaption></figure>
+    <figure><img src="assets/ep165-18.50s.jpg" alt="第165回の検証フレーム"><figcaption>ep165-18.50s</figcaption></figure>
+    <figure><img src="assets/ep165-20.50s.jpg" alt="第165回の検証フレーム"><figcaption>ep165-20.50s</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>木の輪や電子工作の音はCGと音響合成で表現しました。実際の装置での動作は試していません。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    ５路線の時刻表と配色は架空です。木の模型、電子工作と撮影はPythonとGLSLによるオリジナルCGと音の合成で表現しました。ベルや伴奏はこの映像のために作りました。
+提供資料「15 道具の組み合わせ」79番をもとに制作。書体はNoto Sans JP。構成、台本、制作コードに生成AIを使いました。解説の声はIrodori-TTSの男性声Bです。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>
