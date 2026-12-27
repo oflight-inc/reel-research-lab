@@ -1636,3 +1636,33 @@
 - 完成動画: [Release v0.266.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.266.0)（1080×1920 / 26秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep266.html
 - 制作過程: [project-266/](project-266/)
+
+## 第267回　FEAR ｜ 影の気配・3D版
+
+- 完成動画: [Release v0.267.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.267.0)（1080×1920 / 26秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep267.html
+- 制作過程: [project-267/](project-267/)
+
+## 第268回　FREE ｜ かごの外へ・通常版
+
+- 完成動画: [Release v0.268.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.268.0)（1080×1920 / 26秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep268.html
+- 制作過程: [project-268/](project-268/)
+
+## 第269回　FREE ｜ かごの外へ・3D版
+
+- 完成動画: [Release v0.269.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.269.0)（1080×1920 / 26秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep269.html
+- 制作過程: [project-269/](project-269/)
+
+## 第270回　MEMORY ｜ 遠い写真・通常版
+
+- 完成動画: [Release v0.270.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.270.0)（1080×1920 / 26秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep270.html
+- 制作過程: [project-270/](project-270/)
+
+## 第271回　MEMORY ｜ 遠い写真・3D版
+
+- 完成動画: [Release v0.271.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.271.0)（1080×1920 / 26秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep271.html
+- 制作過程: [project-271/](project-271/)
