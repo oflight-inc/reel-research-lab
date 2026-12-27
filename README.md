@@ -3251,3 +3251,15 @@
 - 完成動画: [Release v0.535.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.535.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep535.html
 - 制作過程: [project-535/](project-535/)
+
+## 第536回　西陣風の帯で、鶴が渋滞中
+
+- 完成動画: [Release v0.536.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.536.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep536.html
+- 制作過程: [project-536/](project-536/)
+
+## 第537回　欠けた月を、金継ぎする夜
+
+- 完成動画: [Release v0.537.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.537.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep537.html
+- 制作過程: [project-537/](project-537/)
