@@ -3191,3 +3191,33 @@
 - 完成動画: [Release v0.525.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.525.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep525.html
 - 制作過程: [project-525/](project-525/)
+
+## 第526回　星の面、いまどこ？
+
+- 完成動画: [Release v0.526.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.526.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep526.html
+- 制作過程: [project-526/](project-526/)
+
+## 第527回　逆再生のヨーヨーはどっち？
+
+- 完成動画: [Release v0.527.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.527.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep527.html
+- 制作過程: [project-527/](project-527/)
+
+## 第528回　アリがあみだくじを一口
+
+- 完成動画: [Release v0.528.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.528.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep528.html
+- 制作過程: [project-528/](project-528/)
+
+## 第529回　音の神経衰弱、どの二つ？
+
+- 完成動画: [Release v0.529.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.529.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep529.html
+- 制作過程: [project-529/](project-529/)
+
+## 第530回　渡し賃は、どんぐり一粒
+
+- 完成動画: [Release v0.530.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.530.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep530.html
+- 制作過程: [project-530/](project-530/)
