@@ -2651,3 +2651,33 @@
 - 完成動画: [Release v0.435.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.435.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep435.html
 - 制作過程: [project-435/](project-435/)
+
+## 第436回　残像が敵になる
+
+- 完成動画: [Release v0.436.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.436.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep436.html
+- 制作過程: [project-436/](project-436/)
+
+## 第437回　雨粒が落ちるまでの決闘
+
+- 完成動画: [Release v0.437.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.437.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep437.html
+- 制作過程: [project-437/](project-437/)
+
+## 第438回　摩天楼の忍者
+
+- 完成動画: [Release v0.438.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.438.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep438.html
+- 制作過程: [project-438/](project-438/)
+
+## 第439回　武器が0.5秒ごとに変わる戦い
+
+- 完成動画: [Release v0.439.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.439.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep439.html
+- 制作過程: [project-439/](project-439/)
+
+## 第440回　雷を足場にする剣士
+
+- 完成動画: [Release v0.440.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.440.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep440.html
+- 制作過程: [project-440/](project-440/)
