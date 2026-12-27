@@ -3071,3 +3071,33 @@
 - 完成動画: [Release v0.505.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.505.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep505.html
 - 制作過程: [project-505/](project-505/)
+
+## 第506回　コメントで架空の国を作る
+
+- 完成動画: [Release v0.506.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.506.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep506.html
+- 制作過程: [project-506/](project-506/)
+
+## 第507回　コメントで脱出ゲーム
+
+- 完成動画: [Release v0.507.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.507.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep507.html
+- 制作過程: [project-507/](project-507/)
+
+## 第508回　日常生活のバグ報告
+
+- 完成動画: [Release v0.508.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.508.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep508.html
+- 制作過程: [project-508/](project-508/)
+
+## 第509回　現実世界のガチャ演出
+
+- 完成動画: [Release v0.509.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.509.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep509.html
+- 制作過程: [project-509/](project-509/)
+
+## 第510回　料理を格闘ゲームの必殺技にする
+
+- 完成動画: [Release v0.510.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.510.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep510.html
+- 制作過程: [project-510/](project-510/)
