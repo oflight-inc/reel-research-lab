@@ -3131,3 +3131,33 @@
 - 完成動画: [Release v0.515.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.515.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep515.html
 - 制作過程: [project-515/](project-515/)
+
+## 第516回　映画の黒帯が、まばたきした
+
+- 完成動画: [Release v0.516.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.516.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep516.html
+- 制作過程: [project-516/](project-516/)
+
+## 第517回　エンドロールに遅れたカニ
+
+- 完成動画: [Release v0.517.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.517.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep517.html
+- 制作過程: [project-517/](project-517/)
+
+## 第518回　金魚すくい、閉店後
+
+- 完成動画: [Release v0.518.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.518.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep518.html
+- 制作過程: [project-518/](project-518/)
+
+## 第519回　たこ焼き、八個で一匹
+
+- 完成動画: [Release v0.519.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.519.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep519.html
+- 制作過程: [project-519/](project-519/)
+
+## 第520回　わたあめ屋だけ、にわか雨
+
+- 完成動画: [Release v0.520.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.520.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep520.html
+- 制作過程: [project-520/](project-520/)
