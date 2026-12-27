@@ -3011,3 +3011,33 @@
 - 完成動画: [Release v0.495.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.495.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep495.html
 - 制作過程: [project-495/](project-495/)
+
+## 第496回　自分の人生をゲームのステータスにする
+
+- 完成動画: [Release v0.496.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.496.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep496.html
+- 制作過程: [project-496/](project-496/)
+
+## 第497回　スマホの中身で自己紹介
+
+- 完成動画: [Release v0.497.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.497.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep497.html
+- 制作過程: [project-497/](project-497/)
+
+## 第498回　自分の人生を映画予告にする
+
+- 完成動画: [Release v0.498.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.498.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep498.html
+- 制作過程: [project-498/](project-498/)
+
+## 第499回　趣味の進化ツリー
+
+- 完成動画: [Release v0.499.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.499.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep499.html
+- 制作過程: [project-499/](project-499/)
+
+## 第500回　カバンの中身を装備画面にする
+
+- 完成動画: [Release v0.500.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.500.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep500.html
+- 制作過程: [project-500/](project-500/)
