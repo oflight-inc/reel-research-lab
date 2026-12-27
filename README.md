@@ -1726,3 +1726,33 @@
 - 完成動画: [Release v0.281.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.281.0)（1080×1920 / 26秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep281.html
 - 制作過程: [project-281/](project-281/)
+
+## 第282回　COLD → GOLD ｜ 氷から金へ・通常版
+
+- 完成動画: [Release v0.282.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.282.0)（1080×1920 / 26秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep282.html
+- 制作過程: [project-282/](project-282/)
+
+## 第283回　COLD → GOLD ｜ 氷から金へ・3D版
+
+- 完成動画: [Release v0.283.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.283.0)（1080×1920 / 26秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep283.html
+- 制作過程: [project-283/](project-283/)
+
+## 第284回　HATE → HEAT ｜ 熱の入れ替え・通常版
+
+- 完成動画: [Release v0.284.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.284.0)（1080×1920 / 26秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep284.html
+- 制作過程: [project-284/](project-284/)
+
+## 第285回　HATE → HEAT ｜ 熱の入れ替え・3D版
+
+- 完成動画: [Release v0.285.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.285.0)（1080×1920 / 26秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep285.html
+- 制作過程: [project-285/](project-285/)
+
+## 第286回　STRESSED → DESSERTS ｜ 甘い逆転・通常版
+
+- 完成動画: [Release v0.286.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.286.0)（1080×1920 / 26秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep286.html
+- 制作過程: [project-286/](project-286/)

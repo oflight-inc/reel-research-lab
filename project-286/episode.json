@@ -1,0 +1,43 @@
+{
+  "episode": 286,
+  "title": "STRESSED → DESSERTS ｜ 甘い逆転・通常版",
+  "youtube_title": "STRESSED → DESSERTS｜英単語が動く仕組み「甘い逆転」通常版｜リール動画作成研究 286",
+  "youtube_description": "STRESSED → DESSERTS  /  通常版\n逆から読むと、甘いものが出てきます。八文字の順番を、そっくり逆にします。\n\n12秒の英字アニメーションを、発想から仕上げまで紹介します。アルファベットを線と曲線で描き、正面から読める間隔で並べます。最後の6秒で、本編の後半を音と一緒にご覧ください。\n\nRead it backwards for a sweet surprise. Reverse the order of all eight letters.\nJapanese narration with English captions.\n\n00:00 発想\n00:05 文字の配置\n00:10 八文字を逆順に\n00:15 仕上げ\n00:20 本編の後半\n\n文字と背景の描画にはPythonとOpenGLを使用し、音楽と効果音もプログラムで作りました。制作にCodex、解説にIrodori-TTSのAI音声を使用しています。\n\n#文字シリーズ #英単語 #KineticTypography #Shorts",
+  "summary": "逆から読むと、甘いものが出てきます。\n八文字の順番を、そっくり逆にします。",
+  "specs": "1080×1920 / 26秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ",
+  "changes": "アルファベットを線と曲線で描き、正面から読める間隔で並べます。八文字の順番を、そっくり逆にします。",
+  "how": [
+    [
+      "発想",
+      "逆から読むと、甘いものが出てきます。"
+    ],
+    [
+      "字形",
+      "アルファベットを線と曲線で描き、正面から読める間隔で並べます。まず、文字の中心をそろえます。"
+    ],
+    [
+      "動き",
+      "八文字の順番を、そっくり逆にします。"
+    ],
+    [
+      "音",
+      "空気の揺れを、短い旋律と重ねます。"
+    ]
+  ],
+  "timings": [
+    [
+      "本編描画・映像圧縮",
+      "3.35秒"
+    ],
+    [
+      "解説編集・圧縮と本編の音声結合",
+      "11.64秒"
+    ]
+  ],
+  "issues": [
+    "平面での読みやすさを優先して、視点は正面に固定しました。"
+  ],
+  "sources_note": "英字の造形、背景、効果音と曲はこの作品用に制作しました。見出しと字幕にNoto Sans JPを使用。解説の声はIrodori-TTS 男性Bです。",
+  "ai_audio": true,
+  "paid_promotion": false
+}
