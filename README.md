@@ -2921,3 +2921,33 @@
 - 完成動画: [Release v0.480.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.480.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep480.html
 - 制作過程: [project-480/](project-480/)
+
+## 第481回　猫に通信を切られたゲーマー
+
+- 完成動画: [Release v0.481.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.481.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep481.html
+- 制作過程: [project-481/](project-481/)
+
+## 第482回　猫の謝罪記者会見
+
+- 完成動画: [Release v0.482.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.482.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep482.html
+- 制作過程: [project-482/](project-482/)
+
+## 第483回　飼い主を評価する猫
+
+- 完成動画: [Release v0.483.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.483.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep483.html
+- 制作過程: [project-483/](project-483/)
+
+## 第484回　16タイプが無人島に漂着したら
+
+- 完成動画: [Release v0.484.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.484.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep484.html
+- 制作過程: [project-484/](project-484/)
+
+## 第485回　16タイプの旅行計画
+
+- 完成動画: [Release v0.485.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.485.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep485.html
+- 制作過程: [project-485/](project-485/)
