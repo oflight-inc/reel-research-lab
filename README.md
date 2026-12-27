@@ -3041,3 +3041,33 @@
 - 完成動画: [Release v0.500.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.500.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep500.html
 - 制作過程: [project-500/](project-500/)
+
+## 第501回　私の人生、アップデート履歴
+
+- 完成動画: [Release v0.501.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.501.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep501.html
+- 制作過程: [project-501/](project-501/)
+
+## 第502回　コメントで文明を発展させる
+
+- 完成動画: [Release v0.502.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.502.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep502.html
+- 制作過程: [project-502/](project-502/)
+
+## 第503回　コメントで島を開拓する
+
+- 完成動画: [Release v0.503.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.503.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep503.html
+- 制作過程: [project-503/](project-503/)
+
+## 第504回　コメントを合体させてモンスターを作る
+
+- 完成動画: [Release v0.504.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.504.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep504.html
+- 制作過程: [project-504/](project-504/)
+
+## 第505回　コメントでロボットを強化する
+
+- 完成動画: [Release v0.505.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.505.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep505.html
+- 制作過程: [project-505/](project-505/)
