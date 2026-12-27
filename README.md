@@ -2831,3 +2831,33 @@
 - 完成動画: [Release v0.465.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.465.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep465.html
 - 制作過程: [project-465/](project-465/)
+
+## 第466回　最後の一口、何を残す？
+
+- 完成動画: [Release v0.466.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.466.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep466.html
+- 制作過程: [project-466/](project-466/)
+
+## 第467回　100円・500円・1000円の夜食
+
+- 完成動画: [Release v0.467.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.467.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep467.html
+- 制作過程: [project-467/](project-467/)
+
+## 第468回　音だけで食べ物を当てろ
+
+- 完成動画: [Release v0.468.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.468.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep468.html
+- 制作過程: [project-468/](project-468/)
+
+## 第469回　冷蔵庫の残り物選手権
+
+- 完成動画: [Release v0.469.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.469.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep469.html
+- 制作過程: [project-469/](project-469/)
+
+## 第470回　世界一ぜいたくな目玉焼き
+
+- 完成動画: [Release v0.470.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.470.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep470.html
+- 制作過程: [project-470/](project-470/)
