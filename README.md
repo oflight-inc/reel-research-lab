@@ -2266,3 +2266,33 @@
 - 完成動画: [Release v0.371.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.371.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep371.html
 - 制作過程: [project-371/](project-371/)
+
+## 第372回　巨大ロボ、合体完了
+
+- 完成動画: [Release v0.372.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.372.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep372.html
+- 制作過程: [project-372/](project-372/)
+
+## 第373回　監視カメラが犯人
+
+- 完成動画: [Release v0.373.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.373.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep373.html
+- 制作過程: [project-373/](project-373/)
+
+## 第374回　おばけの証明写真
+
+- 完成動画: [Release v0.374.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.374.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep374.html
+- 制作過程: [project-374/](project-374/)
+
+## 第375回　クレーンゲームの内側事情
+
+- 完成動画: [Release v0.375.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.375.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep375.html
+- 制作過程: [project-375/](project-375/)
+
+## 第376回　10万個の磁石でできた怪獣
+
+- 完成動画: [Release v0.376.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.376.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep376.html
+- 制作過程: [project-376/](project-376/)
