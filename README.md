@@ -120,6 +120,7 @@
 ## 第14回　ロボットドラマーのMV「PULSE DRIVER」
 
 - 完成動画: [Release v0.14.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.14.0)（1080×1920 / 58.0秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 30.88 MB）
+- YouTube Shorts: https://youtube.com/shorts/HRhXCF3UHrA
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep14.html
 - 制作過程: [project-14/](project-14/)
 
