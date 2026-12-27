@@ -3161,3 +3161,33 @@
 - 完成動画: [Release v0.520.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.520.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep520.html
 - 制作過程: [project-520/](project-520/)
+
+## 第521回　輪投げの一等、遠すぎる
+
+- 完成動画: [Release v0.521.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.521.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep521.html
+- 制作過程: [project-521/](project-521/)
+
+## 第522回　お風呂の栓を抜いたら、浴槽が流れた
+
+- 完成動画: [Release v0.522.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.522.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep522.html
+- 制作過程: [project-522/](project-522/)
+
+## 第523回　穴だけ、お届けします
+
+- 完成動画: [Release v0.523.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.523.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep523.html
+- 制作過程: [project-523/](project-523/)
+
+## 第524回　ばねのおもちゃを降りる階段
+
+- 完成動画: [Release v0.524.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.524.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep524.html
+- 制作過程: [project-524/](project-524/)
+
+## 第525回　泡立て器の反動が強すぎる
+
+- 完成動画: [Release v0.525.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.525.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep525.html
+- 制作過程: [project-525/](project-525/)
