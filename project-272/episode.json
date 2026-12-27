@@ -1,0 +1,43 @@
+{
+  "episode": 272,
+  "title": "IMPOSSIBLE → I'M POSSIBLE ｜ ひとつの区切り・通常版",
+  "youtube_title": "IMPOSSIBLE → I'M POSSIBLE｜英単語が動く仕組み「ひとつの区切り」通常版｜リール動画作成研究 272",
+  "youtube_description": "IMPOSSIBLE → I'M POSSIBLE  /  通常版\n不可能という言葉に、隙間を入れます。二文字目の後ろに、余白を作ります。\n\n12秒の英字アニメーションを、発想から仕上げまで紹介します。アルファベットを線と曲線で描き、正面から読める間隔で並べます。最後の6秒で、本編の後半を音と一緒にご覧ください。\n\nOpen a gap in the word IMPOSSIBLE. Add space after the second letter.\nJapanese narration with English captions.\n\n00:00 発想\n00:05 文字の配置\n00:10 二文字の区切り\n00:15 仕上げ\n00:20 本編の後半\n\n文字と背景の描画にはPythonとOpenGLを使用し、音楽と効果音もプログラムで作りました。制作にCodex、解説にIrodori-TTSのAI音声を使用しています。\n\n#文字シリーズ #英単語 #KineticTypography #Shorts",
+  "summary": "不可能という言葉に、隙間を入れます。\n二文字目の後ろに、余白を作ります。",
+  "specs": "1080×1920 / 26秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ",
+  "changes": "アルファベットを線と曲線で描き、正面から読める間隔で並べます。二文字目の後ろに、余白を作ります。",
+  "how": [
+    [
+      "発想",
+      "不可能という言葉に、隙間を入れます。"
+    ],
+    [
+      "字形",
+      "アルファベットを線と曲線で描き、正面から読める間隔で並べます。まず、文字の中心をそろえます。"
+    ],
+    [
+      "動き",
+      "二文字目の後ろに、余白を作ります。"
+    ],
+    [
+      "音",
+      "空気の揺れを、短い旋律と重ねます。"
+    ]
+  ],
+  "timings": [
+    [
+      "本編描画・映像圧縮",
+      "4.75秒"
+    ],
+    [
+      "解説編集・圧縮と本編の音声結合",
+      "7.25秒"
+    ]
+  ],
+  "issues": [
+    "平面での読みやすさを優先して、視点は正面に固定しました。"
+  ],
+  "sources_note": "英字の造形、背景、効果音と曲はこの作品用に制作しました。見出しと字幕にNoto Sans JPを使用。解説の声はIrodori-TTS 男性Bです。",
+  "ai_audio": true,
+  "paid_promotion": false
+}

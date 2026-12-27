@@ -1666,3 +1666,33 @@
 - 完成動画: [Release v0.271.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.271.0)（1080×1920 / 26秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep271.html
 - 制作過程: [project-271/](project-271/)
+
+## 第272回　IMPOSSIBLE → I'M POSSIBLE ｜ ひとつの区切り・通常版
+
+- 完成動画: [Release v0.272.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.272.0)（1080×1920 / 26秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep272.html
+- 制作過程: [project-272/](project-272/)
+
+## 第273回　IMPOSSIBLE → I'M POSSIBLE ｜ ひとつの区切り・3D版
+
+- 完成動画: [Release v0.273.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.273.0)（1080×1920 / 26秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep273.html
+- 制作過程: [project-273/](project-273/)
+
+## 第274回　SILENT → LISTEN ｜ 静けさの先・通常版
+
+- 完成動画: [Release v0.274.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.274.0)（1080×1920 / 26秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep274.html
+- 制作過程: [project-274/](project-274/)
+
+## 第275回　SILENT → LISTEN ｜ 静けさの先・3D版
+
+- 完成動画: [Release v0.275.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.275.0)（1080×1920 / 26秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep275.html
+- 制作過程: [project-275/](project-275/)
+
+## 第276回　EVIL → LIVE ｜ 順序の反転・通常版
+
+- 完成動画: [Release v0.276.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.276.0)（1080×1920 / 26秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep276.html
+- 制作過程: [project-276/](project-276/)
