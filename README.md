@@ -2861,3 +2861,33 @@
 - 完成動画: [Release v0.470.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.470.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep470.html
 - 制作過程: [project-470/](project-470/)
+
+## 第471回　あなたの地域のおにぎり
+
+- 完成動画: [Release v0.471.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.471.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep471.html
+- 制作過程: [project-471/](project-471/)
+
+## 第472回　街で見つけた、顔に見えるもの
+
+- 完成動画: [Release v0.472.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.472.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep472.html
+- 制作過程: [project-472/](project-472/)
+
+## 第473回　電柱ファッションチェック
+
+- 完成動画: [Release v0.473.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.473.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep473.html
+- 制作過程: [project-473/](project-473/)
+
+## 第474回　近所を映画のポスターにする
+
+- 完成動画: [Release v0.474.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.474.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep474.html
+- 制作過程: [project-474/](project-474/)
+
+## 第475回　街角のラスボス選手権
+
+- 完成動画: [Release v0.475.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.475.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep475.html
+- 制作過程: [project-475/](project-475/)
