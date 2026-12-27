@@ -2951,3 +2951,33 @@
 - 完成動画: [Release v0.485.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.485.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep485.html
 - 制作過程: [project-485/](project-485/)
+
+## 第486回　突然100万円を手に入れたら
+
+- 完成動画: [Release v0.486.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.486.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep486.html
+- 制作過程: [project-486/](project-486/)
+
+## 第487回　RPGで最初に何をする？
+
+- 完成動画: [Release v0.487.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.487.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep487.html
+- 制作過程: [project-487/](project-487/)
+
+## 第488回　グループチャットの16タイプ
+
+- 完成動画: [Release v0.488.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.488.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep488.html
+- 制作過程: [project-488/](project-488/)
+
+## 第489回　あなたの取扱説明書
+
+- 完成動画: [Release v0.489.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.489.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep489.html
+- 制作過程: [project-489/](project-489/)
+
+## 第490回　一生無料になるならどっち？
+
+- 完成動画: [Release v0.490.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.490.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep490.html
+- 制作過程: [project-490/](project-490/)
