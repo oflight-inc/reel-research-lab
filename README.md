@@ -2326,3 +2326,33 @@
 - 完成動画: [Release v0.381.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.381.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep381.html
 - 制作過程: [project-381/](project-381/)
+
+## 第382回　忘れ物を届けに来た駅
+
+- 完成動画: [Release v0.382.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.382.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep382.html
+- 制作過程: [project-382/](project-382/)
+
+## 第383回　卵割り機が止まった日
+
+- 完成動画: [Release v0.383.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.383.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep383.html
+- 制作過程: [project-383/](project-383/)
+
+## 第384回　最後のジグソーパズル
+
+- 完成動画: [Release v0.384.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.384.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep384.html
+- 制作過程: [project-384/](project-384/)
+
+## 第385回　片方だけの靴下の国
+
+- 完成動画: [Release v0.385.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.385.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep385.html
+- 制作過程: [project-385/](project-385/)
+
+## 第386回　ぬいぐるみの修理工場
+
+- 完成動画: [Release v0.386.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.386.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep386.html
+- 制作過程: [project-386/](project-386/)
