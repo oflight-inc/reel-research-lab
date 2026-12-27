@@ -127,6 +127,7 @@
 ## 第15回　理想のデスクツアー「After Hours」
 
 - 完成動画: [Release v0.15.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.15.0)（1080×1920 / 58.0秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 28.32 MB）
+- YouTube Shorts: https://youtube.com/shorts/3gOZXlYB_vc
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep15.html
 - 制作過程: [project-15/](project-15/)
 
