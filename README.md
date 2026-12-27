@@ -2146,3 +2146,33 @@
 - 完成動画: [Release v0.351.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.351.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep351.html
 - 制作過程: [project-351/](project-351/)
+
+## 第352回　昨日を消せる消しゴム
+
+- 完成動画: [Release v0.352.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.352.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep352.html
+- 制作過程: [project-352/](project-352/)
+
+## 第353回　静寂の缶詰
+
+- 完成動画: [Release v0.353.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.353.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep353.html
+- 制作過程: [project-353/](project-353/)
+
+## 第354回　重力キャンディ
+
+- 完成動画: [Release v0.354.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.354.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep354.html
+- 制作過程: [project-354/](project-354/)
+
+## 第355回　四季を選べるリモコン
+
+- 完成動画: [Release v0.355.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.355.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep355.html
+- 制作過程: [project-355/](project-355/)
+
+## 第356回　宇宙味の炭酸飲料
+
+- 完成動画: [Release v0.356.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.356.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep356.html
+- 制作過程: [project-356/](project-356/)
