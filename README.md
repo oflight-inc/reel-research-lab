@@ -2296,3 +2296,33 @@
 - 完成動画: [Release v0.376.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.376.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep376.html
 - 制作過程: [project-376/](project-376/)
+
+## 第377回　液体金属のチェス
+
+- 完成動画: [Release v0.377.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.377.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep377.html
+- 制作過程: [project-377/](project-377/)
+
+## 第378回　雷を瓶に閉じ込める
+
+- 完成動画: [Release v0.378.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.378.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep378.html
+- 制作過程: [project-378/](project-378/)
+
+## 第379回　砂漠を泳ぐ巨大なクジラ
+
+- 完成動画: [Release v0.379.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.379.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep379.html
+- 制作過程: [project-379/](project-379/)
+
+## 第380回　世界一柔らかいビルの解体
+
+- 完成動画: [Release v0.380.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.380.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep380.html
+- 制作過程: [project-380/](project-380/)
+
+## 第381回　水中で打ち上げ花火
+
+- 完成動画: [Release v0.381.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.381.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep381.html
+- 制作過程: [project-381/](project-381/)
