@@ -1,0 +1,43 @@
+{
+  "episode": 287,
+  "title": "STRESSED → DESSERTS ｜ 甘い逆転・3D版",
+  "youtube_title": "STRESSED → DESSERTS｜英単語が動く仕組み「甘い逆転」3D版｜リール動画作成研究 287",
+  "youtube_description": "STRESSED → DESSERTS  /  3D版\n逆から読むと、甘いものが出てきます。お皿に、ケーキを重ねていきます。\n\n12秒の英字アニメーションを、発想から仕上げまで紹介します。文字の輪郭に厚みを付け、斜めに回り込む視点から光と奥行きを見せます。最後の6秒で、本編の後半を音と一緒にご覧ください。\n\nRead it backwards for a sweet surprise. Stack layers of cake on a plate.\nJapanese narration with English captions.\n\n00:00 発想\n00:05 奥行きと光\n00:10 ケーキの層\n00:15 仕上げ\n00:20 本編の後半\n\n文字と背景の描画にはPythonとOpenGLを使用し、音楽と効果音もプログラムで作りました。制作にCodex、解説にIrodori-TTSのAI音声を使用しています。\n\n#文字シリーズ #英単語 #KineticTypography #Shorts",
+  "summary": "逆から読むと、甘いものが出てきます。\nお皿に、ケーキを重ねていきます。",
+  "specs": "1080×1920 / 26秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ",
+  "changes": "文字の輪郭に厚みを付け、斜めに回り込む視点から光と奥行きを見せます。お皿に、ケーキを重ねていきます。",
+  "how": [
+    [
+      "発想",
+      "逆から読むと、甘いものが出てきます。"
+    ],
+    [
+      "字形",
+      "文字の輪郭に厚みを付け、斜めに回り込む視点から光と奥行きを見せます。文字を立体にして、少し傾けます。"
+    ],
+    [
+      "動き",
+      "お皿に、ケーキを重ねていきます。"
+    ],
+    [
+      "音",
+      "空気の揺れを、短い旋律と重ねます。"
+    ]
+  ],
+  "timings": [
+    [
+      "本編描画・映像圧縮",
+      "3.39秒"
+    ],
+    [
+      "解説編集・圧縮と本編の音声結合",
+      "10.61秒"
+    ]
+  ],
+  "issues": [
+    "立体形状は動きの途中を切り出したものです。背景と影は専用の描画処理で加えています。"
+  ],
+  "sources_note": "英字の造形、背景、効果音と曲はこの作品用に制作しました。見出しと字幕にNoto Sans JPを使用。解説の声はIrodori-TTS 男性Bです。",
+  "ai_audio": true,
+  "paid_promotion": false
+}

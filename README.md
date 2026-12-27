@@ -1756,3 +1756,33 @@
 - 完成動画: [Release v0.286.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.286.0)（1080×1920 / 26秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep286.html
 - 制作過程: [project-286/](project-286/)
+
+## 第287回　STRESSED → DESSERTS ｜ 甘い逆転・3D版
+
+- 完成動画: [Release v0.287.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.287.0)（1080×1920 / 26秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep287.html
+- 制作過程: [project-287/](project-287/)
+
+## 第288回　GLASS ｜ 割れる光・通常版
+
+- 完成動画: [Release v0.288.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.288.0)（1080×1920 / 26秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep288.html
+- 制作過程: [project-288/](project-288/)
+
+## 第289回　GLASS ｜ 割れる光・3D版
+
+- 完成動画: [Release v0.289.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.289.0)（1080×1920 / 26秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep289.html
+- 制作過程: [project-289/](project-289/)
+
+## 第290回　METAL ｜ 流し込み・通常版
+
+- 完成動画: [Release v0.290.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.290.0)（1080×1920 / 26秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep290.html
+- 制作過程: [project-290/](project-290/)
+
+## 第291回　METAL ｜ 流し込み・3D版
+
+- 完成動画: [Release v0.291.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.291.0)（1080×1920 / 26秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep291.html
+- 制作過程: [project-291/](project-291/)
