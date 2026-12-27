@@ -2356,3 +2356,33 @@
 - 完成動画: [Release v0.386.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.386.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep386.html
 - 制作過程: [project-386/](project-386/)
+
+## 第387回　ヤドカリの引っ越しリレー
+
+- 完成動画: [Release v0.387.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.387.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep387.html
+- 制作過程: [project-387/](project-387/)
+
+## 第388回　カメレオンの迷彩が逆になった
+
+- 完成動画: [Release v0.388.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.388.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep388.html
+- 制作過程: [project-388/](project-388/)
+
+## 第389回　立体迷路の脱出方法
+
+- 完成動画: [Release v0.389.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.389.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep389.html
+- 制作過程: [project-389/](project-389/)
+
+## 第390回　存在しない立体の工場
+
+- 完成動画: [Release v0.390.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.390.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep390.html
+- 制作過程: [project-390/](project-390/)
+
+## 第391回　全部つながっている水道
+
+- 完成動画: [Release v0.391.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.391.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep391.html
+- 制作過程: [project-391/](project-391/)
