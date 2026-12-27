@@ -3221,3 +3221,33 @@
 - 完成動画: [Release v0.530.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.530.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep530.html
 - 制作過程: [project-530/](project-530/)
+
+## 第531回　ハリネズミの風船屋さん
+
+- 完成動画: [Release v0.531.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.531.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep531.html
+- 制作過程: [project-531/](project-531/)
+
+## 第532回　旅先から、自宅へ送った絵はがき
+
+- 完成動画: [Release v0.532.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.532.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep532.html
+- 制作過程: [project-532/](project-532/)
+
+## 第533回　ホタルの映画館、泣くと光る
+
+- 完成動画: [Release v0.533.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.533.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep533.html
+- 制作過程: [project-533/](project-533/)
+
+## 第534回　かんなをかけると、木目の魚が泳ぐ
+
+- 完成動画: [Release v0.534.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.534.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep534.html
+- 制作過程: [project-534/](project-534/)
+
+## 第535回　切子のグラスに何匹いる？
+
+- 完成動画: [Release v0.535.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.535.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep535.html
+- 制作過程: [project-535/](project-535/)
