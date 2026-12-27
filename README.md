@@ -2981,3 +2981,33 @@
 - 完成動画: [Release v0.490.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.490.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep490.html
 - 制作過程: [project-490/](project-490/)
+
+## 第491回　３つの能力から１つだけ選べ
+
+- 完成動画: [Release v0.491.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.491.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep491.html
+- 制作過程: [project-491/](project-491/)
+
+## 第492回　１秒以内にドアを選べ
+
+- 完成動画: [Release v0.492.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.492.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep492.html
+- 制作過程: [project-492/](project-492/)
+
+## 第493回　予算10ポイントで最強の部屋
+
+- 完成動画: [Release v0.493.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.493.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep493.html
+- 制作過程: [project-493/](project-493/)
+
+## 第494回　人類最後の食事を決めよう
+
+- 完成動画: [Release v0.494.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.494.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep494.html
+- 制作過程: [project-494/](project-494/)
+
+## 第495回　どの世界で暮らしたい？
+
+- 完成動画: [Release v0.495.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.495.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep495.html
+- 制作過程: [project-495/](project-495/)
