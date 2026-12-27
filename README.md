@@ -1093,61 +1093,61 @@
 
 ## 第176回　バックアップ、あります
 
-- 完成動画: [Release v0.176.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.176.0)（1080×1920 / 15.3秒 / 30 fps / H.264 + AAC / 48 kHz モノラル / 2.86 MB）
+- 完成動画: [Release v0.176.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.176.0)（1080×1920 / 85.57秒 / 30 fps / H.264 + AAC / 48 kHz モノラル / 29.64 MB）
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep176.html
 - 制作過程: [project-176/](project-176/)
 
 ## 第177回　毎週金曜、だれかが直す数字
 
-- 完成動画: [Release v0.177.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.177.0)（1080×1920 / 15.967秒 / 30 fps / H.264 + AAC / 48 kHz モノラル / 3.47 MB）
+- 完成動画: [Release v0.177.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.177.0)（1080×1920 / 82.933秒 / 30 fps / H.264 + AAC / 48 kHz モノラル / 25.52 MB）
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep177.html
 - 制作過程: [project-177/](project-177/)
 
 ## 第178回　退職した人が、今朝ログインした
 
-- 完成動画: [Release v0.178.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.178.0)（1080×1920 / 16.6秒 / 30 fps / H.264 + AAC / 48 kHz モノラル / 3.56 MB）
+- 完成動画: [Release v0.178.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.178.0)（1080×1920 / 87.133秒 / 30 fps / H.264 + AAC / 48 kHz モノラル / 28.39 MB）
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep178.html
 - 制作過程: [project-178/](project-178/)
 
 ## 第179回　社長が2人いる
 
-- 完成動画: [Release v0.179.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.179.0)（1080×1920 / 17.667秒 / 30 fps / H.264 + AAC / 48 kHz モノラル / 3.79 MB）
+- 完成動画: [Release v0.179.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.179.0)（1080×1920 / 86.367秒 / 30 fps / H.264 + AAC / 48 kHz モノラル / 24.79 MB）
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep179.html
 - 制作過程: [project-179/](project-179/)
 
 ## 第180回　AIは「できます」と書いた
 
-- 完成動画: [Release v0.180.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.180.0)（1080×1920 / 16.4秒 / 30 fps / H.264 + AAC / 48 kHz モノラル / 3.61 MB）
+- 完成動画: [Release v0.180.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.180.0)（1080×1920 / 85.633秒 / 30 fps / H.264 + AAC / 48 kHz モノラル / 24.94 MB）
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep180.html
 - 制作過程: [project-180/](project-180/)
 
 ## 第181回　店より先に、画面が知っていた
 
-- 完成動画: [Release v0.181.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.181.0)（1080×1920 / 15.867秒 / 30 fps / H.264 + AAC / 48 kHz モノラル / 3.32 MB）
+- 完成動画: [Release v0.181.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.181.0)（1080×1920 / 82.067秒 / 30 fps / H.264 + AAC / 48 kHz モノラル / 23.50 MB）
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep181.html
 - 制作過程: [project-181/](project-181/)
 
 ## 第182回　1文字だけ、直してください
 
-- 完成動画: [Release v0.182.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.182.0)（1080×1920 / 16.767秒 / 30 fps / H.264 + AAC / 48 kHz モノラル / 3.63 MB）
+- 完成動画: [Release v0.182.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.182.0)（1080×1920 / 84.167秒 / 30 fps / H.264 + AAC / 48 kHz モノラル / 22.99 MB）
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep182.html
 - 制作過程: [project-182/](project-182/)
 
 ## 第183回　三年前の私から、伝言です
 
-- 完成動画: [Release v0.183.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.183.0)（1080×1920 / 15.8秒 / 30 fps / H.264 + AAC / 48 kHz モノラル / 3.84 MB）
+- 完成動画: [Release v0.183.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.183.0)（1080×1920 / 87.0秒 / 30 fps / H.264 + AAC / 48 kHz モノラル / 25.65 MB）
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep183.html
 - 制作過程: [project-183/](project-183/)
 
 ## 第184回　この会議室、予約されています
 
-- 完成動画: [Release v0.184.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.184.0)（1080×1920 / 16.8秒 / 30 fps / H.264 + AAC / 48 kHz モノラル / 6.68 MB）
+- 完成動画: [Release v0.184.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.184.0)（1080×1920 / 83.067秒 / 30 fps / H.264 + AAC / 48 kHz モノラル / 27.73 MB）
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep184.html
 - 制作過程: [project-184/](project-184/)
 
 ## 第185回　いちばん新しい人が、いちばん知っている
 
-- 完成動画: [Release v0.185.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.185.0)（1080×1920 / 16.7秒 / 30 fps / H.264 + AAC / 48 kHz モノラル / 3.80 MB）
+- 完成動画: [Release v0.185.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.185.0)（1080×1920 / 85.167秒 / 30 fps / H.264 + AAC / 48 kHz モノラル / 25.00 MB）
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep185.html
 - 制作過程: [project-185/](project-185/)
 
@@ -1270,3 +1270,15 @@
 - 完成動画: [Release v0.205.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.205.0)（1080×1920 / 16秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 6.81 MB）
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep205.html
 - 制作過程: [project-205/](project-205/)
+
+## 第206回　木 ｜ 墨に咲く
+
+- 完成動画: [Release v0.206.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.206.0)（1080×1920 / 51秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep206.html
+- 制作過程: [project-206/](project-206/)
+
+## 第207回　木 ｜ 漆に咲く
+
+- 完成動画: [Release v0.207.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.207.0)（1080×1920 / 56秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep207.html
+- 制作過程: [project-207/](project-207/)

@@ -1,27 +1,19 @@
-# P152　いちばん新しい人が、いちばん知っている
+# 第185回　いちばん新しい人が、いちばん知っている
 
-| 動画 | 仕様 | AI音声 | 有料プロモーション |
+| 種類 | 仕様 | AI音声 | 有料プロモーション |
 |---|---|---|---|
-| 本編 | 1080×1920 / 48秒 / 30 fps / H.264 + AAC / 48 kHz モノラル / 20.31 MB | あり・役別の合成音声 | なし |
-| 解説 | 1080×1920 / 16.7秒 / 30 fps / H.264 + AAC / 48 kHz モノラル / 3.80 MB | あり・男性B | なし |
+| [本編](../video.mp4) | 1080×1920 / 48.0秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 25.27 MB | あり。Qwen3-TTS | なし |
+| [解説](making.mp4) | 1080×1920 / 85.167秒 / 30 fps / H.264 + AAC / 48 kHz モノラル / 25.00 MB | あり。Irodori-TTS 男性Bと新旧の台詞 | なし |
 
-オリジナルの架空の物語です。人物と背景の原画にOpenAIの画像生成、表情にMediaPipeとLivePortrait、声にIrodori-TTSを使用しました。効果音は独自に合成しました。 実写風の2.5D表現です。会話の字幕を外した no_subtitles.mp4 にも物語の小道具の文字、結びの言葉、AIとフィクションの表示は残ります。字幕を編集する際は dialogue.srt を使います。
+[台詞字幕なし](no_subtitles.mp4)　[台詞字幕](dialogue.srt)　[解説字幕](making.srt)　[検査記録](verification.json)
 
-## 収録したもの
+架空の物語です。人物と背景はOpenAIの画像生成による原画で、表情はMediaPipeとLivePortraitを用いた既存素材を再調整しました。新版の台詞はQwen3-TTS CustomVoice、旧版の台詞と日本語解説はIrodori-TTSによる合成音声です。発音のタイミングはJuliusで推定し、効果音は自作しました。
 
-- source/assets 内の storyboard.json は台本と時刻、boards は絵コンテ、cast は人物設定、scenes は原画、keys は表紙の元フレームです。他の話から手や背景を共用した場合は参照先の画像も含めました。
-- marks と poses は顔の座標と口形・まぶたの変化、animation はフレーム別の制御値と字幕の配置です。発話の強弱と読みから口を動かし、手首と指先をずらして小道具に合わせました。
-- voices は役別に合成した台詞を並べた音声、audio/stems は音声と効果音の別トラックです。ミックスは audio にあります。timing.json には台詞と採用テイクを記録しました。
-- making.json は解説の切り出し位置、表示と読み原稿、narration は日本語ナレーションの3素材です。Irodori-TTS 男性Bで、話者take89、20ステップ、weight 3.0、style 4.2を使用しました。
+## 編集の手がかり
 
-## 再現
-
-Windows、Python 3.13、NumPy、Pillow、SciPy、OpenCV、FFmpegおよびNoto Sans JPの環境で、project/source を作業場所にします。AIのモデル本体やフォントは同梱していません。収録した音声と顔のデータを使えば再合成できます。
-
-1. 本編は python render.py 152 で再出力します。出力は build 内です。画面設計は540×960、せりふ字幕は拡大後の1080×1920に重ねました。
-2. 解説は python make.py build-making.mp4 で再出力します。元の no_subtitles.mp4、各話の効果音と台詞を収録した素材を使います。
-3. verification.json は納品した本編と解説のハッシュ、尺、コーデック、ピークを記録しています。各話の表紙は動画の先頭3カットから選んだ絵に題名を合成しています。
-
-## 素材と条件
-
-本編と解説に楽曲は使っていません。実在の役者の撮影や声の複製は行っていません。文字はNoto Sans JPと表紙番号のArialです。制作に使ったサービスやライブラリの参照先は [OpenAI](https://openai.com/ja-JP/policies/terms-of-use/)、[LivePortrait](https://github.com/KlingAIResearch/LivePortrait/blob/main/LICENSE)、[MediaPipe](https://developers.google.com/edge/mediapipe/solutions/vision/face_landmarker)、[Irodori-TTS](https://huggingface.co/Aratako/Irodori-TTS-500M-v3)、[ONNX版](https://huggingface.co/noguchis/irodori-tts-onnx) です。
+- 新人の小林は、先輩の手順に、そっと口を挟みます。　大野が、紙と、自分の手を見比べます。目線のあとから、あごを引きます。　ふたが浮いたところで、押さえていた指の力が、ふっと抜けます。
+- 解説の声はIrodori-TTS 男性B。話者take89、20ステップ、weight 3.0、style 4.2。旧版解説の小道具を扱った3節も再使用しています。
+- 口の開きは音声から推定した制御値です。発音データは source/phones.json、採用した台詞と編集位置は source/dialogue.json、動きは source/motion.json に収録しています。顔が見える話者のあるカットで発音に合わせ、声だけが流れるカットでは聞き手の発話制御を止めました。
+- source/mix.wav は本編の音声、dialogue.wav は台詞、effects.wav は元の効果音、narrated.wav は解説のミックスです。小道具の印字と作品内の表示は台詞字幕なし版にも残しています。
+- source 内は採用素材と実行時のコード控えです。再現時には制作元 129-short-drama/14-nine から main.py 185、score.py 185、compare.py redo 185 の順に実行します。元の 05-final と旧版 rejected/ep185、専用のPython環境、ローカルの作業用素材を参照します。モデルの重みは含めていません。
+- 記録した時間は各出力処理の実測です。音声生成、試作、視聴、検査の時間は別です。

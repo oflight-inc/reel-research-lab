@@ -1,34 +1,197 @@
-[
-  {
-    "file": "video.mp4",
-    "bytes": 20198825,
-    "seconds": 47.0,
-    "frames": 1410,
-    "codec": [
-      "h264",
-      "aac"
+{
+  "episode": 181,
+  "edit": "14-nine",
+  "files": [
+    {
+      "file": "video.mp4",
+      "bytes": 24965463,
+      "sha256": "939d74d6b42365e25a6619bf6c4cd394e0264bc54a66761ed548bc9b4d3bb5f6",
+      "pcm": "fcbf6dc1ddc43e9b58cc3025d66224cae27c927ff9b6958601a8cf9cfc56c7af",
+      "fps": 30,
+      "frames": 1410,
+      "seconds": 47.0,
+      "channels": 2,
+      "peak_dbfs": -2.2,
+      "resolution": [
+        1080,
+        1920
+      ],
+      "audio_rate": 48000,
+      "codec": "H.264 + AAC",
+      "last_3_seconds_peak": 0.0
+    },
+    {
+      "file": "project/no_subtitles.mp4",
+      "bytes": 25122942,
+      "sha256": "2125ebb89cd6102d4e4f86e009a72c1ff8eed16a7d6b8cd68ab54a498cfaa70e",
+      "pcm": "fcbf6dc1ddc43e9b58cc3025d66224cae27c927ff9b6958601a8cf9cfc56c7af",
+      "fps": 30,
+      "frames": 1410,
+      "seconds": 47.0,
+      "channels": 2,
+      "peak_dbfs": -2.2,
+      "resolution": [
+        1080,
+        1920
+      ],
+      "audio_rate": 48000,
+      "codec": "H.264 + AAC",
+      "last_3_seconds_peak": 0.0
+    },
+    {
+      "file": "project/making.mp4",
+      "bytes": 23496721,
+      "sha256": "5963d200534eb72a0d8a311131edc130cf63c417a9d8cf3b11f7bce21d7380f8",
+      "pcm": "1f39a810c5af1b9fb84a1a0c4a2a688b9ff9867da398b5279438e74020c4e4f2",
+      "fps": 30,
+      "frames": 2462,
+      "seconds": 82.067,
+      "channels": 1,
+      "peak_dbfs": -1.5,
+      "resolution": [
+        1080,
+        1920
+      ],
+      "audio_rate": 48000,
+      "codec": "H.264 + AAC"
+    }
+  ],
+  "duplicated_main_audio_confirmed": true,
+  "subtitles": 8,
+  "visible_speaking": 7,
+  "phonemes_including_pauses": 128,
+  "controls": [
+    {
+      "line": "181-1",
+      "actor": 0,
+      "peak": 0.96079,
+      "blink": 0.9791,
+      "vertical_offset": 5.88,
+      "sway": 5.46
+    },
+    {
+      "line": "181-2",
+      "actor": 0,
+      "peak": 0.82306,
+      "blink": 0.99906,
+      "vertical_offset": 5.87,
+      "sway": 2.73
+    },
+    {
+      "line": "181-3",
+      "actor": 0,
+      "peak": 0.965,
+      "blink": 0.99475,
+      "vertical_offset": 5.85,
+      "sway": 5.46
+    },
+    {
+      "line": "181-4",
+      "actor": 0,
+      "peak": 0.965,
+      "blink": 0.99913,
+      "vertical_offset": 5.87,
+      "sway": 2.73
+    },
+    {
+      "line": "181-5",
+      "actor": 0,
+      "peak": 0.965,
+      "blink": 0.99916,
+      "vertical_offset": 5.86,
+      "sway": 5.46
+    },
+    {
+      "line": "181-7",
+      "actor": 0,
+      "peak": 0.965,
+      "blink": 0.99922,
+      "vertical_offset": 5.87,
+      "sway": 5.46
+    },
+    {
+      "line": "181-8",
+      "actor": 0,
+      "peak": 0.94975,
+      "blink": 0.98341,
+      "vertical_offset": 5.88,
+      "sway": 5.46
+    }
+  ],
+  "closures": [
+    [
+      "181-1",
+      "m",
+      46,
+      0.0
     ],
-    "specs": "1080×1920 / 47秒 / 30 fps / H.264 + AAC / 48 kHz モノラル / 20.20 MB",
-    "sha256": "ff0627d4dfbd416d6d2f0c362f92c48c8977fa9acb4ff3b5514ddc872a791635",
-    "sample_peak_dbfs": -1.899,
-    "voice": "Irodori-TTS take404, take6",
-    "ai_voice": true,
-    "spoken_parts": 8
+    [
+      "181-2",
+      "m",
+      180,
+      0.0
+    ],
+    [
+      "181-3",
+      "m",
+      360,
+      0.0
+    ],
+    [
+      "181-3",
+      "m",
+      377,
+      0.0
+    ],
+    [
+      "181-4",
+      "m",
+      540,
+      0.0
+    ],
+    [
+      "181-7",
+      "m",
+      1055,
+      0.0
+    ],
+    [
+      "181-8",
+      "m",
+      1191,
+      0.0
+    ],
+    [
+      "181-8",
+      "m",
+      1227,
+      0.0
+    ]
+  ],
+  "non_speaking_rig": [
+    [
+      "1486",
+      0,
+      0.0
+    ]
+  ],
+  "method": "口の開きは0から1の制御値。閉鎖はJuliusで推定した子音中央に最も近い表示フレーム。実写の計測値や品質評点ではありません。",
+  "clean_decode_frames": 1410,
+  "making_pair": "え、まだあるよ",
+  "making_phoneme_sample": {
+    "close": 46,
+    "opened": 52,
+    "con": "m",
+    "vow": "a",
+    "delta": 0.641,
+    "phrase": "え、まだあるよ",
+    "line": 1
   },
-  {
-    "file": "project/making.mp4",
-    "bytes": 3323286,
-    "seconds": 15.867,
-    "frames": 476,
-    "codec": [
-      "h264",
-      "aac"
-    ],
-    "specs": "1080×1920 / 15.867秒 / 30 fps / H.264 + AAC / 48 kHz モノラル / 3.32 MB",
-    "sha256": "ef6716c4db0085fef8860fefe76d50568d77583e81729595b736b8150d53f878",
-    "sample_peak_dbfs": -2.684,
-    "voice": "Irodori-TTS take89",
-    "ai_voice": true,
-    "spoken_parts": 3
-  }
-]
+  "old_version": "rejected/ep181",
+  "old_video_sha256": "ff0627d4dfbd416d6d2f0c362f92c48c8977fa9acb4ff3b5514ddc872a791635",
+  "old_making_sha256": "ef6716c4db0085fef8860fefe76d50568d77583e81729595b736b8150d53f878",
+  "audio": "台詞の聴き比べは旧版、新版の順。2区間の日本語ナレーションはオフ。最後の本編抜粋も解説音声なし。",
+  "details": "本編と台詞字幕なし版の復号済み音声を照合。字幕なし版は全フレームを復号。本編と解説のデコードは別紙の検査ログに記録。",
+  "full_decode": "ok",
+  "episode_check": "passed"
+}

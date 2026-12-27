@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 207｜木 ｜ 漆に咲く</title>
+<meta name="description" content="墨で書いた「木」と同じ線を、黒い漆のように盛り上げました。
+枝に沿ってカメラを傾けると、桜の花と白い地の間に、小さな影が生まれます。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第207回　木 ｜ 漆に咲く</h1>
+  <p class="sub">墨で書いた「木」と同じ線を、黒い漆のように盛り上げました。
+枝に沿ってカメラを傾けると、桜の花と白い地の間に、小さな影が生まれます。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover207.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.207.0/video-ep207.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">1080×1920 / 56秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.207.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep206.html">第206回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>前回の筆跡と開花のタイミングを引き継ぎ、筆圧を黒漆の厚みに置き換えました。花の縁とおしべまで立体にして、金の枝にカメラを寄せました。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>共通の下絵</td><td>通常版の筆先の座標と半径を読み込み、Blenderで四画を別々のカーブにします。</td></tr>
+    <tr><td>漆の丸み</td><td>線の先に小さな球を添え、斜めから見ても筆の運びが分かるようにします。</td></tr>
+    <tr><td>照明</td><td>黒い面に細長い明かりを映し、線の丸みに沿って光が移るようにしました。</td></tr>
+    <tr><td>枝と桜</td><td>金色の枝を先へ行くほど細くし、中央をくぼませた花びらを五枚ずつ並べます。</td></tr>
+    <tr><td>カメラ</td><td>右払いから金の枝へ寄り、桜と影を斜めから捉えます。最後に正面へ戻り、一文字の形を見せます。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-207">リポジトリの project-207 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>Blenderの連番描画（360枚）</td><td>720.76秒</td></tr>
+    <tr><td>音楽・効果音の合成とミックス</td><td>6.37秒</td></tr>
+    <tr><td>本編の映像書き出し</td><td>6.28秒</td></tr>
+    <tr><td>解説の映像書き出し</td><td>45.90秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep207-026_0.87s.jpg" alt="第207回の検証フレーム"><figcaption>ep207-026_0.87s</figcaption></figure>
+    <figure><img src="assets/ep207-115_3.83s.jpg" alt="第207回の検証フレーム"><figcaption>ep207-115_3.83s</figcaption></figure>
+    <figure><img src="assets/ep207-169_5.63s.jpg" alt="第207回の検証フレーム"><figcaption>ep207-169_5.63s</figcaption></figure>
+    <figure><img src="assets/ep207-252_8.40s.jpg" alt="第207回の検証フレーム"><figcaption>ep207-252_8.40s</figcaption></figure>
+    <figure><img src="assets/ep207-324_10.80s.jpg" alt="第207回の検証フレーム"><figcaption>ep207-324_10.80s</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>花びらの落下は風を想定して軌道を設計しました。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    文字と風景、桜、音楽、効果音はシリーズ用に制作。書体はNoto Serif JPとNoto Sans JP。解説の日本語音声はIrodori-TTS 男性B。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>

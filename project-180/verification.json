@@ -1,34 +1,135 @@
-[
-  {
-    "file": "video.mp4",
-    "bytes": 20564298,
-    "seconds": 48.0,
-    "frames": 1440,
-    "codec": [
-      "h264",
-      "aac"
+{
+  "episode": 180,
+  "edit": "14-nine",
+  "files": [
+    {
+      "file": "video.mp4",
+      "bytes": 25825333,
+      "sha256": "6c7a2eb7620719cd0b03b90635ba19cd671415c252c590ef90ee5c49dba24012",
+      "pcm": "e66a4e00b517112efc96104a69ea2a534240fbd7aba2659f17a224a3489e4f0d",
+      "fps": 30,
+      "frames": 1440,
+      "seconds": 48.0,
+      "channels": 2,
+      "peak_dbfs": -2.05,
+      "resolution": [
+        1080,
+        1920
+      ],
+      "audio_rate": 48000,
+      "codec": "H.264 + AAC",
+      "last_3_seconds_peak": 0.0
+    },
+    {
+      "file": "project/no_subtitles.mp4",
+      "bytes": 26068231,
+      "sha256": "89bc42f4fe443a11372758fd521337c111d1528390cc2ab53fddfd22e07adbb2",
+      "pcm": "e66a4e00b517112efc96104a69ea2a534240fbd7aba2659f17a224a3489e4f0d",
+      "fps": 30,
+      "frames": 1440,
+      "seconds": 48.0,
+      "channels": 2,
+      "peak_dbfs": -2.05,
+      "resolution": [
+        1080,
+        1920
+      ],
+      "audio_rate": 48000,
+      "codec": "H.264 + AAC",
+      "last_3_seconds_peak": 0.0
+    },
+    {
+      "file": "project/making.mp4",
+      "bytes": 24937882,
+      "sha256": "f0432844ad6cebe5b89ee00f5bd5819570f80aae7aa0932dd0fb3708b8ecb8dc",
+      "pcm": "3f0ab6d11a212ebc9e36760d9076be85f11c13f636309e823f3f17311c8fe079",
+      "fps": 30,
+      "frames": 2569,
+      "seconds": 85.633,
+      "channels": 1,
+      "peak_dbfs": -1.5,
+      "resolution": [
+        1080,
+        1920
+      ],
+      "audio_rate": 48000,
+      "codec": "H.264 + AAC"
+    }
+  ],
+  "duplicated_main_audio_confirmed": true,
+  "subtitles": 8,
+  "visible_speaking": 3,
+  "phonemes_including_pauses": 36,
+  "controls": [
+    {
+      "line": "180-3",
+      "actor": 0,
+      "peak": 0.96312,
+      "blink": 0.99916,
+      "vertical_offset": 5.88,
+      "sway": 4.55
+    },
+    {
+      "line": "180-4",
+      "actor": 1,
+      "peak": 0.965,
+      "blink": 0.99998,
+      "vertical_offset": 5.88,
+      "sway": 4.55
+    },
+    {
+      "line": "180-7",
+      "actor": 0,
+      "peak": 0.965,
+      "blink": 0.98649,
+      "vertical_offset": 5.85,
+      "sway": 2.73
+    }
+  ],
+  "closures": [
+    [
+      "180-3",
+      "b",
+      305,
+      0.0
     ],
-    "specs": "1080×1920 / 48秒 / 30 fps / H.264 + AAC / 48 kHz モノラル / 20.56 MB",
-    "sha256": "d29d56f59586702a3f401b5db7e264fc9540e7879232963505cbeffddf7c8d9c",
-    "sample_peak_dbfs": -2.019,
-    "voice": "Irodori-TTS take404, take89",
-    "ai_voice": true,
-    "spoken_parts": 8
+    [
+      "180-4",
+      "m",
+      393,
+      0.0
+    ],
+    [
+      "180-7",
+      "m",
+      911,
+      0.0
+    ]
+  ],
+  "non_speaking_rig": [
+    [
+      "1478",
+      0,
+      0.0
+    ]
+  ],
+  "method": "口の開きは0から1の制御値。閉鎖はJuliusで推定した子音中央に最も近い表示フレーム。実写の計測値や品質評点ではありません。",
+  "clean_decode_frames": 1440,
+  "making_pair": "全部って、何を？",
+  "making_phoneme_sample": {
+    "close": 393,
+    "opened": 396,
+    "con": "m",
+    "vow": "a",
+    "delta": 0.898,
+    "phrase": "分かりません",
+    "line": 4
   },
-  {
-    "file": "project/making.mp4",
-    "bytes": 3613071,
-    "seconds": 16.4,
-    "frames": 492,
-    "codec": [
-      "h264",
-      "aac"
-    ],
-    "specs": "1080×1920 / 16.4秒 / 30 fps / H.264 + AAC / 48 kHz モノラル / 3.61 MB",
-    "sha256": "41c65ac1132fe8eea0262b855c4bf297e3031fe21f322d946bdad58186d891ed",
-    "sample_peak_dbfs": -2.377,
-    "voice": "Irodori-TTS take89",
-    "ai_voice": true,
-    "spoken_parts": 3
-  }
-]
+  "old_version": "rejected/ep180",
+  "old_video_sha256": "d29d56f59586702a3f401b5db7e264fc9540e7879232963505cbeffddf7c8d9c",
+  "old_making_sha256": "41c65ac1132fe8eea0262b855c4bf297e3031fe21f322d946bdad58186d891ed",
+  "audio": "台詞の聴き比べは旧版、新版の順。2区間の日本語ナレーションはオフ。最後の本編抜粋も解説音声なし。",
+  "details": "本編と台詞字幕なし版の復号済み音声を照合。字幕なし版は全フレームを復号。本編と解説のデコードは別紙の検査ログに記録。",
+  "full_decode": "ok",
+  "episode_check": "passed"
+}

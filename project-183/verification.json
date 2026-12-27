@@ -1,34 +1,127 @@
-[
-  {
-    "file": "video.mp4",
-    "bytes": 21279271,
-    "seconds": 46.0,
-    "frames": 1380,
-    "codec": [
-      "h264",
-      "aac"
+{
+  "episode": 183,
+  "edit": "14-nine",
+  "files": [
+    {
+      "file": "video.mp4",
+      "bytes": 26255619,
+      "sha256": "bad9e0f8e0e3cc08be479f56260f1bc89b9062fa9f53d7a7868a37b5101db4fd",
+      "pcm": "b8f2aec47d7eba2fec845fd12e94c57dc2e55578372ab55148da19ae61d4fcb9",
+      "fps": 30,
+      "frames": 1380,
+      "seconds": 46.0,
+      "channels": 2,
+      "peak_dbfs": -2.37,
+      "resolution": [
+        1080,
+        1920
+      ],
+      "audio_rate": 48000,
+      "codec": "H.264 + AAC",
+      "last_3_seconds_peak": 0.0
+    },
+    {
+      "file": "project/no_subtitles.mp4",
+      "bytes": 26490046,
+      "sha256": "3d4b46322e9daac05160f8e7916f97bda749dcb0fd7767509560ab3d6c59c34b",
+      "pcm": "b8f2aec47d7eba2fec845fd12e94c57dc2e55578372ab55148da19ae61d4fcb9",
+      "fps": 30,
+      "frames": 1380,
+      "seconds": 46.0,
+      "channels": 2,
+      "peak_dbfs": -2.37,
+      "resolution": [
+        1080,
+        1920
+      ],
+      "audio_rate": 48000,
+      "codec": "H.264 + AAC",
+      "last_3_seconds_peak": 0.0
+    },
+    {
+      "file": "project/making.mp4",
+      "bytes": 25652732,
+      "sha256": "8dfba0fda113f4351df89b9d1f2391a775b5a00a6c9c20054ef8adecea14df57",
+      "pcm": "886987f6db5895e63e58f9266b0b7f6be2b926c2738a93860f89c0c8933da6af",
+      "fps": 30,
+      "frames": 2610,
+      "seconds": 87.0,
+      "channels": 1,
+      "peak_dbfs": -1.5,
+      "resolution": [
+        1080,
+        1920
+      ],
+      "audio_rate": 48000,
+      "codec": "H.264 + AAC"
+    }
+  ],
+  "duplicated_main_audio_confirmed": true,
+  "subtitles": 7,
+  "visible_speaking": 2,
+  "phonemes_including_pauses": 59,
+  "controls": [
+    {
+      "line": "183-2",
+      "actor": 0,
+      "peak": 0.965,
+      "blink": 0.995,
+      "vertical_offset": 5.88,
+      "sway": 6.37
+    },
+    {
+      "line": "183-5",
+      "actor": 0,
+      "peak": 0.965,
+      "blink": 0.99922,
+      "vertical_offset": 12.35,
+      "sway": 6.37
+    }
+  ],
+  "closures": [
+    [
+      "183-2",
+      "p",
+      164,
+      0.0
     ],
-    "specs": "1080×1920 / 46秒 / 30 fps / H.264 + AAC / 48 kHz モノラル / 21.28 MB",
-    "sha256": "2e6b062586e4fd2abd94cd32e2d65c0cfbf40550661bc3252fcbb12e8a666e3b",
-    "sample_peak_dbfs": -2.516,
-    "voice": "Irodori-TTS take404",
-    "ai_voice": true,
-    "spoken_parts": 7
+    [
+      "183-2",
+      "m",
+      217,
+      0.0
+    ],
+    [
+      "183-5",
+      "m",
+      697,
+      0.0
+    ],
+    [
+      "183-5",
+      "m",
+      757,
+      0.0
+    ]
+  ],
+  "non_speaking_rig": [],
+  "method": "口の開きは0から1の制御値。閉鎖はJuliusで推定した子音中央に最も近い表示フレーム。実写の計測値や品質評点ではありません。",
+  "clean_decode_frames": 1380,
+  "making_pair": "先輩？　ちがう。前の人？　ちがう",
+  "making_phoneme_sample": {
+    "close": 164,
+    "opened": 168,
+    "con": "p",
+    "vow": "a",
+    "delta": 0.965,
+    "phrase": "先輩？　ちがう。前の人？　ちがう",
+    "line": 2
   },
-  {
-    "file": "project/making.mp4",
-    "bytes": 3843399,
-    "seconds": 15.8,
-    "frames": 474,
-    "codec": [
-      "h264",
-      "aac"
-    ],
-    "specs": "1080×1920 / 15.8秒 / 30 fps / H.264 + AAC / 48 kHz モノラル / 3.84 MB",
-    "sha256": "00dbe7cd9cf58171dcc557447d0a1b6fdd01d760c4644e162da70f26d2f57f3c",
-    "sample_peak_dbfs": -2.287,
-    "voice": "Irodori-TTS take89",
-    "ai_voice": true,
-    "spoken_parts": 3
-  }
-]
+  "old_version": "rejected/ep183",
+  "old_video_sha256": "2e6b062586e4fd2abd94cd32e2d65c0cfbf40550661bc3252fcbb12e8a666e3b",
+  "old_making_sha256": "00dbe7cd9cf58171dcc557447d0a1b6fdd01d760c4644e162da70f26d2f57f3c",
+  "audio": "台詞の聴き比べは旧版、新版の順。2区間の日本語ナレーションはオフ。最後の本編抜粋も解説音声なし。",
+  "details": "本編と台詞字幕なし版の復号済み音声を照合。字幕なし版は全フレームを復号。本編と解説のデコードは別紙の検査ログに記録。",
+  "full_decode": "ok",
+  "episode_check": "passed"
+}

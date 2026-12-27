@@ -1,34 +1,149 @@
-[
-  {
-    "file": "video.mp4",
-    "bytes": 20310565,
-    "seconds": 48.0,
-    "frames": 1440,
-    "codec": [
-      "h264",
-      "aac"
+{
+  "episode": 185,
+  "edit": "14-nine",
+  "files": [
+    {
+      "file": "video.mp4",
+      "bytes": 25272429,
+      "sha256": "ca27ffe2437f42a30e78c02d1b54a5275982b2f6a2c2656f3cc55f92e2efc5fa",
+      "pcm": "8b687a7f3603ba953585997c18085bf633a6564c79049c349e5501b5fb0897b6",
+      "fps": 30,
+      "frames": 1440,
+      "seconds": 48.0,
+      "channels": 2,
+      "peak_dbfs": -2.56,
+      "resolution": [
+        1080,
+        1920
+      ],
+      "audio_rate": 48000,
+      "codec": "H.264 + AAC",
+      "last_3_seconds_peak": 0.0
+    },
+    {
+      "file": "project/no_subtitles.mp4",
+      "bytes": 25513844,
+      "sha256": "295abb10803acb94358a8b1e09721d83435bf99e0aabdcf3629f22f8aacacfd8",
+      "pcm": "8b687a7f3603ba953585997c18085bf633a6564c79049c349e5501b5fb0897b6",
+      "fps": 30,
+      "frames": 1440,
+      "seconds": 48.0,
+      "channels": 2,
+      "peak_dbfs": -2.56,
+      "resolution": [
+        1080,
+        1920
+      ],
+      "audio_rate": 48000,
+      "codec": "H.264 + AAC",
+      "last_3_seconds_peak": 0.0
+    },
+    {
+      "file": "project/making.mp4",
+      "bytes": 24996198,
+      "sha256": "93ede51b41505b169e4929e95b5cfb453f00a2d5a84ca0ce4bb7d3a070cbb75d",
+      "pcm": "c062a627a7e3deb6a73aecd0ef707226c2a804fdb6b3b793e08bc2cb1f66fdd4",
+      "fps": 30,
+      "frames": 2555,
+      "seconds": 85.167,
+      "channels": 1,
+      "peak_dbfs": -1.43,
+      "resolution": [
+        1080,
+        1920
+      ],
+      "audio_rate": 48000,
+      "codec": "H.264 + AAC"
+    }
+  ],
+  "duplicated_main_audio_confirmed": true,
+  "subtitles": 8,
+  "visible_speaking": 4,
+  "phonemes_including_pauses": 94,
+  "controls": [
+    {
+      "line": "185-2",
+      "actor": 0,
+      "peak": 0.94384,
+      "blink": 0.99528,
+      "vertical_offset": 5.88,
+      "sway": 5.46
+    },
+    {
+      "line": "185-3",
+      "actor": 0,
+      "peak": 0.9606,
+      "blink": 0.98869,
+      "vertical_offset": 5.88,
+      "sway": 4.55
+    },
+    {
+      "line": "185-5",
+      "actor": 0,
+      "peak": 0.965,
+      "blink": 0.99952,
+      "vertical_offset": 5.88,
+      "sway": 4.55
+    },
+    {
+      "line": "185-8",
+      "actor": 0,
+      "peak": 0.92799,
+      "blink": 0.99528,
+      "vertical_offset": 5.88,
+      "sway": 4.55
+    }
+  ],
+  "closures": [
+    [
+      "185-3",
+      "m",
+      352,
+      0.0
     ],
-    "specs": "1080×1920 / 48秒 / 30 fps / H.264 + AAC / 48 kHz モノラル / 20.31 MB",
-    "sha256": "2a88fabf8d597b21a8360136ee1bd4017a09fd0456cae15214106a4547b03cfc",
-    "sample_peak_dbfs": -1.949,
-    "voice": "Irodori-TTS take171, take6",
-    "ai_voice": true,
-    "spoken_parts": 8
+    [
+      "185-3",
+      "m",
+      397,
+      0.0
+    ],
+    [
+      "185-3",
+      "m",
+      403,
+      0.0
+    ],
+    [
+      "185-5",
+      "m",
+      758,
+      0.0
+    ],
+    [
+      "185-8",
+      "m",
+      1254,
+      0.0
+    ]
+  ],
+  "non_speaking_rig": [],
+  "method": "口の開きは0から1の制御値。閉鎖はJuliusで推定した子音中央に最も近い表示フレーム。実写の計測値や品質評点ではありません。",
+  "clean_decode_frames": 1440,
+  "making_pair": "紙の通りだと、ふたが閉まりません",
+  "making_phoneme_sample": {
+    "close": 403,
+    "opened": 405,
+    "con": "m",
+    "vow": "a",
+    "delta": 0.755,
+    "phrase": "紙の通りだと、ふたが閉まりません",
+    "line": 3
   },
-  {
-    "file": "project/making.mp4",
-    "bytes": 3797296,
-    "seconds": 16.7,
-    "frames": 501,
-    "codec": [
-      "h264",
-      "aac"
-    ],
-    "specs": "1080×1920 / 16.7秒 / 30 fps / H.264 + AAC / 48 kHz モノラル / 3.80 MB",
-    "sha256": "b896b250f93218d5bce6c8be9ecce6197014bc70bb55855925e4f83831b4e6f7",
-    "sample_peak_dbfs": -2.583,
-    "voice": "Irodori-TTS take89",
-    "ai_voice": true,
-    "spoken_parts": 3
-  }
-]
+  "old_version": "rejected/ep185",
+  "old_video_sha256": "2a88fabf8d597b21a8360136ee1bd4017a09fd0456cae15214106a4547b03cfc",
+  "old_making_sha256": "b896b250f93218d5bce6c8be9ecce6197014bc70bb55855925e4f83831b4e6f7",
+  "audio": "台詞の聴き比べは旧版、新版の順。2区間の日本語ナレーションはオフ。最後の本編抜粋も解説音声なし。",
+  "details": "本編と台詞字幕なし版の復号済み音声を照合。字幕なし版は全フレームを復号。本編と解説のデコードは別紙の検査ログに記録。",
+  "full_decode": "ok",
+  "episode_check": "passed"
+}

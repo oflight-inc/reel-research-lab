@@ -1,34 +1,174 @@
-[
-  {
-    "file": "video.mp4",
-    "bytes": 18706080,
-    "seconds": 47.0,
-    "frames": 1410,
-    "codec": [
-      "h264",
-      "aac"
+{
+  "episode": 178,
+  "edit": "14-nine",
+  "files": [
+    {
+      "file": "video.mp4",
+      "bytes": 23414173,
+      "sha256": "bba983b4f557ff836c5c9826f22c5335325e7583b60a6e3c0d47f2ed9703db57",
+      "pcm": "0cee5db960d409b2aa96606562eeab183845e246cbb1e71fee1741a3c0a7c234",
+      "fps": 30,
+      "frames": 1410,
+      "seconds": 47.0,
+      "channels": 2,
+      "peak_dbfs": -1.74,
+      "resolution": [
+        1080,
+        1920
+      ],
+      "audio_rate": 48000,
+      "codec": "H.264 + AAC",
+      "last_3_seconds_peak": 0.0
+    },
+    {
+      "file": "project/no_subtitles.mp4",
+      "bytes": 23541694,
+      "sha256": "0f56c8881aacb1bc7819166e7f4da2467ab79e92f87d80d2182c8d177d1bea1e",
+      "pcm": "0cee5db960d409b2aa96606562eeab183845e246cbb1e71fee1741a3c0a7c234",
+      "fps": 30,
+      "frames": 1410,
+      "seconds": 47.0,
+      "channels": 2,
+      "peak_dbfs": -1.74,
+      "resolution": [
+        1080,
+        1920
+      ],
+      "audio_rate": 48000,
+      "codec": "H.264 + AAC",
+      "last_3_seconds_peak": 0.0
+    },
+    {
+      "file": "project/making.mp4",
+      "bytes": 28389855,
+      "sha256": "81bde62bbd469988fccd5cdd620f49b9a8e5c99982a219eb26e90772055839b7",
+      "pcm": "3f2095e3ba9236fed468260073d9217d44d3978afd353c8d83028e27bfec7d67",
+      "fps": 30,
+      "frames": 2614,
+      "seconds": 87.133,
+      "channels": 1,
+      "peak_dbfs": -1.5,
+      "resolution": [
+        1080,
+        1920
+      ],
+      "audio_rate": 48000,
+      "codec": "H.264 + AAC"
+    }
+  ],
+  "duplicated_main_audio_confirmed": true,
+  "subtitles": 8,
+  "visible_speaking": 5,
+  "phonemes_including_pauses": 94,
+  "controls": [
+    {
+      "line": "178-2",
+      "actor": 0,
+      "peak": 0.96449,
+      "blink": 0.98649,
+      "vertical_offset": 5.85,
+      "sway": 2.73
+    },
+    {
+      "line": "178-3",
+      "actor": 0,
+      "peak": 0.91346,
+      "blink": 0.99475,
+      "vertical_offset": 5.85,
+      "sway": 3.64
+    },
+    {
+      "line": "178-4",
+      "actor": 0,
+      "peak": 0.95427,
+      "blink": 0.98744,
+      "vertical_offset": 5.88,
+      "sway": 5.46
+    },
+    {
+      "line": "178-5",
+      "actor": 0,
+      "peak": 0.9633,
+      "blink": 1.0,
+      "vertical_offset": 5.88,
+      "sway": 5.46
+    },
+    {
+      "line": "178-8",
+      "actor": 1,
+      "peak": 0.965,
+      "blink": 0.99752,
+      "vertical_offset": 5.86,
+      "sway": 4.55
+    }
+  ],
+  "closures": [
+    [
+      "178-3",
+      "m",
+      316,
+      0.0
     ],
-    "specs": "1080×1920 / 47秒 / 30 fps / H.264 + AAC / 48 kHz モノラル / 18.71 MB",
-    "sha256": "92421e30fd3c4c87dfdf6abb4a04e0f24ad176116355e5bfa97254b3b9eaeffc",
-    "sample_peak_dbfs": -1.892,
-    "voice": "Irodori-TTS take171, take404, take89",
-    "ai_voice": true,
-    "spoken_parts": 8
+    [
+      "178-3",
+      "m",
+      347,
+      0.0
+    ],
+    [
+      "178-4",
+      "m",
+      502,
+      0.0
+    ],
+    [
+      "178-5",
+      "m",
+      666,
+      0.0
+    ],
+    [
+      "178-8",
+      "m",
+      1161,
+      0.0
+    ],
+    [
+      "178-8",
+      "m",
+      1204,
+      0.0
+    ]
+  ],
+  "non_speaking_rig": [
+    [
+      "1458",
+      0,
+      0.0
+    ],
+    [
+      "1458",
+      2,
+      0.0
+    ]
+  ],
+  "method": "口の開きは0から1の制御値。閉鎖はJuliusで推定した子音中央に最も近い表示フレーム。実写の計測値や品質評点ではありません。",
+  "clean_decode_frames": 1410,
+  "making_pair": "前から、この名前を借りてて",
+  "making_phoneme_sample": {
+    "close": 347,
+    "opened": 350,
+    "con": "m",
+    "vow": "a",
+    "delta": 0.89,
+    "phrase": "前から、この名前を借りてて",
+    "line": 3
   },
-  {
-    "file": "project/making.mp4",
-    "bytes": 3563162,
-    "seconds": 16.6,
-    "frames": 498,
-    "codec": [
-      "h264",
-      "aac"
-    ],
-    "specs": "1080×1920 / 16.6秒 / 30 fps / H.264 + AAC / 48 kHz モノラル / 3.56 MB",
-    "sha256": "334a3d3434d51d90bc0626eea5bd7449bb62c250ec23e7bb2c1be6f15c0f9d0d",
-    "sample_peak_dbfs": -1.858,
-    "voice": "Irodori-TTS take89",
-    "ai_voice": true,
-    "spoken_parts": 3
-  }
-]
+  "old_version": "rejected/ep178",
+  "old_video_sha256": "92421e30fd3c4c87dfdf6abb4a04e0f24ad176116355e5bfa97254b3b9eaeffc",
+  "old_making_sha256": "334a3d3434d51d90bc0626eea5bd7449bb62c250ec23e7bb2c1be6f15c0f9d0d",
+  "audio": "台詞の聴き比べは旧版、新版の順。2区間の日本語ナレーションはオフ。最後の本編抜粋も解説音声なし。",
+  "details": "本編と台詞字幕なし版の復号済み音声を照合。字幕なし版は全フレームを復号。本編と解説のデコードは別紙の検査ログに記録。",
+  "full_decode": "ok",
+  "episode_check": "passed"
+}

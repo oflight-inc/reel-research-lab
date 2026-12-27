@@ -1,34 +1,143 @@
-[
-  {
-    "file": "video.mp4",
-    "bytes": 21630905,
-    "seconds": 48.0,
-    "frames": 1440,
-    "codec": [
-      "h264",
-      "aac"
+{
+  "episode": 179,
+  "edit": "14-nine",
+  "files": [
+    {
+      "file": "video.mp4",
+      "bytes": 27119969,
+      "sha256": "b6f687d4d228f255efdc15855baf076e515e9e7445963cbf181cb09942573615",
+      "pcm": "4eeab8834d129181ac1754019e8c09f63692b4dda257e81b4e4c4eec54588aec",
+      "fps": 30,
+      "frames": 1440,
+      "seconds": 48.0,
+      "channels": 2,
+      "peak_dbfs": -2.63,
+      "resolution": [
+        1080,
+        1920
+      ],
+      "audio_rate": 48000,
+      "codec": "H.264 + AAC",
+      "last_3_seconds_peak": 0.0
+    },
+    {
+      "file": "project/no_subtitles.mp4",
+      "bytes": 27201078,
+      "sha256": "ec38076c3ba9b7b50b83441065064db59751ebd2d2ca4a4ceb34d889d7448b6b",
+      "pcm": "4eeab8834d129181ac1754019e8c09f63692b4dda257e81b4e4c4eec54588aec",
+      "fps": 30,
+      "frames": 1440,
+      "seconds": 48.0,
+      "channels": 2,
+      "peak_dbfs": -2.63,
+      "resolution": [
+        1080,
+        1920
+      ],
+      "audio_rate": 48000,
+      "codec": "H.264 + AAC",
+      "last_3_seconds_peak": 0.0
+    },
+    {
+      "file": "project/making.mp4",
+      "bytes": 24791883,
+      "sha256": "008b21f84cee56a0771a0e6487ae6040e21ae41d0eb228e01395f0cbe16524e8",
+      "pcm": "44bac931b7e03538c0da3ebf4b90201d2e2d51b8bc6b2bd2e1921ebd86aa9c47",
+      "fps": 30,
+      "frames": 2591,
+      "seconds": 86.367,
+      "channels": 1,
+      "peak_dbfs": -1.5,
+      "resolution": [
+        1080,
+        1920
+      ],
+      "audio_rate": 48000,
+      "codec": "H.264 + AAC"
+    }
+  ],
+  "duplicated_main_audio_confirmed": true,
+  "subtitles": 8,
+  "visible_speaking": 3,
+  "phonemes_including_pauses": 50,
+  "controls": [
+    {
+      "line": "179-2",
+      "actor": 0,
+      "peak": 0.86108,
+      "blink": 0.99528,
+      "vertical_offset": 3.05,
+      "sway": 1.77
+    },
+    {
+      "line": "179-4",
+      "actor": 0,
+      "peak": 0.965,
+      "blink": 0.98869,
+      "vertical_offset": 5.85,
+      "sway": 3.64
+    },
+    {
+      "line": "179-7",
+      "actor": 0,
+      "peak": 0.965,
+      "blink": 0.99913,
+      "vertical_offset": 3.05,
+      "sway": 0.71
+    }
+  ],
+  "closures": [
+    [
+      "179-7",
+      "m",
+      870,
+      0.0
+    ]
+  ],
+  "non_speaking_rig": [
+    [
+      "1461",
+      0,
+      0.0
     ],
-    "specs": "1080×1920 / 48秒 / 30 fps / H.264 + AAC / 48 kHz モノラル / 21.63 MB",
-    "sha256": "84b5b8ce232bb151901c53c7ebe6a6b80d90f0b8ed5353ad25f7820671ae60c5",
-    "sample_peak_dbfs": -2.325,
-    "voice": "Irodori-TTS take171, take404, take6, take89",
-    "ai_voice": true,
-    "spoken_parts": 8
+    [
+      "1467",
+      0,
+      0.0
+    ],
+    [
+      "1467",
+      1,
+      0.0
+    ],
+    [
+      "1468",
+      0,
+      0.0
+    ],
+    [
+      "1468",
+      1,
+      0.0
+    ]
+  ],
+  "method": "口の開きは0から1の制御値。閉鎖はJuliusで推定した子音中央に最も近い表示フレーム。実写の計測値や品質評点ではありません。",
+  "clean_decode_frames": 1440,
+  "making_pair": "社長、ですよね？",
+  "making_phoneme_sample": {
+    "close": 870,
+    "opened": 874,
+    "con": "m",
+    "vow": "o",
+    "delta": 0.453,
+    "phrase": "はい、本物です",
+    "line": 7
   },
-  {
-    "file": "project/making.mp4",
-    "bytes": 3791800,
-    "seconds": 17.667,
-    "frames": 530,
-    "codec": [
-      "h264",
-      "aac"
-    ],
-    "specs": "1080×1920 / 17.667秒 / 30 fps / H.264 + AAC / 48 kHz モノラル / 3.79 MB",
-    "sha256": "5a6c99c92d6452cb228012b1a6cc11fcf5038f4e474a3ffb32709c0892a77a09",
-    "sample_peak_dbfs": -2.932,
-    "voice": "Irodori-TTS take89",
-    "ai_voice": true,
-    "spoken_parts": 3
-  }
-]
+  "old_version": "rejected/ep179",
+  "old_video_sha256": "84b5b8ce232bb151901c53c7ebe6a6b80d90f0b8ed5353ad25f7820671ae60c5",
+  "old_making_sha256": "5a6c99c92d6452cb228012b1a6cc11fcf5038f4e474a3ffb32709c0892a77a09",
+  "audio": "台詞の聴き比べは旧版、新版の順。2区間の日本語ナレーションはオフ。最後の本編抜粋も解説音声なし。",
+  "details": "本編と台詞字幕なし版の復号済み音声を照合。字幕なし版は全フレームを復号。本編と解説のデコードは別紙の検査ログに記録。",
+  "full_decode": "ok",
+  "episode_check": "passed"
+}

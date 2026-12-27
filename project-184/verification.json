@@ -1,34 +1,131 @@
-[
-  {
-    "file": "video.mp4",
-    "bytes": 31533034,
-    "seconds": 47.0,
-    "frames": 1410,
-    "codec": [
-      "h264",
-      "aac"
+{
+  "episode": 184,
+  "edit": "14-nine",
+  "files": [
+    {
+      "file": "video.mp4",
+      "bytes": 32057583,
+      "sha256": "dfce6b7b3b060cc1f4ab038ddb3fb70f63953c1ef167213bfe23743c0ee0bb10",
+      "pcm": "3f38d3ee2fb6a44b5010c28529db668f930c36c5bdda6c72e0d18f6c3a5bf51b",
+      "fps": 30,
+      "frames": 1410,
+      "seconds": 47.0,
+      "channels": 2,
+      "peak_dbfs": -2.19,
+      "resolution": [
+        1080,
+        1920
+      ],
+      "audio_rate": 48000,
+      "codec": "H.264 + AAC",
+      "last_3_seconds_peak": 0.0
+    },
+    {
+      "file": "project/no_subtitles.mp4",
+      "bytes": 32220942,
+      "sha256": "58530b278e002ff7c58dd712bb7bd64b1ad1cc78fe92ac19fc54f447ea0c049e",
+      "pcm": "3f38d3ee2fb6a44b5010c28529db668f930c36c5bdda6c72e0d18f6c3a5bf51b",
+      "fps": 30,
+      "frames": 1410,
+      "seconds": 47.0,
+      "channels": 2,
+      "peak_dbfs": -2.19,
+      "resolution": [
+        1080,
+        1920
+      ],
+      "audio_rate": 48000,
+      "codec": "H.264 + AAC",
+      "last_3_seconds_peak": 0.0
+    },
+    {
+      "file": "project/making.mp4",
+      "bytes": 27729067,
+      "sha256": "b0060c624d97cf03aee0eee9a1c036b3411345fb0408ff3ed3cf5ef4d5280a8a",
+      "pcm": "bf24a4dd4d22410ef82a6048910d17f949ae391d0218b9263c42ea79fbe447da",
+      "fps": 30,
+      "frames": 2492,
+      "seconds": 83.067,
+      "channels": 1,
+      "peak_dbfs": -1.34,
+      "resolution": [
+        1080,
+        1920
+      ],
+      "audio_rate": 48000,
+      "codec": "H.264 + AAC"
+    }
+  ],
+  "duplicated_main_audio_confirmed": true,
+  "subtitles": 8,
+  "visible_speaking": 4,
+  "phonemes_including_pauses": 87,
+  "controls": [
+    {
+      "line": "184-1",
+      "actor": 0,
+      "peak": 0.77078,
+      "blink": 0.99262,
+      "vertical_offset": 5.88,
+      "sway": 15.28
+    },
+    {
+      "line": "184-2",
+      "actor": 0,
+      "peak": 0.965,
+      "blink": 0.99906,
+      "vertical_offset": 5.86,
+      "sway": 5.46
+    },
+    {
+      "line": "184-4",
+      "actor": 0,
+      "peak": 0.965,
+      "blink": 0.99913,
+      "vertical_offset": 5.87,
+      "sway": 3.64
+    },
+    {
+      "line": "184-8",
+      "actor": 0,
+      "peak": 0.965,
+      "blink": 0.97508,
+      "vertical_offset": 5.87,
+      "sway": 5.46
+    }
+  ],
+  "closures": [
+    [
+      "184-2",
+      "m",
+      152,
+      0.0
     ],
-    "specs": "1080×1920 / 47秒 / 30 fps / H.264 + AAC / 48 kHz モノラル / 31.53 MB",
-    "sha256": "a73493e5968834c172099919b274e771baaf6e62f828c3c019a487c2139e269d",
-    "sample_peak_dbfs": -2.115,
-    "voice": "Irodori-TTS take404, take89",
-    "ai_voice": true,
-    "spoken_parts": 8
+    [
+      "184-2",
+      "m",
+      214,
+      0.0
+    ]
+  ],
+  "non_speaking_rig": [],
+  "method": "口の開きは0から1の制御値。閉鎖はJuliusで推定した子音中央に最も近い表示フレーム。実写の計測値や品質評点ではありません。",
+  "clean_decode_frames": 1410,
+  "making_pair": "使用中、ですよね？",
+  "making_phoneme_sample": {
+    "close": 152,
+    "opened": 156,
+    "con": "m",
+    "vow": "a",
+    "delta": 0.965,
+    "phrase": "毎週、予約が入ってます",
+    "line": 2
   },
-  {
-    "file": "project/making.mp4",
-    "bytes": 6681581,
-    "seconds": 16.8,
-    "frames": 504,
-    "codec": [
-      "h264",
-      "aac"
-    ],
-    "specs": "1080×1920 / 16.8秒 / 30 fps / H.264 + AAC / 48 kHz モノラル / 6.68 MB",
-    "sha256": "8e180866844b06d1b3c34e92d754bb8b49b07f97f1d86915c97686f7ebd1bf48",
-    "sample_peak_dbfs": -2.122,
-    "voice": "Irodori-TTS take89",
-    "ai_voice": true,
-    "spoken_parts": 3
-  }
-]
+  "old_version": "rejected/ep184",
+  "old_video_sha256": "a73493e5968834c172099919b274e771baaf6e62f828c3c019a487c2139e269d",
+  "old_making_sha256": "8e180866844b06d1b3c34e92d754bb8b49b07f97f1d86915c97686f7ebd1bf48",
+  "audio": "台詞の聴き比べは旧版、新版の順。2区間の日本語ナレーションはオフ。最後の本編抜粋も解説音声なし。",
+  "details": "本編と台詞字幕なし版の復号済み音声を照合。字幕なし版は全フレームを復号。本編と解説のデコードは別紙の検査ログに記録。",
+  "full_decode": "ok",
+  "episode_check": "passed"
+}

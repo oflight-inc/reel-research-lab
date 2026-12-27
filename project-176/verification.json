@@ -1,34 +1,242 @@
-[
-  {
-    "file": "video.mp4",
-    "bytes": 20970618,
-    "seconds": 51.0,
-    "frames": 1530,
-    "codec": [
-      "h264",
-      "aac"
+{
+  "episode": 176,
+  "edit": "13-making",
+  "files": [
+    {
+      "file": "video.mp4",
+      "bytes": 30408005,
+      "sha256": "1a1dc881333c1f3abbc22e09eb1abd20ddb451a58f4479b9f00be3f9c6bd20cb",
+      "pcm": "0a1fe6b8ed3ba5edd3d7a8476fa40f0a9d6bc96c3f728ef1cd4f0f5eaa728b04",
+      "peak_dbfs": -3.59,
+      "fps": 30,
+      "seconds": 51,
+      "frames": 1530,
+      "channels": 2,
+      "end_peak_47s_to_51s": 7.2182149146726715e-09
+    },
+    {
+      "file": "project/no_subtitles.mp4",
+      "bytes": 30318870,
+      "sha256": "acd07f6a161906bcbc0527c8682d798cd021e2005f6b570277e0b8bf6c368cb3",
+      "pcm": "0a1fe6b8ed3ba5edd3d7a8476fa40f0a9d6bc96c3f728ef1cd4f0f5eaa728b04",
+      "peak_dbfs": -3.59,
+      "fps": 30,
+      "seconds": 51,
+      "frames": 1530,
+      "channels": 2,
+      "end_peak_47s_to_51s": 7.2182149146726715e-09
+    },
+    {
+      "file": "project/making.mp4",
+      "bytes": 29636138,
+      "sha256": "e973026570d1f103b2635976b0cd5bd9f348b916ab2ac95e042c1292668e6067",
+      "frames": 2567,
+      "fps": 30,
+      "seconds": 85.566667,
+      "audio_seconds": 85.566667,
+      "channels": 1,
+      "decode": "passed",
+      "lufs": -18.0,
+      "true_peak_dbtp": -2.6,
+      "old_lufs": -18.1,
+      "new_lufs": -17.8,
+      "tea_at_sec": 79.7,
+      "answer_at_sec": 83.72,
+      "clip_audio_correlation": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sample_frames_compared": 51,
+      "sample_error_8bit": {
+        "1": [
+          0.91,
+          0.85,
+          0.97
+        ],
+        "21": [
+          0.91,
+          0.87,
+          0.87
+        ],
+        "22": [
+          0.93,
+          0.92,
+          0.93
+        ],
+        "2": [
+          1.54,
+          1.56,
+          1.5
+        ],
+        "3": [
+          0.89,
+          0.89,
+          0.93
+        ],
+        "4": [
+          1.46,
+          1.41,
+          1.41
+        ],
+        "23": [
+          0.97,
+          0.95,
+          0.93
+        ],
+        "5": [
+          1.38,
+          1.36,
+          1.37
+        ],
+        "6": [
+          1.39,
+          1.37,
+          1.39
+        ],
+        "7": [
+          0.9,
+          0.9,
+          0.89
+        ],
+        "8": [
+          1.44,
+          1.48,
+          1.45
+        ],
+        "24": [
+          0.94,
+          0.96,
+          0.96
+        ],
+        "9": [
+          1.35,
+          1.36,
+          1.39
+        ],
+        "10": [
+          1.4,
+          1.39,
+          1.39
+        ],
+        "11": [
+          0.98,
+          0.95,
+          0.92
+        ],
+        "12": [
+          1.37,
+          1.38,
+          1.35
+        ],
+        "25": [
+          0.9,
+          0.89,
+          0.93
+        ]
+      }
+    }
+  ],
+  "decode": "pass",
+  "dialogue_wav_first_10s_equals_pilot": true,
+  "identical_audio_for_both_masters": true,
+  "frames_measured_for_visible_dialogue": 660,
+  "face_frames_with_landmarks": 660,
+  "missed_frames": [],
+  "bilabial_events": [
+    {
+      "sound": "m",
+      "frame": 20,
+      "minimum_inner_lip_gap_over_width": 0.0013
+    },
+    {
+      "sound": "b",
+      "frame": 71,
+      "minimum_inner_lip_gap_over_width": 0.006
+    },
+    {
+      "sound": "b",
+      "frame": 126,
+      "minimum_inner_lip_gap_over_width": 0.0059
+    },
+    {
+      "sound": "b",
+      "frame": 144,
+      "minimum_inner_lip_gap_over_width": 0.0053
+    },
+    {
+      "sound": "p",
+      "frame": 160,
+      "minimum_inner_lip_gap_over_width": 0.0065
+    },
+    {
+      "sound": "m",
+      "frame": 169,
+      "minimum_inner_lip_gap_over_width": 0.006
+    },
+    {
+      "sound": "m",
+      "frame": 343,
+      "minimum_inner_lip_gap_over_width": 0.0044
+    },
+    {
+      "sound": "m",
+      "frame": 477,
+      "minimum_inner_lip_gap_over_width": 0.0108
+    },
+    {
+      "sound": "m",
+      "frame": 536,
+      "minimum_inner_lip_gap_over_width": 0.0128
+    }
+  ],
+  "phoneme_source": "Julius",
+  "tea_contact_frame": 600,
+  "first_n_frame": 720.59,
+  "final_silence_seconds": 4,
+  "stems": {
+    "editFile": "EP176_4tracks.mov",
+    "audio": [
+      {
+        "name": "Mori",
+        "track": 1,
+        "sha256": "3e7b092d311e836eb7ed2984a0ba7851d5360d2342a53a8c4ccab1fb544db785"
+      },
+      {
+        "name": "Tadokoro",
+        "track": 2,
+        "sha256": "5ed52815d3cfb8973edd389f23283147844c54fd19899113365b1f5d426be4d4"
+      },
+      {
+        "name": "outside",
+        "track": 3,
+        "sha256": "804d9172c5897669b9b8760ecc1c38b47c5057a4ea33a91e2a77fc23451b0756"
+      },
+      {
+        "name": "ambience",
+        "track": 4,
+        "sha256": "097c02ac7d705db105ba08e5bcbcb91324c3ea719e4bada6bd5287dac0a8a5c4"
+      }
     ],
-    "specs": "1080×1920 / 51秒 / 30 fps / H.264 + AAC / 48 kHz モノラル / 20.97 MB",
-    "sha256": "91ea877c8579e4497bafa1133dd98f0ad8d379d186767057f199c76ce5327ff7",
-    "sample_peak_dbfs": -1.919,
-    "voice": "Irodori-TTS take171, take404, take89",
-    "ai_voice": true,
-    "spoken_parts": 9
+    "peakError24bit": 1.0
   },
-  {
-    "file": "project/making.mp4",
-    "bytes": 2862748,
-    "seconds": 15.3,
-    "frames": 459,
-    "codec": [
-      "h264",
-      "aac"
-    ],
-    "specs": "1080×1920 / 15.3秒 / 30 fps / H.264 + AAC / 48 kHz モノラル / 2.86 MB",
-    "sha256": "7354f5e84012a0b473e664b237568ed7f898462264f8b4f186a621d8986ef020",
-    "sample_peak_dbfs": -2.871,
-    "voice": "Irodori-TTS take89",
-    "ai_voice": true,
-    "spoken_parts": 3
-  }
-]
+  "ai_audio": true,
+  "paid_promotion": false,
+  "previous_main_sha256_identical": true,
+  "checks_scope": "台詞の音素と唇の測定は51秒の本編。映像51点と17区間の音声照合は新しい解説動画。",
+  "old_version": "rejected/ep176"
+}
