@@ -2891,3 +2891,33 @@
 - 完成動画: [Release v0.475.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.475.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep475.html
 - 制作過程: [project-475/](project-475/)
+
+## 第476回　地元のセーブポイント
+
+- 完成動画: [Release v0.476.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.476.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep476.html
+- 制作過程: [project-476/](project-476/)
+
+## 第477回　何でもない場所を高級ブランド風に撮る
+
+- 完成動画: [Release v0.477.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.477.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep477.html
+- 制作過程: [project-477/](project-477/)
+
+## 第478回　月曜日を理解した猫
+
+- 完成動画: [Release v0.478.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.478.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep478.html
+- 制作過程: [project-478/](project-478/)
+
+## 第479回　脳内会議をする５匹の猫
+
+- 完成動画: [Release v0.479.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.479.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep479.html
+- 制作過程: [project-479/](project-479/)
+
+## 第480回　「了解です」の裏側
+
+- 完成動画: [Release v0.480.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.480.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep480.html
+- 制作過程: [project-480/](project-480/)
