@@ -1306,3 +1306,33 @@
 - 完成動画: [Release v0.211.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.211.0)（1080×1920 / 26秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep211.html
 - 制作過程: [project-211/](project-211/)
+
+## 第212回　山 ｜ 雲の通り道・墨絵編
+
+- 完成動画: [Release v0.212.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.212.0)（1080×1920 / 26秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep212.html
+- 制作過程: [project-212/](project-212/)
+
+## 第213回　山 ｜ 雲の通り道・立体編
+
+- 完成動画: [Release v0.213.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.213.0)（1080×1920 / 26秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep213.html
+- 制作過程: [project-213/](project-213/)
+
+## 第214回　月 ｜ 夜の縁・墨絵編
+
+- 完成動画: [Release v0.214.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.214.0)（1080×1920 / 26秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep214.html
+- 制作過程: [project-214/](project-214/)
+
+## 第215回　月 ｜ 夜の縁・立体編
+
+- 完成動画: [Release v0.215.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.215.0)（1080×1920 / 26秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep215.html
+- 制作過程: [project-215/](project-215/)
+
+## 第216回　雨 ｜ 四つの雨音・墨絵編
+
+- 完成動画: [Release v0.216.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.216.0)（1080×1920 / 26秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep216.html
+- 制作過程: [project-216/](project-216/)
