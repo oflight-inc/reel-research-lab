@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 425｜見えない相手とピンボール</title>
+<meta name="description" content="何もない場所で、急に跳ね返る球。光る接触点を手がかりに相手を探してください。
+跳ね返る向きを、角度で決めます。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第425回　見えない相手とピンボール</h1>
+  <p class="sub">何もない場所で、急に跳ね返る球。光る接触点を手がかりに相手を探してください。
+跳ね返る向きを、角度で決めます。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover425.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.425.0/video-ep425.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.425.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep424.html">第424回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>円形の衝突範囲で速度の法線成分を反転。12秒間の接触位置を記録し、最後にカニのはさみに合わせます。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>舞台をつくる</td><td>見えない壁を、丸で作ります。</td></tr>
+    <tr><td>手がかりの配置</td><td>ぶつかった点に、光を残します。</td></tr>
+    <tr><td>動きをつける</td><td>跳ね返る向きを、角度で決めます。</td></tr>
+    <tr><td>答え合わせ</td><td>最後に、はさみで球を受け止めます。</td></tr>
+    <tr><td>描画</td><td>円形の衝突範囲で速度の法線成分を反転。12秒間の接触位置を記録し、最後にカニのはさみに合わせます。</td></tr>
+    <tr><td>音</td><td>計算した接触時刻の電子音を同期させます。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-425">リポジトリの project-425 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>本編・構造図の描画と映像圧縮</td><td>3.50秒</td></tr>
+    <tr><td>音声の結合と解説版の書き出し</td><td>10.50秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep425-039_1.30s.jpg" alt="第425回の検証フレーム"><figcaption>ep425-039_1.30s</figcaption></figure>
+    <figure><img src="assets/ep425-135_4.50s.jpg" alt="第425回の検証フレーム"><figcaption>ep425-135_4.50s</figcaption></figure>
+    <figure><img src="assets/ep425-233_7.77s.jpg" alt="第425回の検証フレーム"><figcaption>ep425-233_7.77s</figcaption></figure>
+    <figure><img src="assets/ep425-334_11.13s.jpg" alt="第425回の検証フレーム"><figcaption>ep425-334_11.13s</figcaption></figure>
+    <figure><img src="assets/ep425-441_14.70s.jpg" alt="第425回の検証フレーム"><figcaption>ep425-441_14.70s</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>カニの形は複数の円で近似。最後に球をつかむ場面のみ演出用の移動です。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    オリジナルCGと合成音。使用書体は Noto Sans JP。作成手順のナレーションに Irodori-TTS 男性Bを使用しています。オリジナルの空想を描いた短編です。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>
