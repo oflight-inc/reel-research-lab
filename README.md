@@ -1396,3 +1396,33 @@
 - 完成動画: [Release v0.226.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.226.0)（1080×1920 / 26秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep226.html
 - 制作過程: [project-226/](project-226/)
+
+## 第227回　鳥 ｜ 羽ばたく点・立体編
+
+- 完成動画: [Release v0.227.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.227.0)（1080×1920 / 26秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep227.html
+- 制作過程: [project-227/](project-227/)
+
+## 第228回　魚 ｜ 泡のゆくえ・墨絵編
+
+- 完成動画: [Release v0.228.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.228.0)（1080×1920 / 26秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep228.html
+- 制作過程: [project-228/](project-228/)
+
+## 第229回　魚 ｜ 泡のゆくえ・立体編
+
+- 完成動画: [Release v0.229.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.229.0)（1080×1920 / 26秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep229.html
+- 制作過程: [project-229/](project-229/)
+
+## 第230回　川 ｜ 月の流れ・墨絵編
+
+- 完成動画: [Release v0.230.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.230.0)（1080×1920 / 26秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep230.html
+- 制作過程: [project-230/](project-230/)
+
+## 第231回　川 ｜ 月の流れ・立体編
+
+- 完成動画: [Release v0.231.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.231.0)（1080×1920 / 26秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep231.html
+- 制作過程: [project-231/](project-231/)
