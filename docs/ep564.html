@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 564｜水鏡の向こうへ。11枚の写真から噴水の奥へ</title>
+<meta name="description" content="水面に映る金色の魚を見つけ、約115度の弧を描いて、彫刻の目の前へ。
+前回と同じ11枚の写真で復元をやり直し、石の縁と波の動きを分けました。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第564回　水鏡の向こうへ。11枚の写真から噴水の奥へ</h1>
+  <p class="sub">水面に映る金色の魚を見つけ、約115度の弧を描いて、彫刻の目の前へ。
+前回と同じ11枚の写真で復元をやり直し、石の縁と波の動きを分けました。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover564.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.564.0/video-ep564.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">解説 1080×1920 / 60秒 / 30fps / H.264 + AAC 48 kHz ステレオ / 25.11 MB / 日本語ナレーション。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.564.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep563.html">第563回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>11枚の写真から得た全観測を使い、再投影誤差の中央値を0.10804画素から0.07982画素へ。石の輪郭を合わせ、反射を別に計算し、映像の始点と終点を結びました。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>写真と点を照合</td><td>BloodSpatialで得た23,996点を写真へ戻し、元の観測位置との距離を測る。</td></tr>
+    <tr><td>撮影位置を再調整</td><td>観測の重みを変えてカメラと点を19回調整。次にカメラを固定し、点の位置を15回更新。</td></tr>
+    <tr><td>精度を検査</td><td>公式の評価プログラムで採点し、保存した点群から再計算。中央値に加え、75％点と95％点を確認。</td></tr>
+    <tr><td>水盤</td><td>3枚から内外の角を6つずつ指定し、石の縁を固定。水面に反射する光をCGで描く。</td></tr>
+    <tr><td>彫刻</td><td>隣接する10組の写真から奥行きを計算し、細かい模様を両方向に追跡して補正。</td></tr>
+    <tr><td>カメラ</td><td>金色の魚を中心に約115度移動し、手前の縁の内側まで進む。1コマで時刻を少しずらして2回描画。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-564">リポジトリの project-564 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>再調整の計算</td><td>3.770秒</td></tr>
+    <tr><td>彫刻の補正と水盤の処理</td><td>6.798秒</td></tr>
+    <tr><td>本編の描画と圧縮</td><td>27.099秒</td></tr>
+    <tr><td>解説の描画と圧縮</td><td>34.304秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep564-ep564_f0106_03.53s.jpg" alt="第564回の検証フレーム"><figcaption>ep564-ep564_f0106_03.53s</figcaption></figure>
+    <figure><img src="assets/ep564-ep564_f0289_09.63s.jpg" alt="第564回の検証フレーム"><figcaption>ep564-ep564_f0289_09.63s</figcaption></figure>
+    <figure><img src="assets/ep564-ep564_f0500_16.67s.jpg" alt="第564回の検証フレーム"><figcaption>ep564-ep564_f0500_16.67s</figcaption></figure>
+    <figure><img src="assets/ep564-ep564_f0643_21.43s.jpg" alt="第564回の検証フレーム"><figcaption>ep564-ep564_f0643_21.43s</figcaption></figure>
+    <figure><img src="assets/ep564-ep564_f0744_24.80s.jpg" alt="第564回の検証フレーム"><figcaption>ep564-ep564_f0744_24.80s</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>誤差の75％点は0.220から0.279画素へ、3枚以上で観測した点に限った中央値は0.118から0.124画素へ増加。</li>
+    <li>写真で見えない面や細い突起には補間によるにじみが残る。</li>
+    <li>水面の波と反射はCGによる演出。実際の水の動きは復元していない。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    EPFL fountain-P11（研究・評価用）
+https://documents.epfl.ch/groups/c/cv/cvlab-unit/www/data/multiview/modelFountain.html
+C. Strecha, W. von Hansen, L. Van Gool, P. Fua, U. Thoennessen, “On Benchmarking Camera Calibration and Multi-View Stereo for High Resolution Imagery”, CVPR 2008.
+BloodSpatial / Skeegan123（MIT）
+https://github.com/Skeegan123/bloodspatial/tree/113bd5c733cf5bb938fff953de84e72d80ae7419<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,61 @@
+{
+  "episode": 564,
+  "title": "水鏡の向こうへ。11枚の写真から噴水の奥へ",
+  "youtube_title": "写真11枚から噴水の奥へ。彫刻と水面を描き分ける方法｜BloodSpatial｜リール動画作成研究 564",
+  "youtube_description": "金色の魚のうろこと、波に揺れる魚の影。両方を同じ方法で立体に戻そうとすると、水面まで石のように引き伸ばされます。そこで、噴水の縁と彫刻は写真をもとに復元し、波と反射はCGで描き分けました。\n\nEPFLの写真11枚を使った、BloodSpatialの研究・評価記録です。前回と同じ88,307件の観測を残し、Pythonで点とカメラの位置を調整しました。処理画像（1536×1024）での再投影誤差の中央値は、前回の0.10804画素から今回の0.07982画素へ。75％点は0.220画素から0.279画素に増え、見る角度によっては輪郭のずれが残ります。\n\n00:00 水鏡の向こうへ\n00:05 同じ11枚を使う\n00:10 再投影誤差を測る\n00:15 観測を残し、重みを変える\n00:20 5枚版と11枚版を比較\n00:25 75％点と95％点を確認\n00:30 水盤の角を3方向から合わせる\n00:35 水面と反射を描く\n00:40 彫刻の細部を整える\n00:45 カメラの軌跡\n00:50 水盤の縁を越える\n00:55 冒頭につなげる\n\n5枚版は撮影範囲と観測数が異なります。彫刻の比較は、隣接写真の対応位置と奥行きから求めた位置のずれを別に集計したものです。噴水の実寸や水の動きを測った値ではありません。\n\nEPFL fountain-P11（研究・評価用）\nhttps://documents.epfl.ch/groups/c/cv/cvlab-unit/www/data/multiview/modelFountain.html\nC. Strecha, W. von Hansen, L. Van Gool, P. Fua, U. Thoennessen, “On Benchmarking Camera Calibration and Multi-View Stereo for High Resolution Imagery”, CVPR 2008.\nBloodSpatial / Skeegan123（MIT）\nhttps://github.com/Skeegan123/bloodspatial/tree/113bd5c733cf5bb938fff953de84e72d80ae7419\n\n日本語ナレーションにはIrodori-TTSの合成音声を使用。音楽と効果音はこの映像用に制作しました。",
+  "summary": "水面に映る金色の魚を見つけ、約115度の弧を描いて、彫刻の目の前へ。\n前回と同じ11枚の写真で復元をやり直し、石の縁と波の動きを分けました。",
+  "specs": "解説 1080×1920 / 60秒 / 30fps / H.264 + AAC 48 kHz ステレオ / 25.11 MB / 日本語ナレーション",
+  "changes": "11枚の写真から得た全観測を使い、再投影誤差の中央値を0.10804画素から0.07982画素へ。石の輪郭を合わせ、反射を別に計算し、映像の始点と終点を結びました。",
+  "how": [
+    [
+      "写真と点を照合",
+      "BloodSpatialで得た23,996点を写真へ戻し、元の観測位置との距離を測る。"
+    ],
+    [
+      "撮影位置を再調整",
+      "観測の重みを変えてカメラと点を19回調整。次にカメラを固定し、点の位置を15回更新。"
+    ],
+    [
+      "精度を検査",
+      "公式の評価プログラムで採点し、保存した点群から再計算。中央値に加え、75％点と95％点を確認。"
+    ],
+    [
+      "水盤",
+      "3枚から内外の角を6つずつ指定し、石の縁を固定。水面に反射する光をCGで描く。"
+    ],
+    [
+      "彫刻",
+      "隣接する10組の写真から奥行きを計算し、細かい模様を両方向に追跡して補正。"
+    ],
+    [
+      "カメラ",
+      "金色の魚を中心に約115度移動し、手前の縁の内側まで進む。1コマで時刻を少しずらして2回描画。"
+    ]
+  ],
+  "timings": [
+    [
+      "再調整の計算",
+      "3.770秒"
+    ],
+    [
+      "彫刻の補正と水盤の処理",
+      "6.798秒"
+    ],
+    [
+      "本編の描画と圧縮",
+      "27.099秒"
+    ],
+    [
+      "解説の描画と圧縮",
+      "34.304秒"
+    ]
+  ],
+  "issues": [
+    "誤差の75％点は0.220から0.279画素へ、3枚以上で観測した点に限った中央値は0.118から0.124画素へ増加。",
+    "写真で見えない面や細い突起には補間によるにじみが残る。",
+    "水面の波と反射はCGによる演出。実際の水の動きは復元していない。"
+  ],
+  "sources_note": "EPFL fountain-P11（研究・評価用）\nhttps://documents.epfl.ch/groups/c/cv/cvlab-unit/www/data/multiview/modelFountain.html\nC. Strecha, W. von Hansen, L. Van Gool, P. Fua, U. Thoennessen, “On Benchmarking Camera Calibration and Multi-View Stereo for High Resolution Imagery”, CVPR 2008.\nBloodSpatial / Skeegan123（MIT）\nhttps://github.com/Skeegan123/bloodspatial/tree/113bd5c733cf5bb938fff953de84e72d80ae7419",
+  "ai_audio": true,
+  "paid_promotion": false
+}

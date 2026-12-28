@@ -3420,3 +3420,9 @@
 - 完成動画: [Release v0.563.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.563.0)（解説 1080×1920 / 60秒 / 30fps / H.264 + AAC 48 kHz ステレオ / 26.82 MB / 日本語ナレーション）
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep563.html
 - 制作過程: [project-563/](project-563/)
+
+## 第564回　水鏡の向こうへ。11枚の写真から噴水の奥へ
+
+- 完成動画: [Release v0.564.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.564.0)（解説 1080×1920 / 60秒 / 30fps / H.264 + AAC 48 kHz ステレオ / 25.11 MB / 日本語ナレーション）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep564.html
+- 制作過程: [project-564/](project-564/)
