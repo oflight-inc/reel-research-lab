@@ -134,6 +134,7 @@
 ## 第16回　あの机を3Dに。Blenderで作る夜のデスクツアー
 
 - 完成動画: [Release v0.16.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.16.0)（1080×1920 / 59秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 26.89 MB）
+- YouTube Shorts: https://youtube.com/shorts/zhHL2IbpN4U
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep16.html
 - 制作過程: [project-16/](project-16/)
 
