@@ -3264,3 +3264,39 @@
 - 完成動画: [Release v0.537.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.537.0)（1080×1920 / 28秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ）
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep537.html
 - 制作過程: [project-537/](project-537/)
+
+## 第538回　恐竜の骨は、毎晩水を飲む
+
+- 完成動画: [Release v0.538.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.538.0)（1080×1920 / 24秒 / 30fps / H.264 + AAC / 48kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep538.html
+- 制作過程: [project-538/](project-538/)
+
+## 第539回　宝石泥棒は、ひとりで来た
+
+- 完成動画: [Release v0.539.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.539.0)（1080×1920 / 24秒 / 30fps / H.264 + AAC / 48kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep539.html
+- 制作過程: [project-539/](project-539/)
+
+## 第540回　よろいの中で、ピヨッ
+
+- 完成動画: [Release v0.540.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.540.0)（1080×1920 / 24秒 / 30fps / H.264 + AAC / 48kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep540.html
+- 制作過程: [project-540/](project-540/)
+
+## 第541回　顕微鏡の向こうも、博物館
+
+- 完成動画: [Release v0.541.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.541.0)（1080×1920 / 24秒 / 30fps / H.264 + AAC / 48kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep541.html
+- 制作過程: [project-541/](project-541/)
+
+## 第542回　城が脱皮する朝
+
+- 完成動画: [Release v0.542.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.542.0)（1080×1920 / 24秒 / 30fps / H.264 + AAC / 48kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep542.html
+- 制作過程: [project-542/](project-542/)
+
+## 第543回　最後の一枚、落ちるのが下手
+
+- 完成動画: [Release v0.543.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.543.0)（1080×1920 / 24秒 / 30fps / H.264 + AAC / 48kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep543.html
+- 制作過程: [project-543/](project-543/)
