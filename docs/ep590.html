@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 590｜ソラノワ Ⅵ｜砂浜のその先へ</title>
+<meta name="description" content="船を止めた場所から渡し板を歩き、火山島でヒダネコと出会う。
+相棒と一緒に、次は大きな花が咲くジャングルへ。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第590回　ソラノワ Ⅵ｜砂浜のその先へ</h1>
+  <p class="sub">船を止めた場所から渡し板を歩き、火山島でヒダネコと出会う。
+相棒と一緒に、次は大きな花が咲くジャングルへ。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover590.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.590.0/video-ep590.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">解説 1080×1920 / 60秒 / 30fps / H.264・AAC 48kHz ステレオ / 日本語ナレーション。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.590.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep589.html">第589回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>第589回でつないだ海上・海中に６島の地形を加えました。別の地図を読み込まず、船を止めた場所で上陸して歩き出せます。新しい２島で仲間にできる生き物は８種。図鑑は全52種になりました。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>海と陸の配置</td><td>海底と同じ座標で、６島の海岸線と起伏を作成。歩ける砂浜と、船が近づける範囲を合わせました。</td></tr>
+    <tr><td>浜への渡し板</td><td>船が止まった位置から島の中心に向かう方向を求め、船を岸に横付けします。甲板と着地点の距離、高さの差に合わせて板を伸ばします。</td></tr>
+    <tr><td>撮影</td><td>上陸に合わせて、船を追うカメラから横顔を見せる位置へ回り、歩く主人公の背後につなぎます。帰船は地形を避けて同じ板へ戻ります。</td></tr>
+    <tr><td>光の復元</td><td>自作模型８点を11方向から撮影し、BloodSpatialでカメラと点群を復元。位置と大きさをそろえた光を火山島に9,059点、密林に9,938点重ねました。</td></tr>
+    <tr><td>出会いと検査</td><td>耳や羽、尾を動かす生き物を追加。全52種の加入と進化表示、全６島の上陸と再乗船、396件の航路を検査しました。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-590">リポジトリの project-590 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>本編の合成と圧縮</td><td>11.055秒</td></tr>
+    <tr><td>解説の合成と圧縮</td><td>30.979秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep590-01.jpg" alt="第590回の検証フレーム"><figcaption>ep590-01</figcaption></figure>
+    <figure><img src="assets/ep590-02.jpg" alt="第590回の検証フレーム"><figcaption>ep590-02</figcaption></figure>
+    <figure><img src="assets/ep590-03.jpg" alt="第590回の検証フレーム"><figcaption>ep590-03</figcaption></figure>
+    <figure><img src="assets/ep590-04.jpg" alt="第590回の検証フレーム"><figcaption>ep590-04</figcaption></figure>
+    <figure><img src="assets/ep590-05.jpg" alt="第590回の検証フレーム"><figcaption>ep590-05</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>渡し板の上の移動は自動です。島では自由に歩けます。泳いでいるときは船に戻ってから上陸します。</li>
+    <li>保存領域は前作と分けています。Windows版Chromeで検証し、スマートフォン実機は未確認です。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    BloodSpatial / Skeegan123（MIT）
+https://github.com/Skeegan123/bloodspatial/tree/113bd5c733cf5bb938fff953de84e72d80ae7419
+Three.js（MIT）
+https://github.com/mrdoob/three.js
+第585〜589回の自作CGを基に、火山島とジャングルの島の模型と生き物を制作。仮想撮影には自作の3Dデータを使い、音楽と効果音はプログラムで合成しました。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>
