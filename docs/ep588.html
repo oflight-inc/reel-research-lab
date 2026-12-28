@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 588｜ソラノワ Ⅳ｜星の深淵</title>
+<meta name="description" content="海の深さを選び、暗がりの小さな灯りを追ってホシチョウチンのもとへ。
+新しい相棒と海底遺跡を巡り、光の差す水面へ帰ります。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第588回　ソラノワ Ⅳ｜星の深淵</h1>
+  <p class="sub">海の深さを選び、暗がりの小さな灯りを追ってホシチョウチンのもとへ。
+新しい相棒と海底遺跡を巡り、光の差す水面へ帰ります。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover588.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.588.0/video-ep588.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">解説 1080×1920 / 60秒 / 30fps / H.264・AAC 48kHz ステレオ / 日本語ナレーション。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.588.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep587.html">第587回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>前作は海底の起伏に沿って泳ぐ方式でした。今作では４海域すべてで潜水、浮上、水深の維持ができます。月影の深海と環星の遺跡が加わり、図鑑も28種から36種に増えました。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>泳ぎ方</td><td>上下方向の速度と水深を独立させ、前進中でも潜れるようにしました。頭とフィンの角度を変えて上昇と下降を見分けやすくしています。</td></tr>
+    <tr><td>水中の光</td><td>深さに応じて霧の色と密度、上からの光の強さを変え、ダイバーの近くには補助光を置きました。</td></tr>
+    <tr><td>景色の復元</td><td>熱水の煙突、鯨骨、水没時計など８か所を11方向から撮影。BloodSpatialで19,808点を復元し、座標を合わせて高さと距離で19,361点を採用しました。</td></tr>
+    <tr><td>出会い</td><td>泳ぐ深さを生き物ごとに設定。前後左右と上下を含む距離で対戦の可否を判定します。勝つと図鑑から相棒に選べます。</td></tr>
+    <tr><td>検証と撮影</td><td>全36種の加入と進化、船と水深の保存を検査。縦カメラで撮影し、PythonとFFmpegで前作との比較や水深表示を合成しました。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-588">リポジトリの project-588 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>本編の合成と圧縮</td><td>45.406秒</td></tr>
+    <tr><td>解説の合成と圧縮</td><td>87.855秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep588-01.jpg" alt="第588回の検証フレーム"><figcaption>ep588-01</figcaption></figure>
+    <figure><img src="assets/ep588-02.jpg" alt="第588回の検証フレーム"><figcaption>ep588-02</figcaption></figure>
+    <figure><img src="assets/ep588-03.jpg" alt="第588回の検証フレーム"><figcaption>ep588-03</figcaption></figure>
+    <figure><img src="assets/ep588-04.jpg" alt="第588回の検証フレーム"><figcaption>ep588-04</figcaption></figure>
+    <figure><img src="assets/ep588-05.jpg" alt="第588回の検証フレーム"><figcaption>ep588-05</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>船と水中はエリア切り替え式です。船から直接潜ると、現在地に最も近い４海域のうちの１つに入ります。</li>
+    <li>水深はゲーム内の設定です。前作とは別セーブで、Windows版Chromeで検証しました。スマートフォン実機では未確認です。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    BloodSpatial / Skeegan123（MIT）
+https://github.com/Skeegan123/bloodspatial/tree/113bd5c733cf5bb938fff953de84e72d80ae7419
+Three.js（MIT）
+https://github.com/mrdoob/three.js
+第585〜587回の自作CGを基に、深海・海底遺跡と新しい生き物を制作しました。比較映像は第587回のゲーム内で撮影したものです。音楽と効果音はプログラムで合成しています。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>

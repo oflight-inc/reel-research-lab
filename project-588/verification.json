@@ -1,0 +1,318 @@
+{
+  "video": {
+    "sha256": "2e1bf4dd7cdaa1a1318faede97d95f86aa5fca6cca6e77e38f4426149bb6007b",
+    "width": 1080,
+    "height": 1920,
+    "codec": "h264",
+    "fps": 30.0,
+    "frames": 1080,
+    "video_seconds": 36.0,
+    "container_seconds": 36.0,
+    "audio": "aac",
+    "sample_rate": 48000,
+    "channels": 2,
+    "integrated_lufs": -15.8,
+    "true_peak_dbtp": -4.5,
+    "decode_seconds": 2.33,
+    "bytes": 39035438,
+    "ai_audio": false,
+    "paid_promotion": false
+  },
+  "making": {
+    "sha256": "d5fb7600222628d1ad7bb681365f8c92938b707b29563afea4b162f6266a6c47",
+    "width": 1080,
+    "height": 1920,
+    "codec": "h264",
+    "fps": 30.0,
+    "frames": 1800,
+    "video_seconds": 60.0,
+    "container_seconds": 60.0,
+    "audio": "aac",
+    "sample_rate": 48000,
+    "channels": 2,
+    "integrated_lufs": -15.8,
+    "true_peak_dbtp": -5.3,
+    "decode_seconds": 2.849,
+    "bytes": 36351908,
+    "ai_audio": true,
+    "paid_promotion": false
+  },
+  "game": {
+    "file": "project/source/SORANOWA-IV.html",
+    "sha256": "e73226cd97bc287a3f2bb09f1c1b2730c21d6a4192faf6778afcf651d02f250a",
+    "tested": "Windows Chrome / WebGL 2 / local file",
+    "species": 36,
+    "guardians": 8,
+    "evolution_tested": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+    ],
+    "evolution_log": "forms.log",
+    "offline_test": "review.log",
+    "quest_test": "play.log",
+    "navigation_trials": 168,
+    "navigation_log": "routes.log",
+    "vertical_motion": "dive.log",
+    "dive_areas": 4
+  },
+  "reconstruction": [
+    {
+      "views": 11,
+      "points": 2339,
+      "kept": 2258,
+      "camera_rms": 0.016394324898657293,
+      "median_px": 0.15314987868092914
+    },
+    {
+      "views": 11,
+      "points": 3380,
+      "kept": 3293,
+      "camera_rms": 0.00964177939628935,
+      "median_px": 0.12452617779476186
+    },
+    {
+      "views": 11,
+      "points": 1941,
+      "kept": 1620,
+      "camera_rms": 0.0284121034862288,
+      "median_px": 0.12432684625955132
+    },
+    {
+      "views": 11,
+      "points": 2873,
+      "kept": 2750,
+      "camera_rms": 0.01325440223316471,
+      "median_px": 0.13446842596165173
+    },
+    {
+      "views": 11,
+      "points": 3279,
+      "kept": 3189,
+      "camera_rms": 0.012842758377851501,
+      "median_px": 0.12256956686478582
+    },
+    {
+      "views": 11,
+      "points": 3053,
+      "kept": 2977,
+      "camera_rms": 0.0074738130499975965,
+      "median_px": 0.11433211606921506
+    },
+    {
+      "views": 11,
+      "points": 3467,
+      "kept": 3397,
+      "camera_rms": 0.00676357133074037,
+      "median_px": 0.10822031381060851
+    },
+    {
+      "views": 11,
+      "points": 2813,
+      "kept": 2773,
+      "camera_rms": 0.015880410402499028,
+      "median_px": 0.1145667460916874
+    },
+    {
+      "views": 11,
+      "points": 3107,
+      "kept": 3079,
+      "camera_rms": 0.013138672106516744,
+      "median_px": 0.1285232121134667
+    },
+    {
+      "views": 11,
+      "points": 2780,
+      "kept": 2753,
+      "camera_rms": 0.011854373477887977,
+      "median_px": 0.13120663874118751
+    },
+    {
+      "views": 11,
+      "points": 3479,
+      "kept": 3353,
+      "camera_rms": 0.013851329760172495,
+      "median_px": 0.13107758984180978
+    },
+    {
+      "views": 11,
+      "points": 2818,
+      "kept": 2794,
+      "camera_rms": 0.027274540416543248,
+      "median_px": 0.1139699003335776
+    },
+    {
+      "views": 11,
+      "points": 2742,
+      "kept": 2686,
+      "camera_rms": 0.013735770058844587,
+      "median_px": 0.08978785809011781
+    },
+    {
+      "views": 11,
+      "points": 3863,
+      "kept": 3759,
+      "camera_rms": 0.00650699055983942,
+      "median_px": 0.12190424782580869
+    },
+    {
+      "views": 11,
+      "points": 2844,
+      "kept": 2827,
+      "camera_rms": 0.019307734961942834,
+      "median_px": 0.13482749081162276
+    },
+    {
+      "views": 11,
+      "points": 2943,
+      "kept": 2840,
+      "camera_rms": 0.023249428513334804,
+      "median_px": 0.11773572507614469
+    },
+    {
+      "views": 11,
+      "points": 2282,
+      "kept": 2179,
+      "camera_rms": 0.012384835860629724,
+      "median_px": 0.1912832292086672
+    },
+    {
+      "views": 11,
+      "points": 3316,
+      "kept": 3169,
+      "camera_rms": 0.011937486754596592,
+      "median_px": 0.11700507955862258
+    },
+    {
+      "views": 11,
+      "points": 2416,
+      "kept": 2335,
+      "camera_rms": 0.023064469780731654,
+      "median_px": 0.1349599546468216
+    },
+    {
+      "views": 11,
+      "points": 2700,
+      "kept": 2620,
+      "camera_rms": 0.007592342896933296,
+      "median_px": 0.11773182237151265
+    },
+    {
+      "views": 11,
+      "points": 2865,
+      "kept": 2738,
+      "camera_rms": 0.012710833364941481,
+      "median_px": 0.13287947583459195
+    },
+    {
+      "views": 11,
+      "points": 2320,
+      "kept": 2232,
+      "camera_rms": 0.023207811428941367,
+      "median_px": 0.109005806458944
+    },
+    {
+      "views": 11,
+      "points": 2929,
+      "kept": 2776,
+      "camera_rms": 0.012716577203348664,
+      "median_px": 0.12727018322284372
+    },
+    {
+      "views": 11,
+      "points": 3345,
+      "kept": 3229,
+      "camera_rms": 0.009508972044706257,
+      "median_px": 0.19461193794455175
+    },
+    {
+      "views": 11,
+      "points": 2401,
+      "kept": 2297,
+      "camera_rms": 0.022400972000048404,
+      "median_px": 0.14939453939998631
+    },
+    {
+      "views": 11,
+      "points": 2022,
+      "kept": 1924,
+      "camera_rms": 0.025805386108126712,
+      "median_px": 0.16232224051686
+    },
+    {
+      "views": 11,
+      "points": 1466,
+      "kept": 1382,
+      "camera_rms": 0.020780058527909526,
+      "median_px": 0.15955446665643278
+    },
+    {
+      "views": 11,
+      "points": 2212,
+      "kept": 2154,
+      "camera_rms": 0.03482129232820888,
+      "median_px": 0.1566734827566104
+    },
+    {
+      "views": 11,
+      "points": 3092,
+      "kept": 3077,
+      "camera_rms": 0.012876318400531404,
+      "median_px": 0.17189438972529686
+    },
+    {
+      "views": 11,
+      "points": 2918,
+      "kept": 2894,
+      "camera_rms": 0.021935755171636786,
+      "median_px": 0.18339883170511662
+    },
+    {
+      "views": 11,
+      "points": 2782,
+      "kept": 2741,
+      "camera_rms": 0.017573509154690883,
+      "median_px": 0.12440385229208999
+    },
+    {
+      "views": 11,
+      "points": 2915,
+      "kept": 2892,
+      "camera_rms": 0.024704277095469334,
+      "median_px": 0.1357691414391079
+    }
+  ]
+}
