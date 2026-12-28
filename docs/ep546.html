@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 546｜この窓、ひとつだけ絵です</title>
+<meta name="description" content="縦に三つの丸窓。どれにも同じ港が見える。
+カメラを横に動かす。上下の窓では近くの帆柱が遠くの灯台を横切る。中央だけ位置関係が変わらない。最後に中央の額がずり落ちる。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第546回　この窓、ひとつだけ絵です</h1>
+  <p class="sub">縦に三つの丸窓。どれにも同じ港が見える。
+カメラを横に動かす。上下の窓では近くの帆柱が遠くの灯台を横切る。中央だけ位置関係が変わらない。最後に中央の額がずり落ちる。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover546.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.546.0/video-ep546.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">1080×1920 / 24秒 / 30fps / H.264 + AAC / 48kHz ステレオ。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.546.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep545.html">第545回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>ひらめきの時間。手前の柱を、大きく動かします。真ん中の景色だけ、固定します。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>構図と下絵</td><td>答えの手がかりを、先に置きます。</td></tr>
+    <tr><td>手前と奥の差</td><td>手前の柱を、大きく動かします。</td></tr>
+    <tr><td>動かない景色</td><td>真ん中の景色だけ、固定します。</td></tr>
+    <tr><td>音を合わせる</td><td>音のきっかけを、動きに合わせます。</td></tr>
+    <tr><td>音の設計</td><td>船のベルと額の着地を合成して映像と重ねます。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-546">リポジトリの project-546 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>本編の描画・圧縮など</td><td>29.93秒</td></tr>
+    <tr><td>解説編集・圧縮と表紙</td><td>6.58秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep546-f142.jpg" alt="第546回の検証フレーム"><figcaption>ep546-f142</figcaption></figure>
+    <figure><img src="assets/ep546-f224.jpg" alt="第546回の検証フレーム"><figcaption>ep546-f224</figcaption></figure>
+    <figure><img src="assets/ep546-f319.jpg" alt="第546回の検証フレーム"><figcaption>ep546-f319</figcaption></figure>
+    <figure><img src="assets/ep546-f413.jpg" alt="第546回の検証フレーム"><figcaption>ep546-f413</figcaption></figure>
+    <figure><img src="assets/ep546-f44.jpg" alt="第546回の検証フレーム"><figcaption>ep546-f44</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>本編に問題と答えを収録しています。解説には答えが含まれます。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    オリジナル作画・自作の合成音と伴奏。書体は Noto Sans JP、Noto Serif JP、Arial。解説音声は Irodori-TTS 男性B。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>
