@@ -3390,3 +3390,21 @@
 - 完成動画: [Release v0.558.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.558.0)（1080×1920 / 24秒 / 30fps / H.264 + AAC / 48kHz ステレオ）
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep558.html
 - 制作過程: [project-558/](project-558/)
+
+## 第559回　おばけ屋敷の、こわがり担当
+
+- 完成動画: [Release v0.559.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.559.0)（1080×1920 / 24秒 / 30fps / H.264 + AAC / 48kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep559.html
+- 制作過程: [project-559/](project-559/)
+
+## 第560回　洗車機に来た、いちばん小さいお客さん
+
+- 完成動画: [Release v0.560.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.560.0)（1080×1920 / 24秒 / 30fps / H.264 + AAC / 48kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep560.html
+- 制作過程: [project-560/](project-560/)
+
+## 第561回　背くらべの線が、一本だけ低くなる日
+
+- 完成動画: [Release v0.561.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.561.0)（1080×1920 / 24秒 / 30fps / H.264 + AAC / 48kHz ステレオ）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep561.html
+- 制作過程: [project-561/](project-561/)
