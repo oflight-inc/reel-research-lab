@@ -1,0 +1,51 @@
+{
+  "episode": 570,
+  "title": "水面の魚だけが逃げた",
+  "youtube_title": "水面の魚だけが逃げた｜BloodSpatialとCGで作る手順｜リール動画作成研究 570",
+  "youtube_description": "動いたのは、どっち？\n\n水盤の角を3方向から求め、水面の映り込みから金色の魚が抜け出すように描きました。頭と尾びれの動く時刻をずらし、石の彫刻はそのまま残しています。\n\n00:00 動かない魚\n00:05 石に合わせる\n00:10 水の中を分ける\n00:15 反射を泳がせる\n00:20 尾びれのしなり\n00:25 元の場所へ\n\n水面、反射、泳ぐ魚はCGです。魚は平面上の輪郭を変形しています。\n\n研究・評価用の写真を使った立体復元とCGの制作記録です。\nEPFL fountain-P11（研究・評価用）\nhttps://documents.epfl.ch/groups/c/cv/cvlab-unit/www/data/multiview/modelFountain.html\nC. Strecha, W. von Hansen, L. Van Gool, P. Fua, U. Thoennessen, “On Benchmarking Camera Calibration and Multi-View Stereo for High Resolution Imagery”, CVPR 2008.\nBloodSpatial / Skeegan123（MIT）\nhttps://github.com/Skeegan123/bloodspatial/tree/113bd5c733cf5bb938fff953de84e72d80ae7419\n\nナレーションにIrodori-TTSの合成音声を使用。音楽と効果音はこの作品用に合成しました。",
+  "summary": "動いたのは、どっち？\n金色の魚が、水の中だけで泳ぎ出します。",
+  "changes": "水盤の角を3方向から求め、水面の映り込みから金色の魚が抜け出すように描きました。頭と尾びれの動く時刻をずらし、石の彫刻はそのまま残しています。",
+  "how": [
+    [
+      "動かない魚",
+      "金色の魚が、水の中だけで泳ぎ出します。"
+    ],
+    [
+      "石に合わせる",
+      "三方向の写真から、水盤の角を合わせます。"
+    ],
+    [
+      "水の中を分ける",
+      "石のふちを残して、内側にだけ波を描きました。"
+    ],
+    [
+      "反射を泳がせる",
+      "金色の映り込みに、横を向いた魚を重ねます。"
+    ],
+    [
+      "尾びれのしなり",
+      "頭が先に進んで、少し遅れて尾びれが動きます。"
+    ],
+    [
+      "元の場所へ",
+      "ひと回りしたら、静かな映り込みに戻します。"
+    ]
+  ],
+  "issues": [
+    "水面、反射、泳ぐ魚はCGです。魚は平面上の輪郭を変形しています。"
+  ],
+  "specs": "解説 1080×1920 / 30秒 / 30fps / H.264 + AAC 48 kHz ステレオ / 11.76 MB / 日本語ナレーション",
+  "timings": [
+    [
+      "本編の描画と圧縮",
+      "18.337秒"
+    ],
+    [
+      "解説の描画と圧縮",
+      "13.054秒"
+    ]
+  ],
+  "sources_note": "EPFL fountain-P11（研究・評価用）\nhttps://documents.epfl.ch/groups/c/cv/cvlab-unit/www/data/multiview/modelFountain.html\nC. Strecha, W. von Hansen, L. Van Gool, P. Fua, U. Thoennessen, “On Benchmarking Camera Calibration and Multi-View Stereo for High Resolution Imagery”, CVPR 2008.\nBloodSpatial / Skeegan123（MIT）\nhttps://github.com/Skeegan123/bloodspatial/tree/113bd5c733cf5bb938fff953de84e72d80ae7419",
+  "ai_audio": true,
+  "paid_promotion": false
+}

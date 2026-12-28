@@ -1,0 +1,51 @@
+{
+  "episode": 566,
+  "title": "現実の解像度が落ちていく",
+  "youtube_title": "現実の解像度が落ちていく｜BloodSpatialとCGで作る手順｜リール動画作成研究 566",
+  "youtube_description": "この景色を、あと何粒まで減らせる？\n\n奥行きを色と線で見せたあと、三角形ごとに写真の色をまとめ、立体の点を金色の魚の口へ集めました。\n\n00:00 最後のひと粒\n00:05 写真の奥行き\n00:10 三角形を大きく\n00:15 面を取り去る\n00:20 ひとつに集める\n00:25 残光でつなぐ\n\n粗い三角形は画面上の分割による演出です。点を減らして再計測した結果ではありません。\n\n研究・評価用の写真を使った立体復元とCGの制作記録です。\nEPFL fountain-P11（研究・評価用）\nhttps://documents.epfl.ch/groups/c/cv/cvlab-unit/www/data/multiview/modelFountain.html\nC. Strecha, W. von Hansen, L. Van Gool, P. Fua, U. Thoennessen, “On Benchmarking Camera Calibration and Multi-View Stereo for High Resolution Imagery”, CVPR 2008.\nBloodSpatial / Skeegan123（MIT）\nhttps://github.com/Skeegan123/bloodspatial/tree/113bd5c733cf5bb938fff953de84e72d80ae7419\n\nナレーションにIrodori-TTSの合成音声を使用。音楽と効果音はこの作品用に合成しました。",
+  "summary": "この景色を、あと何粒まで減らせる？\nこの噴水を、光の粒ひとつにしてみます。",
+  "changes": "奥行きを色と線で見せたあと、三角形ごとに写真の色をまとめ、立体の点を金色の魚の口へ集めました。",
+  "how": [
+    [
+      "最後のひと粒",
+      "この噴水を、光の粒ひとつにしてみます。"
+    ],
+    [
+      "写真の奥行き",
+      "隣り合う写真から、石の出っ張りを調べました。"
+    ],
+    [
+      "三角形を大きく",
+      "細かく分けた面を、だんだん粗くしていきます。"
+    ],
+    [
+      "面を取り去る",
+      "色のついた面を消すと、もとの立体の点が見えてきます。"
+    ],
+    [
+      "ひとつに集める",
+      "魚の口を目印に、光の粒を吸い寄せます。"
+    ],
+    [
+      "残光でつなぐ",
+      "最後のひと粒が光ったら、もういちど写真に戻ります。"
+    ]
+  ],
+  "issues": [
+    "粗い三角形は画面上の分割による演出です。点を減らして再計測した結果ではありません。"
+  ],
+  "specs": "解説 1080×1920 / 30秒 / 30fps / H.264 + AAC 48 kHz ステレオ / 15.55 MB / 日本語ナレーション",
+  "timings": [
+    [
+      "本編の描画と圧縮",
+      "17.987秒"
+    ],
+    [
+      "解説の描画と圧縮",
+      "12.471秒"
+    ]
+  ],
+  "sources_note": "EPFL fountain-P11（研究・評価用）\nhttps://documents.epfl.ch/groups/c/cv/cvlab-unit/www/data/multiview/modelFountain.html\nC. Strecha, W. von Hansen, L. Van Gool, P. Fua, U. Thoennessen, “On Benchmarking Camera Calibration and Multi-View Stereo for High Resolution Imagery”, CVPR 2008.\nBloodSpatial / Skeegan123（MIT）\nhttps://github.com/Skeegan123/bloodspatial/tree/113bd5c733cf5bb938fff953de84e72d80ae7419",
+  "ai_audio": true,
+  "paid_promotion": false
+}

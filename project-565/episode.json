@@ -1,0 +1,51 @@
+{
+  "episode": 565,
+  "title": "世界の読み込みが間に合わない",
+  "youtube_title": "世界の読み込みが間に合わない｜BloodSpatialとCGで作る手順｜リール動画作成研究 565",
+  "youtube_description": "先に着いたのは、カメラだった。\n\n石の凹凸に格子を投影し、仮想カメラが加速するにつれて写真から線、点へと切り替えました。ほどけた点が戻ると、光の帯を追いかけて写真が復元されます。\n\n00:00 写真が追いつかない\n00:05 同じ場所の3つの姿\n00:10 奥行きを線にする\n00:15 写真を追い越す\n00:20 点を呼び戻す\n00:25 追いつく瞬間\n\n読み込みの遅れはCGによる演出です。ソフトの処理速度を測定した映像ではありません。\n\n研究・評価用の写真を使った立体復元とCGの制作記録です。\nEPFL fountain-P11（研究・評価用）\nhttps://documents.epfl.ch/groups/c/cv/cvlab-unit/www/data/multiview/modelFountain.html\nC. Strecha, W. von Hansen, L. Van Gool, P. Fua, U. Thoennessen, “On Benchmarking Camera Calibration and Multi-View Stereo for High Resolution Imagery”, CVPR 2008.\nBloodSpatial / Skeegan123（MIT）\nhttps://github.com/Skeegan123/bloodspatial/tree/113bd5c733cf5bb938fff953de84e72d80ae7419\n\nナレーションにIrodori-TTSの合成音声を使用。音楽と効果音はこの作品用に合成しました。",
+  "summary": "先に着いたのは、カメラだった。\nもしも、カメラのほうが、景色より速かったら。",
+  "changes": "石の凹凸に格子を投影し、仮想カメラが加速するにつれて写真から線、点へと切り替えました。ほどけた点が戻ると、光の帯を追いかけて写真が復元されます。",
+  "how": [
+    [
+      "写真が追いつかない",
+      "もしも、カメラのほうが、景色より速かったら。"
+    ],
+    [
+      "同じ場所の3つの姿",
+      "噴水の写真から、立体の点と奥行きを取り出します。"
+    ],
+    [
+      "奥行きを線にする",
+      "石の形に沿うように、格子の線を引きました。"
+    ],
+    [
+      "写真を追い越す",
+      "カメラが加速すると、色がはがれて、点だけが残ります。"
+    ],
+    [
+      "点を呼び戻す",
+      "散らばった点を、元の位置に向けて集めます。"
+    ],
+    [
+      "追いつく瞬間",
+      "最後に、光の帯が通ったところから、写真の色を戻します。"
+    ]
+  ],
+  "issues": [
+    "読み込みの遅れはCGによる演出です。ソフトの処理速度を測定した映像ではありません。"
+  ],
+  "specs": "解説 1080×1920 / 30秒 / 30fps / H.264 + AAC 48 kHz ステレオ / 15.03 MB / 日本語ナレーション",
+  "timings": [
+    [
+      "本編の描画と圧縮",
+      "25.495秒"
+    ],
+    [
+      "解説の描画と圧縮",
+      "13.609秒"
+    ]
+  ],
+  "sources_note": "EPFL fountain-P11（研究・評価用）\nhttps://documents.epfl.ch/groups/c/cv/cvlab-unit/www/data/multiview/modelFountain.html\nC. Strecha, W. von Hansen, L. Van Gool, P. Fua, U. Thoennessen, “On Benchmarking Camera Calibration and Multi-View Stereo for High Resolution Imagery”, CVPR 2008.\nBloodSpatial / Skeegan123（MIT）\nhttps://github.com/Skeegan123/bloodspatial/tree/113bd5c733cf5bb938fff953de84e72d80ae7419",
+  "ai_audio": true,
+  "paid_promotion": false
+}

@@ -1,0 +1,51 @@
+{
+  "episode": 567,
+  "title": "世界をアンインストールする",
+  "youtube_title": "世界をアンインストールする｜BloodSpatialとCGで作る手順｜リール動画作成研究 567",
+  "youtube_description": "いちばん最後に消えるのは？\n\n奥行きと高さで水盤を、位置と色で魚を分け、最後に壁を小さな区画ごとに消しました。残った空と雲も数式で描いています。\n\n00:00 消す順番を決める\n00:05 奥行きで分ける\n00:10 魚を見つける\n00:15 壁をほどく\n00:20 残るのは空\n00:25 やり直し\n\n部分の境界には色の取りこぼしがあります。削除は画面内の演出だけです。\n\n研究・評価用の写真を使った立体復元とCGの制作記録です。\nEPFL fountain-P11（研究・評価用）\nhttps://documents.epfl.ch/groups/c/cv/cvlab-unit/www/data/multiview/modelFountain.html\nC. Strecha, W. von Hansen, L. Van Gool, P. Fua, U. Thoennessen, “On Benchmarking Camera Calibration and Multi-View Stereo for High Resolution Imagery”, CVPR 2008.\nBloodSpatial / Skeegan123（MIT）\nhttps://github.com/Skeegan123/bloodspatial/tree/113bd5c733cf5bb938fff953de84e72d80ae7419\n\nナレーションにIrodori-TTSの合成音声を使用。音楽と効果音はこの作品用に合成しました。",
+  "summary": "いちばん最後に消えるのは？\n景色を、ひとつずつ、片づけてみました。",
+  "changes": "奥行きと高さで水盤を、位置と色で魚を分け、最後に壁を小さな区画ごとに消しました。残った空と雲も数式で描いています。",
+  "how": [
+    [
+      "消す順番を決める",
+      "景色を、ひとつずつ、片づけてみました。"
+    ],
+    [
+      "奥行きで分ける",
+      "写真から測った奥行きで、手前の水盤を分けます。"
+    ],
+    [
+      "魚を見つける",
+      "次は、金色と場所を手がかりに、魚を切り分けます。"
+    ],
+    [
+      "壁をほどく",
+      "壁を小さな区画に分けて、下から順に消します。"
+    ],
+    [
+      "残るのは空",
+      "空は、色の違う光と雲を、重ねて描きました。"
+    ],
+    [
+      "やり直し",
+      "取り消しの音に合わせて、噴水を一気に戻します。"
+    ]
+  ],
+  "issues": [
+    "部分の境界には色の取りこぼしがあります。削除は画面内の演出だけです。"
+  ],
+  "specs": "解説 1080×1920 / 30秒 / 30fps / H.264 + AAC 48 kHz ステレオ / 12.34 MB / 日本語ナレーション",
+  "timings": [
+    [
+      "本編の描画と圧縮",
+      "15.487秒"
+    ],
+    [
+      "解説の描画と圧縮",
+      "12.561秒"
+    ]
+  ],
+  "sources_note": "EPFL fountain-P11（研究・評価用）\nhttps://documents.epfl.ch/groups/c/cv/cvlab-unit/www/data/multiview/modelFountain.html\nC. Strecha, W. von Hansen, L. Van Gool, P. Fua, U. Thoennessen, “On Benchmarking Camera Calibration and Multi-View Stereo for High Resolution Imagery”, CVPR 2008.\nBloodSpatial / Skeegan123（MIT）\nhttps://github.com/Skeegan123/bloodspatial/tree/113bd5c733cf5bb938fff953de84e72d80ae7419",
+  "ai_audio": true,
+  "paid_promotion": false
+}

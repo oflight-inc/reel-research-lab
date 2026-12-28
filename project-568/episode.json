@@ -1,0 +1,51 @@
+{
+  "episode": 568,
+  "title": "重力が90度変わった世界",
+  "youtube_title": "重力が90度変わった世界｜BloodSpatialとCGで作る手順｜リール動画作成研究 568",
+  "youtube_description": "水はいつも、下に落ちる。\n\n噴水の柱を基準に、雨の粒が加速する向きを90度切り替えました。少し遅れてカメラも倒し、石壁が床に見える瞬間を作っています。\n\n00:00 下が変わる\n00:05 垂直の目印\n00:10 落ちる速さ\n00:15 重力の方向\n00:20 壁を床にする\n00:25 向きを戻す\n\n重力の切り替えは架空の演出で、雨粒は画面上の簡易計算です。\n\n研究・評価用の写真を使った立体復元とCGの制作記録です。\nEPFL fountain-P11（研究・評価用）\nhttps://documents.epfl.ch/groups/c/cv/cvlab-unit/www/data/multiview/modelFountain.html\nC. Strecha, W. von Hansen, L. Van Gool, P. Fua, U. Thoennessen, “On Benchmarking Camera Calibration and Multi-View Stereo for High Resolution Imagery”, CVPR 2008.\nBloodSpatial / Skeegan123（MIT）\nhttps://github.com/Skeegan123/bloodspatial/tree/113bd5c733cf5bb938fff953de84e72d80ae7419\n\nナレーションにIrodori-TTSの合成音声を使用。音楽と効果音はこの作品用に合成しました。",
+  "summary": "水はいつも、下に落ちる。\n同じ場所で、雨が降る向きを変えてみました。",
+  "changes": "噴水の柱を基準に、雨の粒が加速する向きを90度切り替えました。少し遅れてカメラも倒し、石壁が床に見える瞬間を作っています。",
+  "how": [
+    [
+      "下が変わる",
+      "同じ場所で、雨が降る向きを変えてみました。"
+    ],
+    [
+      "垂直の目印",
+      "噴水の柱を目印に、カメラの傾きを決めます。"
+    ],
+    [
+      "落ちる速さ",
+      "雨の粒は、時間がたつほど、速く落ちるようにします。"
+    ],
+    [
+      "重力の方向",
+      "途中で、粒を引っぱる向きを、横に変えました。"
+    ],
+    [
+      "壁を床にする",
+      "新しい下を追いかけて、カメラも横に倒します。"
+    ],
+    [
+      "向きを戻す",
+      "傾きと雨の向きを戻すと、また最初につながります。"
+    ]
+  ],
+  "issues": [
+    "重力の切り替えは架空の演出で、雨粒は画面上の簡易計算です。"
+  ],
+  "specs": "解説 1080×1920 / 30秒 / 30fps / H.264 + AAC 48 kHz ステレオ / 13.58 MB / 日本語ナレーション",
+  "timings": [
+    [
+      "本編の描画と圧縮",
+      "18.267秒"
+    ],
+    [
+      "解説の描画と圧縮",
+      "13.361秒"
+    ]
+  ],
+  "sources_note": "EPFL fountain-P11（研究・評価用）\nhttps://documents.epfl.ch/groups/c/cv/cvlab-unit/www/data/multiview/modelFountain.html\nC. Strecha, W. von Hansen, L. Van Gool, P. Fua, U. Thoennessen, “On Benchmarking Camera Calibration and Multi-View Stereo for High Resolution Imagery”, CVPR 2008.\nBloodSpatial / Skeegan123（MIT）\nhttps://github.com/Skeegan123/bloodspatial/tree/113bd5c733cf5bb938fff953de84e72d80ae7419",
+  "ai_audio": true,
+  "paid_promotion": false
+}

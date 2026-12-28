@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 568｜重力が90度変わった世界</title>
+<meta name="description" content="水はいつも、下に落ちる。
+同じ場所で、雨が降る向きを変えてみました。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第568回　重力が90度変わった世界</h1>
+  <p class="sub">水はいつも、下に落ちる。
+同じ場所で、雨が降る向きを変えてみました。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover568.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.568.0/video-ep568.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">解説 1080×1920 / 30秒 / 30fps / H.264 + AAC 48 kHz ステレオ / 13.58 MB / 日本語ナレーション。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.568.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep567.html">第567回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>噴水の柱を基準に、雨の粒が加速する向きを90度切り替えました。少し遅れてカメラも倒し、石壁が床に見える瞬間を作っています。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>下が変わる</td><td>同じ場所で、雨が降る向きを変えてみました。</td></tr>
+    <tr><td>垂直の目印</td><td>噴水の柱を目印に、カメラの傾きを決めます。</td></tr>
+    <tr><td>落ちる速さ</td><td>雨の粒は、時間がたつほど、速く落ちるようにします。</td></tr>
+    <tr><td>重力の方向</td><td>途中で、粒を引っぱる向きを、横に変えました。</td></tr>
+    <tr><td>壁を床にする</td><td>新しい下を追いかけて、カメラも横に倒します。</td></tr>
+    <tr><td>向きを戻す</td><td>傾きと雨の向きを戻すと、また最初につながります。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-568">リポジトリの project-568 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>本編の描画と圧縮</td><td>18.267秒</td></tr>
+    <tr><td>解説の描画と圧縮</td><td>13.361秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep568-01.jpg" alt="第568回の検証フレーム"><figcaption>ep568-01</figcaption></figure>
+    <figure><img src="assets/ep568-02.jpg" alt="第568回の検証フレーム"><figcaption>ep568-02</figcaption></figure>
+    <figure><img src="assets/ep568-03.jpg" alt="第568回の検証フレーム"><figcaption>ep568-03</figcaption></figure>
+    <figure><img src="assets/ep568-04.jpg" alt="第568回の検証フレーム"><figcaption>ep568-04</figcaption></figure>
+    <figure><img src="assets/ep568-05.jpg" alt="第568回の検証フレーム"><figcaption>ep568-05</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>重力の切り替えは架空の演出で、雨粒は画面上の簡易計算です。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    EPFL fountain-P11（研究・評価用）
+https://documents.epfl.ch/groups/c/cv/cvlab-unit/www/data/multiview/modelFountain.html
+C. Strecha, W. von Hansen, L. Van Gool, P. Fua, U. Thoennessen, “On Benchmarking Camera Calibration and Multi-View Stereo for High Resolution Imagery”, CVPR 2008.
+BloodSpatial / Skeegan123（MIT）
+https://github.com/Skeegan123/bloodspatial/tree/113bd5c733cf5bb938fff953de84e72d80ae7419<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>

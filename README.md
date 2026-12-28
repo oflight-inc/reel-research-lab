@@ -3426,3 +3426,39 @@
 - 完成動画: [Release v0.564.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.564.0)（解説 1080×1920 / 60秒 / 30fps / H.264 + AAC 48 kHz ステレオ / 25.11 MB / 日本語ナレーション）
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep564.html
 - 制作過程: [project-564/](project-564/)
+
+## 第565回　世界の読み込みが間に合わない
+
+- 完成動画: [Release v0.565.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.565.0)（解説 1080×1920 / 30秒 / 30fps / H.264 + AAC 48 kHz ステレオ / 15.03 MB / 日本語ナレーション）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep565.html
+- 制作過程: [project-565/](project-565/)
+
+## 第566回　現実の解像度が落ちていく
+
+- 完成動画: [Release v0.566.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.566.0)（解説 1080×1920 / 30秒 / 30fps / H.264 + AAC 48 kHz ステレオ / 15.55 MB / 日本語ナレーション）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep566.html
+- 制作過程: [project-566/](project-566/)
+
+## 第567回　世界をアンインストールする
+
+- 完成動画: [Release v0.567.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.567.0)（解説 1080×1920 / 30秒 / 30fps / H.264 + AAC 48 kHz ステレオ / 12.34 MB / 日本語ナレーション）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep567.html
+- 制作過程: [project-567/](project-567/)
+
+## 第568回　重力が90度変わった世界
+
+- 完成動画: [Release v0.568.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.568.0)（解説 1080×1920 / 30秒 / 30fps / H.264 + AAC 48 kHz ステレオ / 13.58 MB / 日本語ナレーション）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep568.html
+- 制作過程: [project-568/](project-568/)
+
+## 第569回　写真の中にブラックホール
+
+- 完成動画: [Release v0.569.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.569.0)（解説 1080×1920 / 30秒 / 30fps / H.264 + AAC 48 kHz ステレオ / 15.43 MB / 日本語ナレーション）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep569.html
+- 制作過程: [project-569/](project-569/)
+
+## 第570回　水面の魚だけが逃げた
+
+- 完成動画: [Release v0.570.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.570.0)（解説 1080×1920 / 30秒 / 30fps / H.264 + AAC 48 kHz ステレオ / 11.76 MB / 日本語ナレーション）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep570.html
+- 制作過程: [project-570/](project-570/)

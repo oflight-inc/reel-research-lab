@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 569｜写真の中にブラックホール</title>
+<meta name="description" content="魚の口が、空間を吸い始めた。
+金色の魚の口から、景色を吸い込んでみます。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第569回　写真の中にブラックホール</h1>
+  <p class="sub">魚の口が、空間を吸い始めた。
+金色の魚の口から、景色を吸い込んでみます。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover569.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.569.0/video-ep569.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">解説 1080×1920 / 30秒 / 30fps / H.264 + AAC 48 kHz ステレオ / 15.43 MB / 日本語ナレーション。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.569.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep568.html">第568回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>金色の魚の口に渦の中心を合わせ、写真の読み出し位置を曲げました。石の点を回しながら吸い寄せ、黒い円のまわりに細い光の輪を加えています。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>口から始まる渦</td><td>金色の魚の口から、景色を吸い込んでみます。</td></tr>
+    <tr><td>吸い込み口</td><td>写真を立体に戻して、渦の中心を魚の口に合わせます。</td></tr>
+    <tr><td>光を曲げる</td><td>中心に近づくほど、写真を読む位置を大きくずらします。</td></tr>
+    <tr><td>石を粒にする</td><td>石の模様を点に切り替え、渦に沿って回します。</td></tr>
+    <tr><td>黒い円の縁</td><td>暗い中心の周りに、細い光の輪を重ねました。</td></tr>
+    <tr><td>渦を閉じる</td><td>輪が小さくなったら、元の噴水を見せます。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-569">リポジトリの project-569 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>本編の描画と圧縮</td><td>20.592秒</td></tr>
+    <tr><td>解説の描画と圧縮</td><td>12.499秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep569-01.jpg" alt="第569回の検証フレーム"><figcaption>ep569-01</figcaption></figure>
+    <figure><img src="assets/ep569-02.jpg" alt="第569回の検証フレーム"><figcaption>ep569-02</figcaption></figure>
+    <figure><img src="assets/ep569-03.jpg" alt="第569回の検証フレーム"><figcaption>ep569-03</figcaption></figure>
+    <figure><img src="assets/ep569-04.jpg" alt="第569回の検証フレーム"><figcaption>ep569-04</figcaption></figure>
+    <figure><img src="assets/ep569-05.jpg" alt="第569回の検証フレーム"><figcaption>ep569-05</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>天体の見え方を題材にしたCG表現です。物理的な天体シミュレーションではありません。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    EPFL fountain-P11（研究・評価用）
+https://documents.epfl.ch/groups/c/cv/cvlab-unit/www/data/multiview/modelFountain.html
+C. Strecha, W. von Hansen, L. Van Gool, P. Fua, U. Thoennessen, “On Benchmarking Camera Calibration and Multi-View Stereo for High Resolution Imagery”, CVPR 2008.
+BloodSpatial / Skeegan123（MIT）
+https://github.com/Skeegan123/bloodspatial/tree/113bd5c733cf5bb938fff953de84e72d80ae7419<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 565｜世界の読み込みが間に合わない</title>
+<meta name="description" content="先に着いたのは、カメラだった。
+もしも、カメラのほうが、景色より速かったら。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第565回　世界の読み込みが間に合わない</h1>
+  <p class="sub">先に着いたのは、カメラだった。
+もしも、カメラのほうが、景色より速かったら。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover565.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.565.0/video-ep565.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">解説 1080×1920 / 30秒 / 30fps / H.264 + AAC 48 kHz ステレオ / 15.03 MB / 日本語ナレーション。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.565.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep564.html">第564回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>石の凹凸に格子を投影し、仮想カメラが加速するにつれて写真から線、点へと切り替えました。ほどけた点が戻ると、光の帯を追いかけて写真が復元されます。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>写真が追いつかない</td><td>もしも、カメラのほうが、景色より速かったら。</td></tr>
+    <tr><td>同じ場所の3つの姿</td><td>噴水の写真から、立体の点と奥行きを取り出します。</td></tr>
+    <tr><td>奥行きを線にする</td><td>石の形に沿うように、格子の線を引きました。</td></tr>
+    <tr><td>写真を追い越す</td><td>カメラが加速すると、色がはがれて、点だけが残ります。</td></tr>
+    <tr><td>点を呼び戻す</td><td>散らばった点を、元の位置に向けて集めます。</td></tr>
+    <tr><td>追いつく瞬間</td><td>最後に、光の帯が通ったところから、写真の色を戻します。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-565">リポジトリの project-565 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>本編の描画と圧縮</td><td>25.495秒</td></tr>
+    <tr><td>解説の描画と圧縮</td><td>13.609秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep565-01.jpg" alt="第565回の検証フレーム"><figcaption>ep565-01</figcaption></figure>
+    <figure><img src="assets/ep565-02.jpg" alt="第565回の検証フレーム"><figcaption>ep565-02</figcaption></figure>
+    <figure><img src="assets/ep565-03.jpg" alt="第565回の検証フレーム"><figcaption>ep565-03</figcaption></figure>
+    <figure><img src="assets/ep565-04.jpg" alt="第565回の検証フレーム"><figcaption>ep565-04</figcaption></figure>
+    <figure><img src="assets/ep565-05.jpg" alt="第565回の検証フレーム"><figcaption>ep565-05</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>読み込みの遅れはCGによる演出です。ソフトの処理速度を測定した映像ではありません。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    EPFL fountain-P11（研究・評価用）
+https://documents.epfl.ch/groups/c/cv/cvlab-unit/www/data/multiview/modelFountain.html
+C. Strecha, W. von Hansen, L. Van Gool, P. Fua, U. Thoennessen, “On Benchmarking Camera Calibration and Multi-View Stereo for High Resolution Imagery”, CVPR 2008.
+BloodSpatial / Skeegan123（MIT）
+https://github.com/Skeegan123/bloodspatial/tree/113bd5c733cf5bb938fff953de84e72d80ae7419<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>
