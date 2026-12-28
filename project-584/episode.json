@@ -1,0 +1,51 @@
+{
+  "episode": 584,
+  "title": "現実世界の設計図を表示する",
+  "youtube_title": "現実世界の設計図を表示する｜BloodSpatialとCGで作る手順｜リール動画作成研究 584",
+  "youtube_description": "写真一枚の向こうに、どんな情報がある？\n\n噴水の写真と23,996点の点群、奥行きの色分け、立体に沿う格子を順番に重ねました。最後に推定した11地点の撮影位置を上からの図で紹介します。\n\n00:00 写真を読み解く\n00:05 写真をつなぐ\n00:10 空間にある点\n00:15 奥行きを色に\n00:20 撮影位置を重ねる\n00:25 もとの写真へ\n\n格子は形を読み取りやすくする演出で、測量図ではありません。写真の間の視点と奥行きの一部は補間しています。\n\n研究・評価用の写真を使った立体復元とCGの制作記録です。\nEPFL fountain-P11（研究・評価用）\nhttps://documents.epfl.ch/groups/c/cv/cvlab-unit/www/data/multiview/modelFountain.html\nC. Strecha, W. von Hansen, L. Van Gool, P. Fua, U. Thoennessen, “On Benchmarking Camera Calibration and Multi-View Stereo for High Resolution Imagery”, CVPR 2008.\nBloodSpatial / Skeegan123（MIT）\nhttps://github.com/Skeegan123/bloodspatial/tree/113bd5c733cf5bb938fff953de84e72d80ae7419\n\nナレーションにIrodori-TTSの合成音声を使用。音楽と効果音はこの作品用に合成しました。",
+  "summary": "写真一枚の向こうに、どんな情報がある？\nこの噴水が、どうやって立体に見えるのか、分解します。",
+  "changes": "噴水の写真と23,996点の点群、奥行きの色分け、立体に沿う格子を順番に重ねました。最後に推定した11地点の撮影位置を上からの図で紹介します。",
+  "how": [
+    [
+      "写真を読み解く",
+      "この噴水が、どうやって立体に見えるのか、分解します。"
+    ],
+    [
+      "写真をつなぐ",
+      "違う角度の写真から、同じ模様を探します。"
+    ],
+    [
+      "空間にある点",
+      "模様の位置を手がかりに、立体の点を作ります。"
+    ],
+    [
+      "奥行きを色に",
+      "手前と奥で色を変えて、石の形を見せます。"
+    ],
+    [
+      "撮影位置を重ねる",
+      "上から見た図に、写真を撮った場所を示します。"
+    ],
+    [
+      "もとの写真へ",
+      "最後に、線と色を重ねて、完成した景色に戻ります。"
+    ]
+  ],
+  "issues": [
+    "格子は形を読み取りやすくする演出で、測量図ではありません。写真の間の視点と奥行きの一部は補間しています。"
+  ],
+  "specs": "解説 1080×1920 / 30秒 / 30fps / H.264 + AAC 48 kHz ステレオ / 15.43 MB / 日本語ナレーション",
+  "timings": [
+    [
+      "本編の描画と圧縮",
+      "24.218秒"
+    ],
+    [
+      "解説の描画と圧縮",
+      "9.157秒"
+    ]
+  ],
+  "sources_note": "EPFL fountain-P11（研究・評価用）\nhttps://documents.epfl.ch/groups/c/cv/cvlab-unit/www/data/multiview/modelFountain.html\nC. Strecha, W. von Hansen, L. Van Gool, P. Fua, U. Thoennessen, “On Benchmarking Camera Calibration and Multi-View Stereo for High Resolution Imagery”, CVPR 2008.\nBloodSpatial / Skeegan123（MIT）\nhttps://github.com/Skeegan123/bloodspatial/tree/113bd5c733cf5bb938fff953de84e72d80ae7419",
+  "ai_audio": true,
+  "paid_promotion": false
+}

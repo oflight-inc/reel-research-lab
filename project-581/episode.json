@@ -1,0 +1,51 @@
+{
+  "episode": 581,
+  "title": "写真を何枚まで減らせる？",
+  "youtube_title": "写真を何枚まで減らせる？｜BloodSpatialとCGで作る手順｜リール動画作成研究 581",
+  "youtube_description": "一枚減らすたび、形はどう変わる？\n\nBloodSpatialのCPU版で中央の写真を残し、11枚から2枚まで1枚ずつ減らして10回復元しました。11枚では23,996点、5枚では13,425点、2枚では6,843点が得られました。\n\n00:00 写真を減らす\n00:05 中央の写真を残す\n00:10 毎回、復元し直す\n00:15 同じ場所から見る\n00:20 比べるのは点の数\n00:25 どこまで残るか\n\n点の数と形状の正確さは別の指標です。2枚でも復元できたのはこの噴水と撮影条件での結果です。\n\n研究・評価用の写真を使った立体復元とCGの制作記録です。\nEPFL fountain-P11（研究・評価用）\nhttps://documents.epfl.ch/groups/c/cv/cvlab-unit/www/data/multiview/modelFountain.html\nC. Strecha, W. von Hansen, L. Van Gool, P. Fua, U. Thoennessen, “On Benchmarking Camera Calibration and Multi-View Stereo for High Resolution Imagery”, CVPR 2008.\nBloodSpatial / Skeegan123（MIT）\nhttps://github.com/Skeegan123/bloodspatial/tree/113bd5c733cf5bb938fff953de84e72d80ae7419\n\nナレーションにIrodori-TTSの合成音声を使用。音楽と効果音はこの作品用に合成しました。",
+  "summary": "一枚減らすたび、形はどう変わる？\n同じ噴水の写真を、一枚ずつ減らしてみました。",
+  "changes": "BloodSpatialのCPU版で中央の写真を残し、11枚から2枚まで1枚ずつ減らして10回復元しました。11枚では23,996点、5枚では13,425点、2枚では6,843点が得られました。",
+  "how": [
+    [
+      "写真を減らす",
+      "同じ噴水の写真を、一枚ずつ減らしてみました。"
+    ],
+    [
+      "中央の写真を残す",
+      "真ん中を残しながら、両端の写真を順に外します。"
+    ],
+    [
+      "毎回、復元し直す",
+      "枚数を変えるたびに、立体の点を作り直しました。"
+    ],
+    [
+      "同じ場所から見る",
+      "真ん中のカメラから、それぞれの点を見比べます。"
+    ],
+    [
+      "比べるのは点の数",
+      "数が減った場所では、細かい模様がまばらになります。"
+    ],
+    [
+      "どこまで残るか",
+      "最後は二枚です。できた点の数を比べてみましょう。"
+    ]
+  ],
+  "issues": [
+    "点の数と形状の正確さは別の指標です。2枚でも復元できたのはこの噴水と撮影条件での結果です。"
+  ],
+  "specs": "解説 1080×1920 / 30秒 / 30fps / H.264 + AAC 48 kHz ステレオ / 10.62 MB / 日本語ナレーション",
+  "timings": [
+    [
+      "本編の描画と圧縮",
+      "7.402秒"
+    ],
+    [
+      "解説の描画と圧縮",
+      "8.304秒"
+    ]
+  ],
+  "sources_note": "EPFL fountain-P11（研究・評価用）\nhttps://documents.epfl.ch/groups/c/cv/cvlab-unit/www/data/multiview/modelFountain.html\nC. Strecha, W. von Hansen, L. Van Gool, P. Fua, U. Thoennessen, “On Benchmarking Camera Calibration and Multi-View Stereo for High Resolution Imagery”, CVPR 2008.\nBloodSpatial / Skeegan123（MIT）\nhttps://github.com/Skeegan123/bloodspatial/tree/113bd5c733cf5bb938fff953de84e72d80ae7419",
+  "ai_audio": true,
+  "paid_promotion": false
+}

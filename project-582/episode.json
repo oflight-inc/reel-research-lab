@@ -1,0 +1,51 @@
+{
+  "episode": 582,
+  "title": "写真に写っていない場所はどうなる？",
+  "youtube_title": "写真に写っていない場所はどうなる？｜BloodSpatialとCGで作る手順｜リール動画作成研究 582",
+  "youtube_description": "カメラが、写真の外に出る。\n\n片側の端の2枚から見える面を仮想カメラに投影し、視点を外側まで移動しました。2枚からの投影で色が届かない画素をオレンジ色の斜線で示しています。\n\n00:00 見えないところ\n00:05 端の写真\n00:10 奥行きで移す\n00:15 新しく見える面\n00:20 空白を見せる\n00:25 内側から見直す\n\n斜線はこの2枚の投影で空いた場所です。11枚すべてから見えないという意味ではありません。奥行きマップには補間が含まれます。\n\n研究・評価用の写真を使った立体復元とCGの制作記録です。\nEPFL fountain-P11（研究・評価用）\nhttps://documents.epfl.ch/groups/c/cv/cvlab-unit/www/data/multiview/modelFountain.html\nC. Strecha, W. von Hansen, L. Van Gool, P. Fua, U. Thoennessen, “On Benchmarking Camera Calibration and Multi-View Stereo for High Resolution Imagery”, CVPR 2008.\nBloodSpatial / Skeegan123（MIT）\nhttps://github.com/Skeegan123/bloodspatial/tree/113bd5c733cf5bb938fff953de84e72d80ae7419\n\nナレーションにIrodori-TTSの合成音声を使用。音楽と効果音はこの作品用に合成しました。",
+  "summary": "カメラが、写真の外に出る。\n写真の外まで、カメラを動かしてみました。",
+  "changes": "片側の端の2枚から見える面を仮想カメラに投影し、視点を外側まで移動しました。2枚からの投影で色が届かない画素をオレンジ色の斜線で示しています。",
+  "how": [
+    [
+      "見えないところ",
+      "写真の外まで、カメラを動かしてみました。"
+    ],
+    [
+      "端の写真",
+      "いちばん端の写真を選んで、写っている範囲を調べます。"
+    ],
+    [
+      "奥行きで移す",
+      "写真の色を、奥行きに合わせて移動します。"
+    ],
+    [
+      "新しく見える面",
+      "カメラを横に動かすと、色が届かない場所ができます。"
+    ],
+    [
+      "空白を見せる",
+      "両方の写真で色が届かない場所を、斜めの線で示します。"
+    ],
+    [
+      "内側から見直す",
+      "もとの視点に戻ると、空白が小さくなります。"
+    ]
+  ],
+  "issues": [
+    "斜線はこの2枚の投影で空いた場所です。11枚すべてから見えないという意味ではありません。奥行きマップには補間が含まれます。"
+  ],
+  "specs": "解説 1080×1920 / 30秒 / 30fps / H.264 + AAC 48 kHz ステレオ / 12.82 MB / 日本語ナレーション",
+  "timings": [
+    [
+      "本編の描画と圧縮",
+      "14.335秒"
+    ],
+    [
+      "解説の描画と圧縮",
+      "8.013秒"
+    ]
+  ],
+  "sources_note": "EPFL fountain-P11（研究・評価用）\nhttps://documents.epfl.ch/groups/c/cv/cvlab-unit/www/data/multiview/modelFountain.html\nC. Strecha, W. von Hansen, L. Van Gool, P. Fua, U. Thoennessen, “On Benchmarking Camera Calibration and Multi-View Stereo for High Resolution Imagery”, CVPR 2008.\nBloodSpatial / Skeegan123（MIT）\nhttps://github.com/Skeegan123/bloodspatial/tree/113bd5c733cf5bb938fff953de84e72d80ae7419",
+  "ai_audio": true,
+  "paid_promotion": false
+}
