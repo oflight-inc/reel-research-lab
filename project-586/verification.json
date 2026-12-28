@@ -1,0 +1,186 @@
+{
+  "video": {
+    "sha256": "70d0a285ba6cb5a6f7271691f394a8a2fe1a390ccc91c3be681504df85442ec4",
+    "width": 1080,
+    "height": 1920,
+    "codec": "h264",
+    "fps": 30.0,
+    "frames": 1080,
+    "video_seconds": 36.0,
+    "container_seconds": 36.0,
+    "audio": "aac",
+    "sample_rate": 48000,
+    "channels": 2,
+    "integrated_lufs": -15.8,
+    "true_peak_dbtp": -4.1,
+    "decode_seconds": 2.06,
+    "bytes": 37745269,
+    "ai_audio": false,
+    "paid_promotion": false
+  },
+  "making": {
+    "sha256": "3ebcdff4ceea1db12c6fd134e9170fab7e27747d2b9067e0ec7fd0049c72f26f",
+    "width": 1080,
+    "height": 1920,
+    "codec": "h264",
+    "fps": 30.0,
+    "frames": 1800,
+    "video_seconds": 60.0,
+    "container_seconds": 60.0,
+    "audio": "aac",
+    "sample_rate": 48000,
+    "channels": 2,
+    "integrated_lufs": -15.8,
+    "true_peak_dbtp": -5.2,
+    "decode_seconds": 2.459,
+    "bytes": 36658998,
+    "ai_audio": true,
+    "paid_promotion": false
+  },
+  "game": {
+    "file": "project/source/SORANOWA-II.html",
+    "sha256": "cd50de154148310fb04c7a7530c5a85314e9e9573442928c4272e66835476149",
+    "tested": "Windows Chrome / WebGL2 / local file",
+    "species": 20,
+    "guardians": 4,
+    "evolution_tested": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "evolution_log": "forms.log",
+    "offline_test": "review.log",
+    "quest_test": "test.log"
+  },
+  "reconstruction": [
+    {
+      "views": 11,
+      "points": 2339,
+      "kept": 2258,
+      "camera_rms": 0.016394324898657293,
+      "median_px": 0.15314987868092914
+    },
+    {
+      "views": 11,
+      "points": 3380,
+      "kept": 3293,
+      "camera_rms": 0.00964177939628935,
+      "median_px": 0.12452617779476186
+    },
+    {
+      "views": 11,
+      "points": 1941,
+      "kept": 1620,
+      "camera_rms": 0.0284121034862288,
+      "median_px": 0.12432684625955132
+    },
+    {
+      "views": 11,
+      "points": 2873,
+      "kept": 2750,
+      "camera_rms": 0.01325440223316471,
+      "median_px": 0.13446842596165173
+    },
+    {
+      "views": 11,
+      "points": 3279,
+      "kept": 3189,
+      "camera_rms": 0.012842758377851501,
+      "median_px": 0.12256956686478582
+    },
+    {
+      "views": 11,
+      "points": 3053,
+      "kept": 2977,
+      "camera_rms": 0.0074738130499975965,
+      "median_px": 0.11433211606921506
+    },
+    {
+      "views": 11,
+      "points": 3467,
+      "kept": 3397,
+      "camera_rms": 0.00676357133074037,
+      "median_px": 0.10822031381060851
+    },
+    {
+      "views": 11,
+      "points": 2813,
+      "kept": 2773,
+      "camera_rms": 0.015880410402499028,
+      "median_px": 0.1145667460916874
+    },
+    {
+      "views": 11,
+      "points": 3107,
+      "kept": 3079,
+      "camera_rms": 0.013138672106516744,
+      "median_px": 0.1285232121134667
+    },
+    {
+      "views": 11,
+      "points": 2780,
+      "kept": 2753,
+      "camera_rms": 0.011854373477887977,
+      "median_px": 0.13120663874118751
+    },
+    {
+      "views": 11,
+      "points": 3479,
+      "kept": 3353,
+      "camera_rms": 0.013851329760172495,
+      "median_px": 0.13107758984180978
+    },
+    {
+      "views": 11,
+      "points": 2818,
+      "kept": 2794,
+      "camera_rms": 0.027274540416543248,
+      "median_px": 0.1139699003335776
+    },
+    {
+      "views": 11,
+      "points": 2742,
+      "kept": 2686,
+      "camera_rms": 0.013735770058844587,
+      "median_px": 0.08978785809011781
+    },
+    {
+      "views": 11,
+      "points": 3863,
+      "kept": 3759,
+      "camera_rms": 0.00650699055983942,
+      "median_px": 0.12190424782580869
+    },
+    {
+      "views": 11,
+      "points": 2844,
+      "kept": 2827,
+      "camera_rms": 0.019307734961942834,
+      "median_px": 0.13482749081162276
+    },
+    {
+      "views": 11,
+      "points": 2943,
+      "kept": 2840,
+      "camera_rms": 0.023249428513334804,
+      "median_px": 0.11773572507614469
+    }
+  ]
+}

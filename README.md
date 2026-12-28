@@ -3552,3 +3552,9 @@
 - 完成動画: [Release v0.585.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.585.0)（解説 1080×1920 / 50秒 / 30fps / H.264・AAC 48kHz ステレオ / 日本語ナレーション）
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep585.html
 - 制作過程: [project-585/](project-585/)
+
+## 第586回　ソラノワ Ⅱ｜四島の守り手
+
+- 完成動画: [Release v0.586.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.586.0)（解説 1080×1920 / 60秒 / 30fps / H.264・AAC 48kHz ステレオ / 日本語ナレーション）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep586.html
+- 制作過程: [project-586/](project-586/)
