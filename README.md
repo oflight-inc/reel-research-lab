@@ -3570,3 +3570,9 @@
 - 完成動画: [Release v0.588.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.588.0)（解説 1080×1920 / 60秒 / 30fps / H.264・AAC 48kHz ステレオ / 日本語ナレーション）
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep588.html
 - 制作過程: [project-588/](project-588/)
+
+## 第589回　ソラノワ Ⅴ｜波の向こうへ
+
+- 完成動画: [Release v0.589.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.589.0)（解説 1080×1920 / 60秒 / 30fps / H.264・AAC 48kHz ステレオ / 日本語ナレーション）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep589.html
+- 制作過程: [project-589/](project-589/)

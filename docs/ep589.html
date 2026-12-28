@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 589｜ソラノワ Ⅴ｜波の向こうへ</title>
+<meta name="description" content="船からそのまま潜って、赤い火口を泳ぐヒバナウオと出会う。\n青い結晶の洞窟を抜け、相棒と光の差す海面へ。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第589回　ソラノワ Ⅴ｜波の向こうへ</h1>
+  <p class="sub">船からそのまま潜って、赤い火口を泳ぐヒバナウオと出会う。\n青い結晶の洞窟を抜け、相棒と光の差す海面へ。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover589.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.589.0/video-ep589.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">解説 1080×1920 / 60秒 / 30fps / H.264・AAC 48kHz ステレオ / 日本語ナレーション。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.589.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep588.html">第588回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>第588回は潜ると最寄りの海域に移る仕組みでした。今作は６海域を同じ海底につなぎ、船を降りた位置から潜り、泳いだ先で乗船できます。海底火山と深海洞窟が加わり、図鑑は36種から44種になりました。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>水面をくぐる</td><td>船とダイバーが同じ座標を使い、視点の位置と向きを滑らかにつなぎます。波は両側から描き、カメラが水面を通る際は透明度を変えます。</td></tr>
+    <tr><td>海底に光を置く</td><td>火山と洞窟に４つずつ模型を作り、11方向から撮影。BloodSpatialで得た点群をカメラの配置で合わせ、模型の近くに残る点を発光させました。</td></tr>
+    <tr><td>洞窟を抜ける</td><td>岩の天井には上下に通り抜けられない帯を設け、自動帰船のときは開口部まで泳いでから浮上します。</td></tr>
+    <tr><td>８種の出会い</td><td>生き物ごとに深さを設定し、上下を含む距離で対戦の可否を判定。バトルに勝つと図鑑から相棒を交代できます。</td></tr>
+    <tr><td>撮影と検証</td><td>潜水と浮上を各255コマ続けて収録し、位置と水深を検査。全44種を仲間にするテストと進化表示のテストも行いました。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-589">リポジトリの project-589 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>本編の合成と圧縮</td><td>21.3秒</td></tr>
+    <tr><td>解説の合成と圧縮</td><td>77.959秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep589-01.jpg" alt="第589回の検証フレーム"><figcaption>ep589-01</figcaption></figure>
+    <figure><img src="assets/ep589-02.jpg" alt="第589回の検証フレーム"><figcaption>ep589-02</figcaption></figure>
+    <figure><img src="assets/ep589-03.jpg" alt="第589回の検証フレーム"><figcaption>ep589-03</figcaption></figure>
+    <figure><img src="assets/ep589-04.jpg" alt="第589回の検証フレーム"><figcaption>ep589-04</figcaption></figure>
+    <figure><img src="assets/ep589-05.jpg" alt="第589回の検証フレーム"><figcaption>ep589-05</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>海上と海中は連続しています。４島への上陸は従来どおり個別の陸上マップです。</li>
+    <li>セーブは前作と分離しています。Windows版Chromeで検証し、スマートフォン実機は未確認です。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    BloodSpatial / Skeegan123（MIT）
+https://github.com/Skeegan123/bloodspatial/tree/113bd5c733cf5bb938fff953de84e72d80ae7419
+Three.js（MIT）
+https://github.com/mrdoob/three.js
+第585〜588回の自作CGを基に、火山や洞窟の模型と生き物を制作。撮影素材はゲームの3D空間と仮想カメラで作成し、音楽や効果音も独自に合成しました。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>
