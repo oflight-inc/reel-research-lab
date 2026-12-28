@@ -141,6 +141,7 @@
 ## 第17回　筋トレの仕組みを骨から描く｜力こぶが動く図解アニメ
 
 - 完成動画: [Release v0.17.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.17.0)（1080×1920 / 55秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 8.71 MB）
+- YouTube Shorts: https://youtube.com/shorts/fha2H-J9wPY
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep17.html
 - 制作過程: [project-17/](project-17/)
 
