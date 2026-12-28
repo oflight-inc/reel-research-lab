@@ -3546,3 +3546,9 @@
 - 完成動画: [Release v0.584.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.584.0)（解説 1080×1920 / 30秒 / 30fps / H.264 + AAC 48 kHz ステレオ / 15.43 MB / 日本語ナレーション）
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep584.html
 - 制作過程: [project-584/](project-584/)
+
+## 第585回　ソラノワ｜星をつなぐ島
+
+- 完成動画: [Release v0.585.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.585.0)（解説 1080×1920 / 50秒 / 30fps / H.264・AAC 48kHz ステレオ / 日本語ナレーション）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep585.html
+- 制作過程: [project-585/](project-585/)

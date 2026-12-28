@@ -1,0 +1,78 @@
+{
+  "video": {
+    "sha256": "dda10786ab35ebc8f906583170fb20bd3a67b1dc86cb70b5ae210defc57eee11",
+    "width": 1080,
+    "height": 1920,
+    "codec": "h264",
+    "fps": 30.0,
+    "frames": 900,
+    "video_seconds": 30.0,
+    "container_seconds": 30.0,
+    "audio": "aac",
+    "sample_rate": 48000,
+    "channels": 2,
+    "integrated_lufs": -15.8,
+    "true_peak_dbtp": -4.8,
+    "decode_seconds": 1.561,
+    "bytes": 21084471,
+    "ai_audio": false,
+    "paid_promotion": false
+  },
+  "making": {
+    "sha256": "0c1df21349bbc503c38f19d2058e369b42ab8ee2f08cccb7aa913ecac4c5c1b1",
+    "width": 1080,
+    "height": 1920,
+    "codec": "h264",
+    "fps": 30.0,
+    "frames": 1500,
+    "video_seconds": 50.0,
+    "container_seconds": 50.0,
+    "audio": "aac",
+    "sample_rate": 48000,
+    "channels": 2,
+    "integrated_lufs": -15.8,
+    "true_peak_dbtp": -5.2,
+    "decode_seconds": 2.01,
+    "bytes": 27131029,
+    "ai_audio": true,
+    "paid_promotion": false
+  },
+  "game": {
+    "file": "project/source/SORANOWA.html",
+    "sha256": "4413404c33973bb748b8d93ba6a766a06546b17004f78ecd9117563cec5f0731",
+    "tested": "Windows Chrome / WebGL2 / local file",
+    "species": 8,
+    "offline_test": "normal2.log",
+    "quest_test": "quest.log"
+  },
+  "reconstruction": [
+    {
+      "views": 11,
+      "points": 2339,
+      "kept": 2258,
+      "camera_rms": 0.016394324898657293,
+      "median_px": 0.15314987868092914
+    },
+    {
+      "views": 11,
+      "points": 3380,
+      "kept": 3293,
+      "camera_rms": 0.00964177939628935,
+      "median_px": 0.12452617779476186
+    },
+    {
+      "views": 11,
+      "points": 1941,
+      "kept": 1620,
+      "camera_rms": 0.0284121034862288,
+      "median_px": 0.12432684625955132
+    },
+    {
+      "views": 11,
+      "points": 2873,
+      "kept": 2750,
+      "camera_rms": 0.01325440223316471,
+      "median_px": 0.13446842596165173
+    }
+  ]
+}

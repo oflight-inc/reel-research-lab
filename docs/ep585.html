@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 585｜ソラノワ｜星をつなぐ島</title>
+<meta name="description" content="葉の耳を持つ相棒と島を歩き、音を合わせて仲間を集める。風車や木を包む光は、44枚のCGから復元した点です。
+３つの灯をともすと、北の星の門にいる竜と交流できます。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第585回　ソラノワ｜星をつなぐ島</h1>
+  <p class="sub">葉の耳を持つ相棒と島を歩き、音を合わせて仲間を集める。風車や木を包む光は、44枚のCGから復元した点です。
+３つの灯をともすと、北の星の門にいる竜と交流できます。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover585.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.585.0/video-ep585.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">解説 1080×1920 / 50秒 / 30fps / H.264・AAC 48kHz ステレオ / 日本語ナレーション。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.585.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep584.html">第584回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>今回は自作CGを４組に分けて撮影。位置合わせした点を歩いて周れる島に配置し、仲間との交流に合わせて点灯させた。「星見鏡」では点だけの状態と元の立体を比較できる。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>島の造形</td><td>Three.jsで４つの目印と８種の生き物を造形。地面の高さを歩行、木や草の配置に共用。</td></tr>
+    <tr><td>仮想撮影と復元</td><td>４組を各11枚撮影し、BloodSpatialのCPU処理で10,533点を取得。</td></tr>
+    <tr><td>座標合わせ</td><td>仮想カメラの位置に復元カメラの位置を合わせ、同じ変換を点に適用。高さと半径で9,921点に絞った。</td></tr>
+    <tr><td>ゲーム化</td><td>３地域を好きな順で訪れ、奏でる・聴く・共鳴を選んで仲間を増やす。各地の光と図鑑は進行に連動。</td></tr>
+    <tr><td>映像と音</td><td>撮影用カメラで縦向きに描画。日本語の声は解説のみ。FFmpegで２本を圧縮し、全編を復号。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-585">リポジトリの project-585 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>本編の合成・圧縮</td><td>16.028秒</td></tr>
+    <tr><td>解説の合成・圧縮</td><td>18.68秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep585-01.jpg" alt="第585回の検証フレーム"><figcaption>ep585-01</figcaption></figure>
+    <figure><img src="assets/ep585-02.jpg" alt="第585回の検証フレーム"><figcaption>ep585-02</figcaption></figure>
+    <figure><img src="assets/ep585-03.jpg" alt="第585回の検証フレーム"><figcaption>ep585-03</figcaption></figure>
+    <figure><img src="assets/ep585-04.jpg" alt="第585回の検証フレーム"><figcaption>ep585-04</figcaption></figure>
+    <figure><img src="assets/ep585-05.jpg" alt="第585回の検証フレーム"><figcaption>ep585-05</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>１つの島で完結する短編です。点の密度は画像の模様や角度で異なり、見えなかった裏側には点が少なくなります。</li>
+    <li>ゲームの保存はブラウザーに依存します。別端末への同期はありません。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    BloodSpatial / Skeegan123（MIT）
+https://github.com/Skeegan123/bloodspatial/tree/113bd5c733cf5bb938fff953de84e72d80ae7419
+Three.js（MIT）
+https://github.com/mrdoob/three.js
+島、建物、キャラクター、復元用の画像は本作用の自作CGです。音楽と効果音はプログラムで合成しました。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>
