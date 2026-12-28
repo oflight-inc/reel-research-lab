@@ -4869,6 +4869,15 @@
    "script.md": 1782,
    "video.mp4": 23550099
   },
+  "ep585": {
+   "cover.jpg": 519616,
+   "episode.json": 3489,
+   "project/README.md": 4318,
+   "project/making.mp4": 27131029,
+   "project/verification.json": 1963,
+   "script.md": 3190,
+   "video.mp4": 21084471
+  },
   "ep59": {
    "cover.jpg": 875185,
    "episode.json": 4298,
@@ -10777,6 +10786,14 @@
     "project/licenses/Irodori/Semantic-DACVAE-LICENSE": 1470,
     "project/licenses/Irodori/llm-jp-3-150m-LICENSE": 11507
    },
+   "ep585": {
+    "project/licenses/BloodSpatial-MIT.txt": 1088,
+    "project/licenses/Irodori/Irodori-TTS-LICENSE": 1178,
+    "project/licenses/Irodori/NOTICE": 1231,
+    "project/licenses/Irodori/Semantic-DACVAE-LICENSE": 1470,
+    "project/licenses/Irodori/llm-jp-3-150m-LICENSE": 11507,
+    "project/licenses/Three-MIT.txt": 1081
+   },
    "ep59": {
     "project/Issen.hipnc": 248173,
     "project/work/cue.json": 55,
@@ -11772,7 +11789,7 @@
   },
   "legacy": {}
  },
- "generated_at": "2026-12-28T16:06:39+09:00",
+ "generated_at": "2026-12-28T16:38:11+09:00",
  "legacy": {
   "ep01": {
    "cover.jpg": 278489,
