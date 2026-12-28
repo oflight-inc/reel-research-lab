@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 562｜写真の、奥へ。5枚から噴水を立体復元</title>
+<meta name="description" content="金色の魚に近づくと、水盤の縁はどう動く？
+5枚の写真が13,425点になる過程と、点を元の写真に戻してずれを調べる方法を紹介します。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第562回　写真の、奥へ。5枚から噴水を立体復元</h1>
+  <p class="sub">金色の魚に近づくと、水盤の縁はどう動く？
+5枚の写真が13,425点になる過程と、点を元の写真に戻してずれを調べる方法を紹介します。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover562.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.562.0/video-ep562.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">解説 1080×1920 / 50秒 / 30fps / H.264 + AAC 48 kHz ステレオ / 24.74 MB / 日本語ナレーション。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.562.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep561.html">第561回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>今回は複数の実写写真から奥行きを推定。見せ方を、推定点・補間した三角形・写真を重ねた面の3段階に分けました。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>準備</td><td>公式のWindows用手順で復元用と閲覧用の実行ファイルをビルドし、EPFLの写真5枚と別保管のカメラ参照値を照合。</td></tr>
+    <tr><td>CPU復元</td><td>8スレッドで5地点を登録し、41,102観測から13,425点を復元。</td></tr>
+    <tr><td>検証</td><td>公式のscore.pyで採点。再投影誤差の中央値は処理画像上で0.082画素。Studio用に変換した座標も照合。</td></tr>
+    <tr><td>映像化</td><td>水盤の境界を補助点で整え、三角形の面に正面写真を投影。仮想カメラを横に動かしながら前進。</td></tr>
+    <tr><td>音と仕上げ</td><td>自作のシャッター音と水滴音を重ね、解説はIrodori男性Bで収録。FFmpegで両方を全編復号。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-562">リポジトリの project-562 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>bsfm リリースビルド</td><td>101.075秒</td></tr>
+    <tr><td>Studio リリースビルド</td><td>59.146秒</td></tr>
+    <tr><td>写真5枚のCPU復元（1回）</td><td>0.922秒</td></tr>
+    <tr><td>本編の描画と圧縮</td><td>12.732秒</td></tr>
+    <tr><td>解説の描画と圧縮</td><td>16.836秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep562-video_f0000_00.00s.jpg" alt="第562回の検証フレーム"><figcaption>ep562-video_f0000_00.00s</figcaption></figure>
+    <figure><img src="assets/ep562-video_f0120_04.00s.jpg" alt="第562回の検証フレーム"><figcaption>ep562-video_f0120_04.00s</figcaption></figure>
+    <figure><img src="assets/ep562-video_f0267_08.90s.jpg" alt="第562回の検証フレーム"><figcaption>ep562-video_f0267_08.90s</figcaption></figure>
+    <figure><img src="assets/ep562-video_f0331_11.03s.jpg" alt="第562回の検証フレーム"><figcaption>ep562-video_f0331_11.03s</figcaption></figure>
+    <figure><img src="assets/ep562-video_f0486_16.20s.jpg" alt="第562回の検証フレーム"><figcaption>ep562-video_f0486_16.20s</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>水面や縁の一部は補間で補ったため、斜めから見ると模様が少し伸びます。</li>
+    <li>写真に写らない裏面、実寸、360度動画の処理は検証していません。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    EPFL fountain-P11（研究・評価用）
+https://documents.epfl.ch/groups/c/cv/cvlab-unit/www/data/multiview/modelFountain.html
+C. Strecha, W. von Hansen, L. Van Gool, P. Fua, U. Thoennessen, “On Benchmarking Camera Calibration and Multi-View Stereo for High Resolution Imagery”, CVPR 2008.
+BloodSpatial / Skeegan123（MIT）
+https://github.com/Skeegan123/bloodspatial/tree/113bd5c733cf5bb938fff953de84e72d80ae7419<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>

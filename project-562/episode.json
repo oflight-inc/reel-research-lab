@@ -1,0 +1,60 @@
+{
+  "episode": 562,
+  "title": "写真の、奥へ。5枚から噴水を立体復元",
+  "youtube_title": "5枚の写真から噴水の中へ。BloodSpatialで立体復元する手順｜リール動画作成研究 562",
+  "youtube_description": "同じ噴水を写した5枚の写真から、金色の魚と手前の水盤の距離感を取り戻せるでしょうか。\n\nWindowsでBloodSpatialをビルドし、公式サンプルの写真をCPUで処理しました。別の角度にも写る模様を探し、カメラの位置と13,425点の座標を推定。写真に点を戻して、位置のずれも調べます。\n\n00:00 写真の中へ\n00:05 噴水を写した5枚\n00:10 Windows版のビルド\n00:15 CPUで復元\n00:20 写真の対応点\n00:25 撮影位置を上から見る\n00:30 点群の確認\n00:35 元の写真とのずれ\n00:40 点の間を補い、写真を投影\n00:45 手前の縁と奥の魚の動き\n\n研究・評価の記録です。復元時間はこのPCでコマンドを1回実行した値です。再投影誤差は処理画像上でのずれを示します。動画では見える側の面を補間し、正面の写真を重ねてCGのカメラを動かしました。補間した形状の精度や裏側の形は未検証です。\n\nEPFL fountain-P11（研究・評価用）\nhttps://documents.epfl.ch/groups/c/cv/cvlab-unit/www/data/multiview/modelFountain.html\nC. Strecha, W. von Hansen, L. Van Gool, P. Fua, U. Thoennessen, “On Benchmarking Camera Calibration and Multi-View Stereo for High Resolution Imagery”, CVPR 2008.\nBloodSpatial / Skeegan123（MIT）\nhttps://github.com/Skeegan123/bloodspatial/tree/113bd5c733cf5bb938fff953de84e72d80ae7419\n\n日本語ナレーションはIrodori-TTSの合成音声です。音楽・効果音は自作です。",
+  "summary": "金色の魚に近づくと、水盤の縁はどう動く？\n5枚の写真が13,425点になる過程と、点を元の写真に戻してずれを調べる方法を紹介します。",
+  "specs": "解説 1080×1920 / 50秒 / 30fps / H.264 + AAC 48 kHz ステレオ / 24.74 MB / 日本語ナレーション",
+  "changes": "今回は複数の実写写真から奥行きを推定。見せ方を、推定点・補間した三角形・写真を重ねた面の3段階に分けました。",
+  "how": [
+    [
+      "準備",
+      "公式のWindows用手順で復元用と閲覧用の実行ファイルをビルドし、EPFLの写真5枚と別保管のカメラ参照値を照合。"
+    ],
+    [
+      "CPU復元",
+      "8スレッドで5地点を登録し、41,102観測から13,425点を復元。"
+    ],
+    [
+      "検証",
+      "公式のscore.pyで採点。再投影誤差の中央値は処理画像上で0.082画素。Studio用に変換した座標も照合。"
+    ],
+    [
+      "映像化",
+      "水盤の境界を補助点で整え、三角形の面に正面写真を投影。仮想カメラを横に動かしながら前進。"
+    ],
+    [
+      "音と仕上げ",
+      "自作のシャッター音と水滴音を重ね、解説はIrodori男性Bで収録。FFmpegで両方を全編復号。"
+    ]
+  ],
+  "timings": [
+    [
+      "bsfm リリースビルド",
+      "101.075秒"
+    ],
+    [
+      "Studio リリースビルド",
+      "59.146秒"
+    ],
+    [
+      "写真5枚のCPU復元（1回）",
+      "0.922秒"
+    ],
+    [
+      "本編の描画と圧縮",
+      "12.732秒"
+    ],
+    [
+      "解説の描画と圧縮",
+      "16.836秒"
+    ]
+  ],
+  "issues": [
+    "水面や縁の一部は補間で補ったため、斜めから見ると模様が少し伸びます。",
+    "写真に写らない裏面、実寸、360度動画の処理は検証していません。"
+  ],
+  "sources_note": "EPFL fountain-P11（研究・評価用）\nhttps://documents.epfl.ch/groups/c/cv/cvlab-unit/www/data/multiview/modelFountain.html\nC. Strecha, W. von Hansen, L. Van Gool, P. Fua, U. Thoennessen, “On Benchmarking Camera Calibration and Multi-View Stereo for High Resolution Imagery”, CVPR 2008.\nBloodSpatial / Skeegan123（MIT）\nhttps://github.com/Skeegan123/bloodspatial/tree/113bd5c733cf5bb938fff953de84e72d80ae7419",
+  "ai_audio": true,
+  "paid_promotion": false
+}

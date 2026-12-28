@@ -3408,3 +3408,9 @@
 - 完成動画: [Release v0.561.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.561.0)（1080×1920 / 24秒 / 30fps / H.264 + AAC / 48kHz ステレオ）
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep561.html
 - 制作過程: [project-561/](project-561/)
+
+## 第562回　写真の、奥へ。5枚から噴水を立体復元
+
+- 完成動画: [Release v0.562.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.562.0)（解説 1080×1920 / 50秒 / 30fps / H.264 + AAC 48 kHz ステレオ / 24.74 MB / 日本語ナレーション）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep562.html
+- 制作過程: [project-562/](project-562/)
