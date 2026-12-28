@@ -1,0 +1,51 @@
+{
+  "episode": 573,
+  "title": "金色の魚の目の中へ",
+  "youtube_title": "金色の魚の目の中へ｜BloodSpatialとCGで作る手順｜リール動画作成研究 573",
+  "youtube_description": "瞳の奥にも、もう一匹。\n\n片目の中心を写真で指定し、3Dの位置から画面上に投影しました。円形の窓を広げ、その内側に同じ噴水を表示して2回くぐります。\n\n00:00 瞳の奥の世界\n00:05 目の位置を測る\n00:10 視点を合わせる\n00:15 小さな窓\n00:20 画面を入れ替える\n00:25 どこまでも続く\n\n目の中の景色はCG合成です。写真の拡大により接写時に細部がぼけます。\n\n研究・評価用の写真を使った立体復元とCGの制作記録です。\nEPFL fountain-P11（研究・評価用）\nhttps://documents.epfl.ch/groups/c/cv/cvlab-unit/www/data/multiview/modelFountain.html\nC. Strecha, W. von Hansen, L. Van Gool, P. Fua, U. Thoennessen, “On Benchmarking Camera Calibration and Multi-View Stereo for High Resolution Imagery”, CVPR 2008.\nBloodSpatial / Skeegan123（MIT）\nhttps://github.com/Skeegan123/bloodspatial/tree/113bd5c733cf5bb938fff953de84e72d80ae7419\n\nナレーションにIrodori-TTSの合成音声を使用。音楽と効果音はこの作品用に合成しました。",
+  "summary": "瞳の奥にも、もう一匹。\n魚の目の中にも、同じ噴水を入れてみました。",
+  "changes": "片目の中心を写真で指定し、3Dの位置から画面上に投影しました。円形の窓を広げ、その内側に同じ噴水を表示して2回くぐります。",
+  "how": [
+    [
+      "瞳の奥の世界",
+      "魚の目の中にも、同じ噴水を入れてみました。"
+    ],
+    [
+      "目の位置を測る",
+      "正面の写真で、片方の目の中心を決めます。"
+    ],
+    [
+      "視点を合わせる",
+      "立体の噴水に寄りながら、目を画面の中央に運びます。"
+    ],
+    [
+      "小さな窓",
+      "目の形に合わせた窓に、もうひとつの景色を入れます。"
+    ],
+    [
+      "画面を入れ替える",
+      "窓が画面より大きくなったら、内側の景色に切り替えます。"
+    ],
+    [
+      "どこまでも続く",
+      "同じ動きを二度繰り返して、終わりを隠しました。"
+    ]
+  ],
+  "issues": [
+    "目の中の景色はCG合成です。写真の拡大により接写時に細部がぼけます。"
+  ],
+  "specs": "解説 1080×1920 / 30秒 / 30fps / H.264 + AAC 48 kHz ステレオ / 11.23 MB / 日本語ナレーション",
+  "timings": [
+    [
+      "本編の描画と圧縮",
+      "24.182秒"
+    ],
+    [
+      "解説の描画と圧縮",
+      "10.877秒"
+    ]
+  ],
+  "sources_note": "EPFL fountain-P11（研究・評価用）\nhttps://documents.epfl.ch/groups/c/cv/cvlab-unit/www/data/multiview/modelFountain.html\nC. Strecha, W. von Hansen, L. Van Gool, P. Fua, U. Thoennessen, “On Benchmarking Camera Calibration and Multi-View Stereo for High Resolution Imagery”, CVPR 2008.\nBloodSpatial / Skeegan123（MIT）\nhttps://github.com/Skeegan123/bloodspatial/tree/113bd5c733cf5bb938fff953de84e72d80ae7419",
+  "ai_audio": true,
+  "paid_promotion": false
+}

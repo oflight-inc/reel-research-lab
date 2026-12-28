@@ -1,0 +1,51 @@
+{
+  "episode": 572,
+  "title": "噴水を作った11枚の記憶",
+  "youtube_title": "噴水を作った11枚の記憶｜BloodSpatialとCGで作る手順｜リール動画作成研究 572",
+  "youtube_description": "最初の一枚は、どこにあった？\n\n復元した撮影位置を上から見た図に変換し、実際の写真11枚を対応する場所に置きました。中央の写真を引き伸ばして噴水の前に戻ります。\n\n00:00 写真の置き場所\n00:05 撮影位置を読む\n00:10 点を残す\n00:15 写真を並べる\n00:20 線を結ぶ\n00:25 正面へ戻る\n\nカメラ位置は推定値です。写真に付けた番号は元データの0000から0010を1から11に読み替えたものです。\n\n研究・評価用の写真を使った立体復元とCGの制作記録です。\nEPFL fountain-P11（研究・評価用）\nhttps://documents.epfl.ch/groups/c/cv/cvlab-unit/www/data/multiview/modelFountain.html\nC. Strecha, W. von Hansen, L. Van Gool, P. Fua, U. Thoennessen, “On Benchmarking Camera Calibration and Multi-View Stereo for High Resolution Imagery”, CVPR 2008.\nBloodSpatial / Skeegan123（MIT）\nhttps://github.com/Skeegan123/bloodspatial/tree/113bd5c733cf5bb938fff953de84e72d80ae7419\n\nナレーションにIrodori-TTSの合成音声を使用。音楽と効果音はこの作品用に合成しました。",
+  "summary": "最初の一枚は、どこにあった？\nひとつの噴水を、もとの写真に戻してみます。",
+  "changes": "復元した撮影位置を上から見た図に変換し、実際の写真11枚を対応する場所に置きました。中央の写真を引き伸ばして噴水の前に戻ります。",
+  "how": [
+    [
+      "写真の置き場所",
+      "ひとつの噴水を、もとの写真に戻してみます。"
+    ],
+    [
+      "撮影位置を読む",
+      "写真どうしで同じ模様を探し、撮った位置を求めます。"
+    ],
+    [
+      "点を残す",
+      "表面の色を消して、形の手がかりになる点を残します。"
+    ],
+    [
+      "写真を並べる",
+      "上から見た図に、写真を一枚ずつ戻しました。"
+    ],
+    [
+      "線を結ぶ",
+      "魚を目印に線を引くと、カメラの並びが見えてきます。"
+    ],
+    [
+      "正面へ戻る",
+      "真ん中の写真を広げて、ふたたび噴水の前へ戻ります。"
+    ]
+  ],
+  "issues": [
+    "カメラ位置は推定値です。写真に付けた番号は元データの0000から0010を1から11に読み替えたものです。"
+  ],
+  "specs": "解説 1080×1920 / 30秒 / 30fps / H.264 + AAC 48 kHz ステレオ / 12.13 MB / 日本語ナレーション",
+  "timings": [
+    [
+      "本編の描画と圧縮",
+      "28.701秒"
+    ],
+    [
+      "解説の描画と圧縮",
+      "11.93秒"
+    ]
+  ],
+  "sources_note": "EPFL fountain-P11（研究・評価用）\nhttps://documents.epfl.ch/groups/c/cv/cvlab-unit/www/data/multiview/modelFountain.html\nC. Strecha, W. von Hansen, L. Van Gool, P. Fua, U. Thoennessen, “On Benchmarking Camera Calibration and Multi-View Stereo for High Resolution Imagery”, CVPR 2008.\nBloodSpatial / Skeegan123（MIT）\nhttps://github.com/Skeegan123/bloodspatial/tree/113bd5c733cf5bb938fff953de84e72d80ae7419",
+  "ai_audio": true,
+  "paid_promotion": false
+}

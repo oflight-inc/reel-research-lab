@@ -1,0 +1,51 @@
+{
+  "episode": 574,
+  "title": "噴水に雷が落ちた瞬間",
+  "youtube_title": "噴水に雷が落ちた瞬間｜BloodSpatialとCGで作る手順｜リール動画作成研究 574",
+  "youtube_description": "石の中を、何かが走る。\n\n深度に沿って夜の色を作り、枝分かれする稲妻と、彫刻の明暗の境目を走る光を重ねました。金色の部分を最後に光らせています。\n\n00:00 光の通り道\n00:05 明るさを落とす\n00:10 稲妻の枝\n00:15 彫刻に沿う光\n00:20 魚を光らせる\n00:25 余韻を残す\n\n短い発光表現があります。雷と発光は創作で、実際の落雷を記録した映像ではありません。\n\n研究・評価用の写真を使った立体復元とCGの制作記録です。\nEPFL fountain-P11（研究・評価用）\nhttps://documents.epfl.ch/groups/c/cv/cvlab-unit/www/data/multiview/modelFountain.html\nC. Strecha, W. von Hansen, L. Van Gool, P. Fua, U. Thoennessen, “On Benchmarking Camera Calibration and Multi-View Stereo for High Resolution Imagery”, CVPR 2008.\nBloodSpatial / Skeegan123（MIT）\nhttps://github.com/Skeegan123/bloodspatial/tree/113bd5c733cf5bb938fff953de84e72d80ae7419\n\nナレーションにIrodori-TTSの合成音声を使用。音楽と効果音はこの作品用に合成しました。",
+  "summary": "石の中を、何かが走る。\n雷が落ちたあと、石の中を光が走ります。",
+  "changes": "深度に沿って夜の色を作り、枝分かれする稲妻と、彫刻の明暗の境目を走る光を重ねました。金色の部分を最後に光らせています。",
+  "how": [
+    [
+      "光の通り道",
+      "雷が落ちたあと、石の中を光が走ります。"
+    ],
+    [
+      "明るさを落とす",
+      "復元した噴水の色を、夜の青に寄せました。"
+    ],
+    [
+      "稲妻の枝",
+      "細い線を何度も折り曲げて、稲妻の枝を描きます。"
+    ],
+    [
+      "彫刻に沿う光",
+      "写真の明暗の境目を、光が走る道に使いました。"
+    ],
+    [
+      "魚を光らせる",
+      "金色のところだけ、少し遅れて明るくします。"
+    ],
+    [
+      "余韻を残す",
+      "石の光が消えてから、雷の音が遠ざかります。"
+    ]
+  ],
+  "issues": [
+    "短い発光表現があります。雷と発光は創作で、実際の落雷を記録した映像ではありません。"
+  ],
+  "specs": "解説 1080×1920 / 30秒 / 30fps / H.264 + AAC 48 kHz ステレオ / 15.61 MB / 日本語ナレーション",
+  "timings": [
+    [
+      "本編の描画と圧縮",
+      "17.776秒"
+    ],
+    [
+      "解説の描画と圧縮",
+      "11.464秒"
+    ]
+  ],
+  "sources_note": "EPFL fountain-P11（研究・評価用）\nhttps://documents.epfl.ch/groups/c/cv/cvlab-unit/www/data/multiview/modelFountain.html\nC. Strecha, W. von Hansen, L. Van Gool, P. Fua, U. Thoennessen, “On Benchmarking Camera Calibration and Multi-View Stereo for High Resolution Imagery”, CVPR 2008.\nBloodSpatial / Skeegan123（MIT）\nhttps://github.com/Skeegan123/bloodspatial/tree/113bd5c733cf5bb938fff953de84e72d80ae7419",
+  "ai_audio": true,
+  "paid_promotion": false
+}

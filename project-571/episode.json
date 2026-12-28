@@ -1,0 +1,51 @@
+{
+  "episode": 571,
+  "title": "噴水の時間を止めてみた",
+  "youtube_title": "噴水の時間を止めてみた｜BloodSpatialとCGで作る手順｜リール動画作成研究 571",
+  "youtube_description": "時間が止まっても、視点は動く。\n\n立体の魚の口から535粒の水滴を飛ばし、水の時間だけを5秒から17秒まで固定しました。水滴の間を仮想カメラが進むと、手前の粒と奥の粒が別々に動いて見えます。\n\n00:00 時間を二つに\n00:05 噴き出す位置\n00:10 水滴の軌道\n00:15 水だけ止める\n00:20 粒の向こう側\n00:25 再生を再開\n\n水は放物運動を使った粒子表現です。流体の実測や粒同士の衝突の再現はしていません。\n\n研究・評価用の写真を使った立体復元とCGの制作記録です。\nEPFL fountain-P11（研究・評価用）\nhttps://documents.epfl.ch/groups/c/cv/cvlab-unit/www/data/multiview/modelFountain.html\nC. Strecha, W. von Hansen, L. Van Gool, P. Fua, U. Thoennessen, “On Benchmarking Camera Calibration and Multi-View Stereo for High Resolution Imagery”, CVPR 2008.\nBloodSpatial / Skeegan123（MIT）\nhttps://github.com/Skeegan123/bloodspatial/tree/113bd5c733cf5bb938fff953de84e72d80ae7419\n\nナレーションにIrodori-TTSの合成音声を使用。音楽と効果音はこの作品用に合成しました。",
+  "summary": "時間が止まっても、視点は動く。\n水が止まっても、カメラだけは動き続けます。",
+  "changes": "立体の魚の口から535粒の水滴を飛ばし、水の時間だけを5秒から17秒まで固定しました。水滴の間を仮想カメラが進むと、手前の粒と奥の粒が別々に動いて見えます。",
+  "how": [
+    [
+      "時間を二つに",
+      "水が止まっても、カメラだけは動き続けます。"
+    ],
+    [
+      "噴き出す位置",
+      "噴水を立体に戻して、魚の口に水の出口を置きます。"
+    ],
+    [
+      "水滴の軌道",
+      "水の粒ごとに、飛び出す向きと速さを変えます。"
+    ],
+    [
+      "水だけ止める",
+      "重力で落ちる途中で、水の時計を止めました。"
+    ],
+    [
+      "粒の向こう側",
+      "カメラを横に動かして、手前の水滴を追い越します。"
+    ],
+    [
+      "再生を再開",
+      "止めた時刻から、水の動きを再開します。"
+    ]
+  ],
+  "issues": [
+    "水は放物運動を使った粒子表現です。流体の実測や粒同士の衝突の再現はしていません。"
+  ],
+  "specs": "解説 1080×1920 / 30秒 / 30fps / H.264 + AAC 48 kHz ステレオ / 16.50 MB / 日本語ナレーション",
+  "timings": [
+    [
+      "本編の描画と圧縮",
+      "25.269秒"
+    ],
+    [
+      "解説の描画と圧縮",
+      "12.266秒"
+    ]
+  ],
+  "sources_note": "EPFL fountain-P11（研究・評価用）\nhttps://documents.epfl.ch/groups/c/cv/cvlab-unit/www/data/multiview/modelFountain.html\nC. Strecha, W. von Hansen, L. Van Gool, P. Fua, U. Thoennessen, “On Benchmarking Camera Calibration and Multi-View Stereo for High Resolution Imagery”, CVPR 2008.\nBloodSpatial / Skeegan123（MIT）\nhttps://github.com/Skeegan123/bloodspatial/tree/113bd5c733cf5bb938fff953de84e72d80ae7419",
+  "ai_audio": true,
+  "paid_promotion": false
+}

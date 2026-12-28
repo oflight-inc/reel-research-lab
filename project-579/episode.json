@@ -1,0 +1,51 @@
+{
+  "episode": 579,
+  "title": "世界が後ろから崩れてくる",
+  "youtube_title": "世界が後ろから崩れてくる｜BloodSpatialとCGで作る手順｜リール動画作成研究 579",
+  "youtube_description": "振り向くたびに、足場が減る。\n\n噴水の表面を小さな区画に分け、崩れる時刻をずらしました。写真の色を持つ点を落下させ、左右反転した後方確認のカットを挟んで、崩壊が迫る様子を表現しました。\n\n00:00 迫ってくる崩壊\n00:05 崩れる前の壁\n00:10 壊す順番\n00:15 破片の動き\n00:20 背後を見せる\n00:25 ぎりぎりで逃げる\n\n崩壊はCG演出です。実際の建物の損傷や構造解析を示していません。\n\n研究・評価用の写真を使った立体復元とCGの制作記録です。\nEPFL fountain-P11（研究・評価用）\nhttps://documents.epfl.ch/groups/c/cv/cvlab-unit/www/data/multiview/modelFountain.html\nC. Strecha, W. von Hansen, L. Van Gool, P. Fua, U. Thoennessen, “On Benchmarking Camera Calibration and Multi-View Stereo for High Resolution Imagery”, CVPR 2008.\nBloodSpatial / Skeegan123（MIT）\nhttps://github.com/Skeegan123/bloodspatial/tree/113bd5c733cf5bb938fff953de84e72d80ae7419\n\nナレーションにIrodori-TTSの合成音声を使用。音楽と効果音はこの作品用に合成しました。",
+  "summary": "振り向くたびに、足場が減る。\n振り返ると、すぐ後ろまで、崩れた壁が迫ってきます。",
+  "changes": "噴水の表面を小さな区画に分け、崩れる時刻をずらしました。写真の色を持つ点を落下させ、左右反転した後方確認のカットを挟んで、崩壊が迫る様子を表現しました。",
+  "how": [
+    [
+      "迫ってくる崩壊",
+      "振り返ると、すぐ後ろまで、崩れた壁が迫ってきます。"
+    ],
+    [
+      "崩れる前の壁",
+      "写真から立体の壁を作り、奥行きを色で確かめます。"
+    ],
+    [
+      "壊す順番",
+      "壁を小さく分けて、崩れ始める時刻をずらしました。"
+    ],
+    [
+      "破片の動き",
+      "壁の色を持った粒を、下に向かって落とします。"
+    ],
+    [
+      "背後を見せる",
+      "後ろを見る時間を短くして、追いかけられる感じを出します。"
+    ],
+    [
+      "ぎりぎりで逃げる",
+      "崩れる音が近づいたら、視点を切り替えます。"
+    ]
+  ],
+  "issues": [
+    "崩壊はCG演出です。実際の建物の損傷や構造解析を示していません。"
+  ],
+  "specs": "解説 1080×1920 / 30秒 / 30fps / H.264 + AAC 48 kHz ステレオ / 17.21 MB / 日本語ナレーション",
+  "timings": [
+    [
+      "本編の描画と圧縮",
+      "18.21秒"
+    ],
+    [
+      "解説の描画と圧縮",
+      "8.426秒"
+    ]
+  ],
+  "sources_note": "EPFL fountain-P11（研究・評価用）\nhttps://documents.epfl.ch/groups/c/cv/cvlab-unit/www/data/multiview/modelFountain.html\nC. Strecha, W. von Hansen, L. Van Gool, P. Fua, U. Thoennessen, “On Benchmarking Camera Calibration and Multi-View Stereo for High Resolution Imagery”, CVPR 2008.\nBloodSpatial / Skeegan123（MIT）\nhttps://github.com/Skeegan123/bloodspatial/tree/113bd5c733cf5bb938fff953de84e72d80ae7419",
+  "ai_audio": true,
+  "paid_promotion": false
+}

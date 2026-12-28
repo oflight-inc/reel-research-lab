@@ -1,0 +1,51 @@
+{
+  "episode": 576,
+  "title": "レーザーを避けながら進め",
+  "youtube_title": "レーザーを避けながら進め｜BloodSpatialとCGで作る手順｜リール動画作成研究 576",
+  "youtube_description": "当たる前に、どっちへ逃げる？\n\n復元した石の奥行きで壁に当たる光を曲げ、手前を通過する光の棒も重ねました。光が近づくと仮想カメラが位置と傾きを変えます。\n\n00:00 光のすき間\n00:05 壁に光を当てる\n00:10 折れ曲がる線\n00:15 迫ってくる光\n00:20 すり抜ける動き\n00:25 音で距離を出す\n\n光の棒と回避は演出です。レーザーの実験や接触判定は行っていません。\n\n研究・評価用の写真を使った立体復元とCGの制作記録です。\nEPFL fountain-P11（研究・評価用）\nhttps://documents.epfl.ch/groups/c/cv/cvlab-unit/www/data/multiview/modelFountain.html\nC. Strecha, W. von Hansen, L. Van Gool, P. Fua, U. Thoennessen, “On Benchmarking Camera Calibration and Multi-View Stereo for High Resolution Imagery”, CVPR 2008.\nBloodSpatial / Skeegan123（MIT）\nhttps://github.com/Skeegan123/bloodspatial/tree/113bd5c733cf5bb938fff953de84e72d80ae7419\n\nナレーションにIrodori-TTSの合成音声を使用。音楽と効果音はこの作品用に合成しました。",
+  "summary": "当たる前に、どっちへ逃げる？\nせまい光のすき間を、カメラでくぐります。",
+  "changes": "復元した石の奥行きで壁に当たる光を曲げ、手前を通過する光の棒も重ねました。光が近づくと仮想カメラが位置と傾きを変えます。",
+  "how": [
+    [
+      "光のすき間",
+      "せまい光のすき間を、カメラでくぐります。"
+    ],
+    [
+      "壁に光を当てる",
+      "写真を立体に戻して、手前と奥の距離を使います。"
+    ],
+    [
+      "折れ曲がる線",
+      "石の出っ張りに合わせて、赤い線を曲げました。"
+    ],
+    [
+      "迫ってくる光",
+      "奥のほうから、もう一本、光の棒を近づけます。"
+    ],
+    [
+      "すり抜ける動き",
+      "光が目の前に来る少し前に、視点を横にずらします。"
+    ],
+    [
+      "音で距離を出す",
+      "光が通り過ぎる瞬間、音も左右に振りました。"
+    ]
+  ],
+  "issues": [
+    "光の棒と回避は演出です。レーザーの実験や接触判定は行っていません。"
+  ],
+  "specs": "解説 1080×1920 / 30秒 / 30fps / H.264 + AAC 48 kHz ステレオ / 14.07 MB / 日本語ナレーション",
+  "timings": [
+    [
+      "本編の描画と圧縮",
+      "19.005秒"
+    ],
+    [
+      "解説の描画と圧縮",
+      "11.005秒"
+    ]
+  ],
+  "sources_note": "EPFL fountain-P11（研究・評価用）\nhttps://documents.epfl.ch/groups/c/cv/cvlab-unit/www/data/multiview/modelFountain.html\nC. Strecha, W. von Hansen, L. Van Gool, P. Fua, U. Thoennessen, “On Benchmarking Camera Calibration and Multi-View Stereo for High Resolution Imagery”, CVPR 2008.\nBloodSpatial / Skeegan123（MIT）\nhttps://github.com/Skeegan123/bloodspatial/tree/113bd5c733cf5bb938fff953de84e72d80ae7419",
+  "ai_audio": true,
+  "paid_promotion": false
+}

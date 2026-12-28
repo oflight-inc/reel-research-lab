@@ -1,0 +1,51 @@
+{
+  "episode": 578,
+  "title": "現実世界でワープ",
+  "youtube_title": "現実世界でワープ｜BloodSpatialとCGで作る手順｜リール動画作成研究 578",
+  "youtube_description": "この壁、向こう側がある。\n\n石壁の映像に円い入口を開き、Blenderで作った六角形と八角形の輪を通る回廊、星の海、元の噴水の順に視点をつなぎました。\n\n00:00 壁を越える方法\n00:05 入口を決める\n00:10 二つの世界\n00:15 光の回廊\n00:20 もう一つの出口\n00:25 戻り道\n\n回廊と星空は創作したCG空間です。壁の向こう側を撮影したものではありません。\n\n研究・評価用の写真を使った立体復元とCGの制作記録です。\nEPFL fountain-P11（研究・評価用）\nhttps://documents.epfl.ch/groups/c/cv/cvlab-unit/www/data/multiview/modelFountain.html\nC. Strecha, W. von Hansen, L. Van Gool, P. Fua, U. Thoennessen, “On Benchmarking Camera Calibration and Multi-View Stereo for High Resolution Imagery”, CVPR 2008.\nBloodSpatial / Skeegan123（MIT）\nhttps://github.com/Skeegan123/bloodspatial/tree/113bd5c733cf5bb938fff953de84e72d80ae7419\n\nナレーションにIrodori-TTSの合成音声を使用。音楽と効果音はこの作品用に合成しました。",
+  "summary": "この壁、向こう側がある。\n噴水の壁に、別の世界への入口を作りました。",
+  "changes": "石壁の映像に円い入口を開き、Blenderで作った六角形と八角形の輪を通る回廊、星の海、元の噴水の順に視点をつなぎました。",
+  "how": [
+    [
+      "壁を越える方法",
+      "噴水の壁に、別の世界への入口を作りました。"
+    ],
+    [
+      "入口を決める",
+      "写真の奥行きを調べ、入口の中心を決めます。"
+    ],
+    [
+      "二つの世界",
+      "輪の内側だけに、次の世界を映します。"
+    ],
+    [
+      "光の回廊",
+      "大きさの違う輪を並べ、奥へ進む感覚を作ります。"
+    ],
+    [
+      "もう一つの出口",
+      "次の輪をくぐると、今度は、星の中に出ます。"
+    ],
+    [
+      "戻り道",
+      "最後の窓には、出発した場所を映しました。"
+    ]
+  ],
+  "issues": [
+    "回廊と星空は創作したCG空間です。壁の向こう側を撮影したものではありません。"
+  ],
+  "specs": "解説 1080×1920 / 30秒 / 30fps / H.264 + AAC 48 kHz ステレオ / 14.79 MB / 日本語ナレーション",
+  "timings": [
+    [
+      "本編の描画と圧縮",
+      "17.883秒"
+    ],
+    [
+      "解説の描画と圧縮",
+      "8.0秒"
+    ]
+  ],
+  "sources_note": "EPFL fountain-P11（研究・評価用）\nhttps://documents.epfl.ch/groups/c/cv/cvlab-unit/www/data/multiview/modelFountain.html\nC. Strecha, W. von Hansen, L. Van Gool, P. Fua, U. Thoennessen, “On Benchmarking Camera Calibration and Multi-View Stereo for High Resolution Imagery”, CVPR 2008.\nBloodSpatial / Skeegan123（MIT）\nhttps://github.com/Skeegan123/bloodspatial/tree/113bd5c733cf5bb938fff953de84e72d80ae7419",
+  "ai_audio": true,
+  "paid_promotion": false
+}

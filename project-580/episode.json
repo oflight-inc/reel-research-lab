@@ -1,0 +1,51 @@
+{
+  "episode": 580,
+  "title": "この中に撮影していない写真があります",
+  "youtube_title": "この中に撮影していない写真があります｜BloodSpatialとCGで作る手順｜リール動画作成研究 580",
+  "youtube_description": "A、B、C。撮影していない一枚は？\n\n両端のAとCは隣り合う写真を同じ向きに合わせて切り出した画像です。Bは両者の中間の仮想カメラで、奥行きに従って写真の色を投影しました。\n\n00:00 写真を当てる問題\n00:05 二枚を選ぶ\n00:10 間の視点\n00:15 同じ大きさにする\n00:20 手がかりは輪郭\n00:25 答え合わせ\n\nAとCにも回転補正と切り出しがあります。Bは実写素材を使った仮想視点です。結果はこの3枚の選択に限ります。\n\n研究・評価用の写真を使った立体復元とCGの制作記録です。\nEPFL fountain-P11（研究・評価用）\nhttps://documents.epfl.ch/groups/c/cv/cvlab-unit/www/data/multiview/modelFountain.html\nC. Strecha, W. von Hansen, L. Van Gool, P. Fua, U. Thoennessen, “On Benchmarking Camera Calibration and Multi-View Stereo for High Resolution Imagery”, CVPR 2008.\nBloodSpatial / Skeegan123（MIT）\nhttps://github.com/Skeegan123/bloodspatial/tree/113bd5c733cf5bb938fff953de84e72d80ae7419\n\nナレーションにIrodori-TTSの合成音声を使用。音楽と効果音はこの作品用に合成しました。",
+  "summary": "A、B、C。撮影していない一枚は？\n三枚のうち、真ん中だけは、カメラで撮っていません。",
+  "changes": "両端のAとCは隣り合う写真を同じ向きに合わせて切り出した画像です。Bは両者の中間の仮想カメラで、奥行きに従って写真の色を投影しました。",
+  "how": [
+    [
+      "写真を当てる問題",
+      "三枚のうち、真ん中だけは、カメラで撮っていません。"
+    ],
+    [
+      "二枚を選ぶ",
+      "撮影した写真から、隣り合う二枚を選びます。"
+    ],
+    [
+      "間の視点",
+      "二つの撮影位置の間に、仮想のカメラを置きました。"
+    ],
+    [
+      "同じ大きさにする",
+      "見比べやすいように、魚の位置をそろえます。"
+    ],
+    [
+      "手がかりは輪郭",
+      "細い彫刻のふちを見ると、わずかに、にじんでいます。"
+    ],
+    [
+      "答え合わせ",
+      "本物の写真と、その間の視点を、並べて答え合わせです。"
+    ]
+  ],
+  "issues": [
+    "AとCにも回転補正と切り出しがあります。Bは実写素材を使った仮想視点です。結果はこの3枚の選択に限ります。"
+  ],
+  "specs": "解説 1080×1920 / 30秒 / 30fps / H.264 + AAC 48 kHz ステレオ / 10.32 MB / 日本語ナレーション",
+  "timings": [
+    [
+      "本編の描画と圧縮",
+      "8.142秒"
+    ],
+    [
+      "解説の描画と圧縮",
+      "8.6秒"
+    ]
+  ],
+  "sources_note": "EPFL fountain-P11（研究・評価用）\nhttps://documents.epfl.ch/groups/c/cv/cvlab-unit/www/data/multiview/modelFountain.html\nC. Strecha, W. von Hansen, L. Van Gool, P. Fua, U. Thoennessen, “On Benchmarking Camera Calibration and Multi-View Stereo for High Resolution Imagery”, CVPR 2008.\nBloodSpatial / Skeegan123（MIT）\nhttps://github.com/Skeegan123/bloodspatial/tree/113bd5c733cf5bb938fff953de84e72d80ae7419",
+  "ai_audio": true,
+  "paid_promotion": false
+}

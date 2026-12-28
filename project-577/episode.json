@@ -1,0 +1,51 @@
+{
+  "episode": 577,
+  "title": "秒速100メートルのビー玉",
+  "youtube_title": "秒速100メートルのビー玉｜BloodSpatialとCGで作る手順｜リール動画作成研究 577",
+  "youtube_description": "ひと粒の目線で、彫刻を走れ。\n\n石のふちに見立てた画面上のコースにガラス玉を走らせました。玉の中の背景を屈折させ、光跡、跳ね返り、着地音を加えています。\n\n00:00 小さな主役\n00:05 レールを探す\n00:10 道を描く\n00:15 ガラスの表現\n00:20 速さを見せる\n00:25 着地の音\n\n秒速100メートルは架空の設定です。画面に注記し、球の軌道は演出用の曲線で作りました。\n\n研究・評価用の写真を使った立体復元とCGの制作記録です。\nEPFL fountain-P11（研究・評価用）\nhttps://documents.epfl.ch/groups/c/cv/cvlab-unit/www/data/multiview/modelFountain.html\nC. Strecha, W. von Hansen, L. Van Gool, P. Fua, U. Thoennessen, “On Benchmarking Camera Calibration and Multi-View Stereo for High Resolution Imagery”, CVPR 2008.\nBloodSpatial / Skeegan123（MIT）\nhttps://github.com/Skeegan123/bloodspatial/tree/113bd5c733cf5bb938fff953de84e72d80ae7419\n\nナレーションにIrodori-TTSの合成音声を使用。音楽と効果音はこの作品用に合成しました。",
+  "summary": "ひと粒の目線で、彫刻を走れ。\nガラスの玉で、石の彫刻を走ってみます。",
+  "changes": "石のふちに見立てた画面上のコースにガラス玉を走らせました。玉の中の背景を屈折させ、光跡、跳ね返り、着地音を加えています。",
+  "how": [
+    [
+      "小さな主役",
+      "ガラスの玉で、石の彫刻を走ってみます。"
+    ],
+    [
+      "レールを探す",
+      "写真を奥行きに変えて、段差のある場所を探します。"
+    ],
+    [
+      "道を描く",
+      "彫刻のふちを、レールに見立てて道を作ります。"
+    ],
+    [
+      "ガラスの表現",
+      "玉の中の景色を反転させて、ガラスの厚みを表しました。"
+    ],
+    [
+      "速さを見せる",
+      "玉が加速したところで、光の尾を長くします。"
+    ],
+    [
+      "着地の音",
+      "玉が跳ね返るたびに、小さな音を重ねました。"
+    ]
+  ],
+  "issues": [
+    "秒速100メートルは架空の設定です。画面に注記し、球の軌道は演出用の曲線で作りました。"
+  ],
+  "specs": "解説 1080×1920 / 30秒 / 30fps / H.264 + AAC 48 kHz ステレオ / 12.48 MB / 日本語ナレーション",
+  "timings": [
+    [
+      "本編の描画と圧縮",
+      "20.922秒"
+    ],
+    [
+      "解説の描画と圧縮",
+      "12.956秒"
+    ]
+  ],
+  "sources_note": "EPFL fountain-P11（研究・評価用）\nhttps://documents.epfl.ch/groups/c/cv/cvlab-unit/www/data/multiview/modelFountain.html\nC. Strecha, W. von Hansen, L. Van Gool, P. Fua, U. Thoennessen, “On Benchmarking Camera Calibration and Multi-View Stereo for High Resolution Imagery”, CVPR 2008.\nBloodSpatial / Skeegan123（MIT）\nhttps://github.com/Skeegan123/bloodspatial/tree/113bd5c733cf5bb938fff953de84e72d80ae7419",
+  "ai_audio": true,
+  "paid_promotion": false
+}

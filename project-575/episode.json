@@ -1,0 +1,51 @@
+{
+  "episode": 575,
+  "title": "写真の中でドローンレース",
+  "youtube_title": "写真の中でドローンレース｜BloodSpatialとCGで作る手順｜リール動画作成研究 575",
+  "youtube_description": "写真の手前に、コースが現れた。\n\nBlenderで作った八角形のゲート9個を奥行き方向に配置し、ゲートの中心を順に通る視点を、写真で復元した噴水の移動映像に重ねました。\n\n00:00 飛ぶのはカメラ\n00:05 写真を立体に\n00:10 門を作る\n00:15 中心を通る\n00:20 曲がるときの傾き\n00:25 ゴールを見せる\n\nドローンの主観映像を想定した合成です。実際の飛行や速度を記録した映像ではありません。\n\n研究・評価用の写真を使った立体復元とCGの制作記録です。\nEPFL fountain-P11（研究・評価用）\nhttps://documents.epfl.ch/groups/c/cv/cvlab-unit/www/data/multiview/modelFountain.html\nC. Strecha, W. von Hansen, L. Van Gool, P. Fua, U. Thoennessen, “On Benchmarking Camera Calibration and Multi-View Stereo for High Resolution Imagery”, CVPR 2008.\nBloodSpatial / Skeegan123（MIT）\nhttps://github.com/Skeegan123/bloodspatial/tree/113bd5c733cf5bb938fff953de84e72d80ae7419\n\nナレーションにIrodori-TTSの合成音声を使用。音楽と効果音はこの作品用に合成しました。",
+  "summary": "写真の手前に、コースが現れた。\n一枚の写真に見えますが、ここがレースのコースです。",
+  "changes": "Blenderで作った八角形のゲート9個を奥行き方向に配置し、ゲートの中心を順に通る視点を、写真で復元した噴水の移動映像に重ねました。",
+  "how": [
+    [
+      "飛ぶのはカメラ",
+      "一枚の写真に見えますが、ここがレースのコースです。"
+    ],
+    [
+      "写真を立体に",
+      "噴水の写真を重ねて、柱がどのくらい前にあるか調べます。"
+    ],
+    [
+      "門を作る",
+      "立体の輪を作って、くぐる順に奥まで並べます。"
+    ],
+    [
+      "中心を通る",
+      "輪の中心に向かって、カメラを前に進めます。"
+    ],
+    [
+      "曲がるときの傾き",
+      "左右に曲がる直前に、カメラを少し傾けました。"
+    ],
+    [
+      "ゴールを見せる",
+      "最後の輪を抜ける瞬間に、音を重ねてゴールです。"
+    ]
+  ],
+  "issues": [
+    "ドローンの主観映像を想定した合成です。実際の飛行や速度を記録した映像ではありません。"
+  ],
+  "specs": "解説 1080×1920 / 30秒 / 30fps / H.264 + AAC 48 kHz ステレオ / 18.96 MB / 日本語ナレーション",
+  "timings": [
+    [
+      "本編の描画と圧縮",
+      "21.191秒"
+    ],
+    [
+      "解説の描画と圧縮",
+      "12.497秒"
+    ]
+  ],
+  "sources_note": "EPFL fountain-P11（研究・評価用）\nhttps://documents.epfl.ch/groups/c/cv/cvlab-unit/www/data/multiview/modelFountain.html\nC. Strecha, W. von Hansen, L. Van Gool, P. Fua, U. Thoennessen, “On Benchmarking Camera Calibration and Multi-View Stereo for High Resolution Imagery”, CVPR 2008.\nBloodSpatial / Skeegan123（MIT）\nhttps://github.com/Skeegan123/bloodspatial/tree/113bd5c733cf5bb938fff953de84e72d80ae7419",
+  "ai_audio": true,
+  "paid_promotion": false
+}
