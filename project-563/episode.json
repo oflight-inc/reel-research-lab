@@ -1,0 +1,64 @@
+{
+  "episode": 563,
+  "title": "噴水の、横顔。11枚の写真で約118度の回り込み",
+  "youtube_title": "11枚の写真で噴水を約118度回り込む｜BloodSpatialで立体復元する手順｜リール動画作成研究 563",
+  "youtube_description": "正面の写真では見えにくい金色の魚の背を、横から眺めてみました。\n\n前回の5枚に左右から3枚ずつ加え、EPFLの噴水を写した11枚をBloodSpatialで立体復元しました。撮影位置を推定し、隣り合う写真のずれから奥行きを補うまでを、実際の点群と比較図で紹介します。\n\n00:00 噴水の横顔\n00:05 左右に3枚ずつ追加\n00:10 WindowsのCPUで復元\n00:15 13,425点から23,996点へ\n00:20 同じ5地点で精度を比較\n00:25 ずれの大きい観測の影響を調整\n00:30 撮影位置の誤差\n00:35 元の写真に点を戻して比較\n00:40 隣り合う10組を照合\n00:45 奥行きの補間\n00:50 約118度の回り込み\n00:55 水盤の奥へ\n\n共通の5地点で比べた撮影位置の誤差は小さくなりました。一方、写真上のずれの中央値は5枚で0.082画素、11枚の調整後で0.108画素でした。処理画像は1536×1024画素です。\n\n約118度は、魚の近くを中心に左右の推定撮影位置を見たときの水平角です。写真の間の視点と奥行きの一部はCGで補っています。実行時間は今回のPCでの1回の計測値です。\n\n研究・評価の記録\nEPFL fountain-P11（研究・評価用）\nhttps://documents.epfl.ch/groups/c/cv/cvlab-unit/www/data/multiview/modelFountain.html\nC. Strecha, W. von Hansen, L. Van Gool, P. Fua, U. Thoennessen, “On Benchmarking Camera Calibration and Multi-View Stereo for High Resolution Imagery”, CVPR 2008.\nBloodSpatial / Skeegan123（MIT）\nhttps://github.com/Skeegan123/bloodspatial/tree/113bd5c733cf5bb938fff953de84e72d80ae7419\n\n日本語ナレーションはIrodori-TTSによる合成音声です。音楽と効果音は自作です。",
+  "summary": "噴水の写真を5枚から11枚に増やし、金色の魚の横顔まで回り込みます。\n撮影位置と写真上のずれを別々に比べ、奥行きの補い方を紹介します。",
+  "specs": "解説 1080×1920 / 60秒 / 30fps / H.264 + AAC 48 kHz ステレオ / 26.82 MB / 日本語ナレーション",
+  "changes": "中央5枚に両端の6枚を追加。11方向から推定した奥行きと写真を使い、約118度の回り込みと水盤の縁を越える移動を作りました。",
+  "how": [
+    [
+      "入力",
+      "公式のfountain-11を指定し、全11枚と別保管の参照データを検査。"
+    ],
+    [
+      "復元",
+      "WindowsのCPUで11地点から23,996点を復元し、公式評価を実行。"
+    ],
+    [
+      "調整",
+      "全88,307観測を残し、カメラと点の位置を9回調整。参照位置は検証時だけ使用。"
+    ],
+    [
+      "比較",
+      "共通5地点で撮影位置を評価。各回の全観測について再投影誤差も計算。"
+    ],
+    [
+      "奥行き",
+      "隣接10組の視差を左右から照合し、点群と輪郭を使って奥行きの欠けを補間。"
+    ],
+    [
+      "撮影",
+      "仮想カメラで11地点を結び、正面から前進。最後と冒頭を同じ位置と画角に設定。"
+    ]
+  ],
+  "timings": [
+    [
+      "11枚のCPU復元",
+      "4.307秒"
+    ],
+    [
+      "追加調整9回",
+      "1.471秒"
+    ],
+    [
+      "奥行きマップ統合11枚",
+      "5.988秒"
+    ],
+    [
+      "本編の描画と圧縮",
+      "17.986秒"
+    ],
+    [
+      "解説の描画と圧縮",
+      "32.64秒"
+    ]
+  ],
+  "issues": [
+    "調整後の再投影誤差中央値は0.108画素で、前回の0.082画素を上回りました。全観測の条件は2回で異なります。",
+    "水面や細い彫刻の境界には補間による伸びや揺れが残り得ます。未撮影の裏側と実寸の精度は未評価です。"
+  ],
+  "sources_note": "EPFL fountain-P11（研究・評価用）\nhttps://documents.epfl.ch/groups/c/cv/cvlab-unit/www/data/multiview/modelFountain.html\nC. Strecha, W. von Hansen, L. Van Gool, P. Fua, U. Thoennessen, “On Benchmarking Camera Calibration and Multi-View Stereo for High Resolution Imagery”, CVPR 2008.\nBloodSpatial / Skeegan123（MIT）\nhttps://github.com/Skeegan123/bloodspatial/tree/113bd5c733cf5bb938fff953de84e72d80ae7419",
+  "ai_audio": true,
+  "paid_promotion": false
+}

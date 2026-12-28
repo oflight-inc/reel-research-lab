@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 563｜噴水の、横顔。11枚の写真で約118度の回り込み</title>
+<meta name="description" content="噴水の写真を5枚から11枚に増やし、金色の魚の横顔まで回り込みます。
+撮影位置と写真上のずれを別々に比べ、奥行きの補い方を紹介します。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第563回　噴水の、横顔。11枚の写真で約118度の回り込み</h1>
+  <p class="sub">噴水の写真を5枚から11枚に増やし、金色の魚の横顔まで回り込みます。
+撮影位置と写真上のずれを別々に比べ、奥行きの補い方を紹介します。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover563.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.563.0/video-ep563.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">解説 1080×1920 / 60秒 / 30fps / H.264 + AAC 48 kHz ステレオ / 26.82 MB / 日本語ナレーション。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.563.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep562.html">第562回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>中央5枚に両端の6枚を追加。11方向から推定した奥行きと写真を使い、約118度の回り込みと水盤の縁を越える移動を作りました。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>入力</td><td>公式のfountain-11を指定し、全11枚と別保管の参照データを検査。</td></tr>
+    <tr><td>復元</td><td>WindowsのCPUで11地点から23,996点を復元し、公式評価を実行。</td></tr>
+    <tr><td>調整</td><td>全88,307観測を残し、カメラと点の位置を9回調整。参照位置は検証時だけ使用。</td></tr>
+    <tr><td>比較</td><td>共通5地点で撮影位置を評価。各回の全観測について再投影誤差も計算。</td></tr>
+    <tr><td>奥行き</td><td>隣接10組の視差を左右から照合し、点群と輪郭を使って奥行きの欠けを補間。</td></tr>
+    <tr><td>撮影</td><td>仮想カメラで11地点を結び、正面から前進。最後と冒頭を同じ位置と画角に設定。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-563">リポジトリの project-563 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>11枚のCPU復元</td><td>4.307秒</td></tr>
+    <tr><td>追加調整9回</td><td>1.471秒</td></tr>
+    <tr><td>奥行きマップ統合11枚</td><td>5.988秒</td></tr>
+    <tr><td>本編の描画と圧縮</td><td>17.986秒</td></tr>
+    <tr><td>解説の描画と圧縮</td><td>32.64秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep563-ep563_f0149_04.97s.jpg" alt="第563回の検証フレーム"><figcaption>ep563-ep563_f0149_04.97s</figcaption></figure>
+    <figure><img src="assets/ep563-ep563_f0189_06.30s.jpg" alt="第563回の検証フレーム"><figcaption>ep563-ep563_f0189_06.30s</figcaption></figure>
+    <figure><img src="assets/ep563-ep563_f0278_09.27s.jpg" alt="第563回の検証フレーム"><figcaption>ep563-ep563_f0278_09.27s</figcaption></figure>
+    <figure><img src="assets/ep563-ep563_f0529_17.63s.jpg" alt="第563回の検証フレーム"><figcaption>ep563-ep563_f0529_17.63s</figcaption></figure>
+    <figure><img src="assets/ep563-ep563_f0741_24.70s.jpg" alt="第563回の検証フレーム"><figcaption>ep563-ep563_f0741_24.70s</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>調整後の再投影誤差中央値は0.108画素で、前回の0.082画素を上回りました。全観測の条件は2回で異なります。</li>
+    <li>水面や細い彫刻の境界には補間による伸びや揺れが残り得ます。未撮影の裏側と実寸の精度は未評価です。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    EPFL fountain-P11（研究・評価用）
+https://documents.epfl.ch/groups/c/cv/cvlab-unit/www/data/multiview/modelFountain.html
+C. Strecha, W. von Hansen, L. Van Gool, P. Fua, U. Thoennessen, “On Benchmarking Camera Calibration and Multi-View Stereo for High Resolution Imagery”, CVPR 2008.
+BloodSpatial / Skeegan123（MIT）
+https://github.com/Skeegan123/bloodspatial/tree/113bd5c733cf5bb938fff953de84e72d80ae7419<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>

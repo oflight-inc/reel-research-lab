@@ -3414,3 +3414,9 @@
 - 完成動画: [Release v0.562.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.562.0)（解説 1080×1920 / 50秒 / 30fps / H.264 + AAC 48 kHz ステレオ / 24.74 MB / 日本語ナレーション）
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep562.html
 - 制作過程: [project-562/](project-562/)
+
+## 第563回　噴水の、横顔。11枚の写真で約118度の回り込み
+
+- 完成動画: [Release v0.563.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.563.0)（解説 1080×1920 / 60秒 / 30fps / H.264 + AAC 48 kHz ステレオ / 26.82 MB / 日本語ナレーション）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep563.html
+- 制作過程: [project-563/](project-563/)
