@@ -4815,10 +4815,6 @@
    "project/verification.json": 1203,
    "script.md": 3316,
    "video.mp4": 26277681
-  },
-  "ep999": {
-   "episode.json": 1000,
-   "video.mp4": 12345678
   }
  },
  "extra_files": {
@@ -7651,7 +7647,7 @@
   },
   "note": "First scan 2026-12-21 (record only, no report). Scope: files directly in each ep folder (none found beyond publish-relevant) and directly in project/ excluding project/source/, plus project/measurements/sync-verification.json found by search. Contents of other project subfolders (audio, parts, models, base, measurements other files) were not individually recorded."
  },
- "generated_at": "2026-12-28T13:25:00+09:00",
+ "generated_at": "2026-12-28T13:17:43+09:00",
  "legacy": {
   "ep01": {
    "cover.jpg": 278489,
