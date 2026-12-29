@@ -148,6 +148,7 @@
 ## 第18回　ゲームソフトは全部で何本？ 伸びるグラフの作り方
 
 - 完成動画: [Release v0.18.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.18.0)（1080×1920 / 60秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 6.66 MB）
+- YouTube Shorts: https://youtube.com/shorts/QWduYICsyjw
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep18.html
 - 制作過程: [project-18/](project-18/)
 
