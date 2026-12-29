@@ -155,6 +155,7 @@
 ## 第19回　ゲームの本数を3Dにしたら？ Blenderで伸ばす20年分のグラフ
 
 - 完成動画: [Release v0.19.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.19.0)（1080×1920 / 55秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 15.89 MB）
+- YouTube Shorts: https://youtube.com/shorts/CMEr12FRPp0
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep19.html
 - 制作過程: [project-19/](project-19/)
 
