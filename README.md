@@ -169,6 +169,7 @@
 ## 第21回　Blenderで『零時投票』を3Dに。トゥーンアニメの作り方
 
 - 完成動画: [Release v0.21.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.21.0)（1080×1920 / 60秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 21.11 MB）
+- YouTube Shorts: https://youtube.com/shorts/0qRVhdkem_Y
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep21.html
 - 制作過程: [project-21/](project-21/)
 
