@@ -183,6 +183,7 @@
 ## 第23回　振り向いたあと、髪はどう揺れる？ Blenderで『零時投票』の髪と衣装を動かす
 
 - 完成動画: [Release v0.23.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.23.0)（1080×1920 / 60秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 25.51 MB）
+- YouTube Shorts: https://youtube.com/shorts/bZCmUFvj94I
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep23.html
 - 制作過程: [project-23/](project-23/)
 
