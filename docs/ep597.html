@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 597｜近づいても大きくならない灯台</title>
+<meta name="description" content="灯台は動いてる？
+靴跡の奥行きに続き、カメラとレンズで遠近感を変えました。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第597回　近づいても大きくならない灯台</h1>
+  <p class="sub">灯台は動いてる？
+靴跡の奥行きに続き、カメラとレンズで遠近感を変えました。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover597.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.597.0/video-ep597.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">解説 1080×1920 / 30秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.597.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep596.html">第596回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>靴跡の奥行きに続き、カメラとレンズで遠近感を変えました。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>後ろの島を見て</td><td>灯台を残して景色を動かす。カメラの前進とズームを連動。</td></tr>
+    <tr><td>画面の中心を決める</td><td>灯台の中央を水平に見る。高さと傾きを固定。</td></tr>
+    <tr><td>普通に近づく</td><td>距離が半分なら約２倍に。固定レンズの例。</td></tr>
+    <tr><td>レンズも半分に</td><td>距離と焦点距離を同じ比率へ。基準面の見かけの高さを保つ。</td></tr>
+    <tr><td>高さを比べる</td><td>灯台の上下に目印を置く。奥にある島の動きを確認。</td></tr>
+    <tr><td>景色が離れていく</td><td>これがドリーズーム。前進とズームアウトを同時に。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-597">リポジトリの project-597 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>Blenderシーン生成と描画</td><td>45.21秒</td></tr>
+    <tr><td>本編の合成と圧縮</td><td>8.689秒</td></tr>
+    <tr><td>解説の合成と圧縮</td><td>15.241秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep597-01.jpg" alt="第597回の検証フレーム"><figcaption>ep597-01</figcaption></figure>
+    <figure><img src="assets/ep597-02.jpg" alt="第597回の検証フレーム"><figcaption>ep597-02</figcaption></figure>
+    <figure><img src="assets/ep597-03.jpg" alt="第597回の検証フレーム"><figcaption>ep597-03</figcaption></figure>
+    <figure><img src="assets/ep597-04.jpg" alt="第597回の検証フレーム"><figcaption>ep597-04</figcaption></figure>
+    <figure><img src="assets/ep597-05.jpg" alt="第597回の検証フレーム"><figcaption>ep597-05</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>灯台中央までの距離を24から12へ、焦点距離を70.32から35.16 mmへ変更。一定になるのは中心を通る基準面の倍率で、立体物の手前と奥にはわずかな差があります。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    映像は自作CG。音楽と効果音はプログラムで合成し、解説にIrodori-TTSの男性Bを使用しました。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>
