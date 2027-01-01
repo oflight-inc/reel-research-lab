@@ -3633,3 +3633,9 @@
 - 完成動画: [Release v0.597.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.597.0)（解説 1080×1920 / 30秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション）
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep597.html
 - 制作過程: [project-597/](project-597/)
+
+## 第598回　平らな絵の奥を、魚が横切る
+
+- 完成動画: [Release v0.598.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.598.0)（解説 1080×1920 / 30秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep598.html
+- 制作過程: [project-598/](project-598/)
