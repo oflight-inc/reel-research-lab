@@ -3669,3 +3669,27 @@
 - 完成動画: [Release v0.603.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.603.0)（解説 1080×1920 / 30秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション）
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep603.html
 - 制作過程: [project-603/](project-603/)
+
+## 第604回　丸・四角・三角、すべて通る積み木
+
+- 完成動画: [Release v0.604.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.604.0)（解説 1080×1920 / 30秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep604.html
+- 制作過程: [project-604/](project-604/)
+
+## 第605回　切るたびにウインクするパンダ飴
+
+- 完成動画: [Release v0.605.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.605.0)（解説 1080×1920 / 30秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep605.html
+- 制作過程: [project-605/](project-605/)
+
+## 第606回　銀色の袋、中身はなに？
+
+- 完成動画: [Release v0.606.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.606.0)（解説 1080×1920 / 30秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep606.html
+- 制作過程: [project-606/](project-606/)
+
+## 第607回　振り子の波、いつ一列に戻る？
+
+- 完成動画: [Release v0.607.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.607.0)（解説 1080×1920 / 30秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep607.html
+- 制作過程: [project-607/](project-607/)
