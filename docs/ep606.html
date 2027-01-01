@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 606｜銀色の袋、中身はなに？</title>
+<meta name="description" content="中身、わかる？
+切り口で表情を見せた前回から、中身を薄い膜の凹凸で推理するクイズに変えました。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第606回　銀色の袋、中身はなに？</h1>
+  <p class="sub">中身、わかる？
+切り口で表情を見せた前回から、中身を薄い膜の凹凸で推理するクイズに変えました。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover606.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.606.0/video-ep606.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">解説 1080×1920 / 30秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.606.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep605.html">第605回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>切り口で表情を見せた前回から、中身を薄い膜の凹凸で推理するクイズに変えました。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>袋の中は？</td><td>輪郭だけで当ててみよう。真空パック風のCG。</td></tr>
+    <tr><td>ぶつかる面を作る</td><td>おもちゃに衝突判定を設定。台と各部品にコリジョンを追加。</td></tr>
+    <tr><td>膜をかぶせる</td><td>細かい格子にクロスを設定。56 × 62 分割　／　重力で変形。</td></tr>
+    <tr><td>曲げにくい膜</td><td>細かな形は隠れやすい。曲げ剛性 23。</td></tr>
+    <tr><td>やわらかい膜</td><td>曲げ剛性を 0.017 へ。硬さだけを変えた２つの計算。</td></tr>
+    <tr><td>背中のネジが目印</td><td>仕上げは表面に沿わせる。投影した膜から中身へ切り替え。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-606">リポジトリの project-606 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>Blenderシーン生成と描画</td><td>43.87秒</td></tr>
+    <tr><td>本編の合成と圧縮</td><td>5.676秒</td></tr>
+    <tr><td>解説の合成と圧縮</td><td>11.823秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep606-01.jpg" alt="第606回の検証フレーム"><figcaption>ep606-01</figcaption></figure>
+    <figure><img src="assets/ep606-02.jpg" alt="第606回の検証フレーム"><figcaption>ep606-02</figcaption></figure>
+    <figure><img src="assets/ep606-03.jpg" alt="第606回の検証フレーム"><figcaption>ep606-03</figcaption></figure>
+    <figure><img src="assets/ep606-04.jpg" alt="第606回の検証フレーム"><figcaption>ep606-04</figcaption></figure>
+    <figure><img src="assets/ep606-05.jpg" alt="第606回の検証フレーム"><figcaption>ep606-05</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>クロスと衝突を２条件で計算。通常の膜の再生用に頂点をシェイプキーに保存し、最後に表面へ投影した別の膜を重ねました。空気の流れや真空の圧力は計算していません。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    映像は自作CG。音楽と効果音はプログラムで合成し、解説にIrodori-TTSの男性Bを使用しました。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>
