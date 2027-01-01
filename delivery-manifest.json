@@ -5023,13 +5023,13 @@
    "video.mp4": 35444643
   },
   "ep600": {
-   "cover.jpg": 523309,
-   "episode.json": 2655,
-   "project/README.md": 1991,
-   "project/making.mp4": 16133505,
-   "project/verification.json": 1214,
+   "cover.jpg": 525322,
+   "episode.json": 2859,
+   "project/README.md": 2094,
+   "project/making.mp4": 18144827,
+   "project/verification.json": 1215,
    "script.md": 1476,
-   "video.mp4": 7850487
+   "video.mp4": 8053302
   },
   "ep601": {
    "cover.jpg": 500428,
@@ -12071,7 +12071,7 @@
   },
   "legacy": {}
  },
- "generated_at": "2027-01-02T03:08:52+09:00",
+ "generated_at": "2027-01-02T03:13:09+09:00",
  "legacy": {
   "ep01": {
    "cover.jpg": 278489,
