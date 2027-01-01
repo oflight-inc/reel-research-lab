@@ -3645,3 +3645,9 @@
 - 完成動画: [Release v0.599.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.599.0)（解説 1080×1920 / 30秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション）
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep599.html
 - 制作過程: [project-599/](project-599/)
+
+## 第600回　光が通ると浮かぶ、金属の傷
+
+- 完成動画: [Release v0.600.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.600.0)（解説 1080×1920 / 30秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep600.html
+- 制作過程: [project-600/](project-600/)
