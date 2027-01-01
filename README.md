@@ -3693,3 +3693,27 @@
 - 完成動画: [Release v0.607.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.607.0)（解説 1080×1920 / 30秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション）
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep607.html
 - 制作過程: [project-607/](project-607/)
+
+## 第608回　インクなしで描ける三日月
+
+- 完成動画: [Release v0.608.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.608.0)（解説 1080×1920 / 30秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep608.html
+- 制作過程: [project-608/](project-608/)
+
+## 第609回　ノック式ペン、芯はなぜ戻る？
+
+- 完成動画: [Release v0.609.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.609.0)（解説 1080×1920 / 30秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep609.html
+- 制作過程: [project-609/](project-609/)
+
+## 第610回　だるま落とし、残るのはどっち？
+
+- 完成動画: [Release v0.610.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.610.0)（解説 1080×1920 / 30秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep610.html
+- 制作過程: [project-610/](project-610/)
+
+## 第611回　まっすぐなのは、どのストロー？
+
+- 完成動画: [Release v0.611.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.611.0)（解説 1080×1920 / 30秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep611.html
+- 制作過程: [project-611/](project-611/)

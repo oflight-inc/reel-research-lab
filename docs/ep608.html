@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 608｜インクなしで描ける三日月</title>
+<meta name="description" content="何で描いてる？
+振り子の周期から毛の向きへ。青一色の布に月が現れ、反対から見ると明暗が入れ替わります。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第608回　インクなしで描ける三日月</h1>
+  <p class="sub">何で描いてる？
+振り子の周期から毛の向きへ。青一色の布に月が現れ、反対から見ると明暗が入れ替わります。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover608.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.608.0/video-ep608.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">解説 1080×1920 / 30秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.608.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep607.html">第607回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>振り子の周期から毛の向きへ。青一色の布に月が現れ、反対から見ると明暗が入れ替わります。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>インクのない絵</td><td>ローラーの後ろに月が浮かぶ。青い素材は１色だけ。</td></tr>
+    <tr><td>短い毛を並べる</td><td>横120本、縦150本。ヘアカーブと同じ位置に細い面を配置。</td></tr>
+    <tr><td>毛先だけを動かす</td><td>根元の座標はそのまま。毛先の傾きをシェイプキーで反転。</td></tr>
+    <tr><td>通った跡を残す</td><td>三日月の範囲だけを選ぶ。ローラーに合わせて24段階で倒す。</td></tr>
+    <tr><td>明暗が入れ替わる</td><td>見る方向を変える。スタジオ照明と面の向きに注目。</td></tr>
+    <tr><td>もう一度なでる</td><td>逆の順番で傾きを戻す。毛先がそろうと三日月が消える。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-608">リポジトリの project-608 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>Blenderシーン生成と描画</td><td>21.93秒</td></tr>
+    <tr><td>本編の合成と圧縮</td><td>4.269秒</td></tr>
+    <tr><td>解説の合成と圧縮</td><td>8.052秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep608-frame1.jpg" alt="第608回の検証フレーム"><figcaption>ep608-frame1</figcaption></figure>
+    <figure><img src="assets/ep608-frame2.jpg" alt="第608回の検証フレーム"><figcaption>ep608-frame2</figcaption></figure>
+    <figure><img src="assets/ep608-frame3.jpg" alt="第608回の検証フレーム"><figcaption>ep608-frame3</figcaption></figure>
+    <figure><img src="assets/ep608-frame4.jpg" alt="第608回の検証フレーム"><figcaption>ep608-frame4</figcaption></figure>
+    <figure><img src="assets/ep608-frame5.jpg" alt="第608回の検証フレーム"><figcaption>ep608-frame5</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>18,000本のヘアカーブを基準に、描画用の細い面をシェイプキーで倒しました。布の繊維を単純化した表現で、インクのテクスチャは使っていません。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    映像は自作CG。音楽と効果音はプログラムで合成し、解説にIrodori-TTSの男性Bを使用しました。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>

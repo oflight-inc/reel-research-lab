@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 610｜だるま落とし、残るのはどっち？</title>
+<meta name="description" content="どっちが残る？
+ペンの動きを指定した前回から、打つ速さで結果が変わる剛体計算へ。最上段を黄色い軌跡で追います。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第610回　だるま落とし、残るのはどっち？</h1>
+  <p class="sub">どっちが残る？
+ペンの動きを指定した前回から、打つ速さで結果が変わる剛体計算へ。最上段を黄色い軌跡で追います。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover610.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.610.0/video-ep610.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">解説 1080×1920 / 30秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.610.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep609.html">第609回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>ペンの動きを指定した前回から、打つ速さで結果が変わる剛体計算へ。最上段を黄色い軌跡で追います。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>下だけ抜ける？</td><td>木づちの速さを変えてみる。左はゆっくり、右は素早く。</td></tr>
+    <tr><td>条件をそろえる</td><td>同じ形の積み木を２組。各段の質量 1 kg　／　摩擦 0.43。</td></tr>
+    <tr><td>ゆっくり押す</td><td>上段が右へついてくる。木づちの往路は46フレーム。</td></tr>
+    <tr><td>素早く打つ</td><td>黄色い段だけが抜ける。同じ距離を３フレームで移動。</td></tr>
+    <tr><td>中心を追いかける</td><td>黄色い点が上段の中心。左右の最大のずれは約0.98と0.04。</td></tr>
+    <tr><td>刻みを変えて確認</td><td>今回、ずれが小さいのは右。１コマ10分割でも20分割でも同じ傾向。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-610">リポジトリの project-610 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>Blenderシーン生成と描画</td><td>19.17秒</td></tr>
+    <tr><td>本編の合成と圧縮</td><td>5.456秒</td></tr>
+    <tr><td>解説の合成と圧縮</td><td>13.43秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep610-frame1.jpg" alt="第610回の検証フレーム"><figcaption>ep610-frame1</figcaption></figure>
+    <figure><img src="assets/ep610-frame2.jpg" alt="第610回の検証フレーム"><figcaption>ep610-frame2</figcaption></figure>
+    <figure><img src="assets/ep610-frame3.jpg" alt="第610回の検証フレーム"><figcaption>ep610-frame3</figcaption></figure>
+    <figure><img src="assets/ep610-frame4.jpg" alt="第610回の検証フレーム"><figcaption>ep610-frame4</figcaption></figure>
+    <figure><img src="assets/ep610-frame5.jpg" alt="第610回の検証フレーム"><figcaption>ep610-frame5</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>２条件の剛体シミュレーションです。上段中心の最大横ずれは20分割時のBlenderシーン単位で表示。実物の測定値ではありません。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    映像は自作CG。音楽と効果音はプログラムで合成し、解説にIrodori-TTSの男性Bを使用しました。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>
