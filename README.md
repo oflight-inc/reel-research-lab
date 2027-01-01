@@ -3639,3 +3639,9 @@
 - 完成動画: [Release v0.598.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.598.0)（解説 1080×1920 / 30秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション）
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep598.html
 - 制作過程: [project-598/](project-598/)
+
+## 第599回　ひとつの窓だけ、先に夜が来る
+
+- 完成動画: [Release v0.599.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.599.0)（解説 1080×1920 / 30秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep599.html
+- 制作過程: [project-599/](project-599/)
