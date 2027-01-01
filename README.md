@@ -3651,3 +3651,9 @@
 - 完成動画: [Release v0.600.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.600.0)（解説 1080×1920 / 30秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション）
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep600.html
 - 制作過程: [project-600/](project-600/)
+
+## 第601回　引いても編み目が伸びないロープ
+
+- 完成動画: [Release v0.601.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.601.0)（解説 1080×1920 / 30秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep601.html
+- 制作過程: [project-601/](project-601/)
