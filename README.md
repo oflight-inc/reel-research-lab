@@ -3615,3 +3615,9 @@
 - 完成動画: [Release v0.594.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.594.0)（解説 1080×1920 / 30秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション）
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep594.html
 - 制作過程: [project-594/](project-594/)
+
+## 第595回　桜の花びらが相棒だけを避ける
+
+- 完成動画: [Release v0.595.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.595.0)（解説 1080×1920 / 30秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep595.html
+- 制作過程: [project-595/](project-595/)
