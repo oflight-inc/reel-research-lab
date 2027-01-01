@@ -3717,3 +3717,27 @@
 - 完成動画: [Release v0.611.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.611.0)（解説 1080×1920 / 30秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション）
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep611.html
 - 制作過程: [project-611/](project-611/)
+
+## 第612回　ピンの壁を押したの、だれ？
+
+- 完成動画: [Release v0.612.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.612.0)（解説 1080×1920 / 30秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep612.html
+- 制作過程: [project-612/](project-612/)
+
+## 第613回　寄木の箱、最初に動くのは何色？
+
+- 完成動画: [Release v0.613.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.613.0)（解説 1080×1920 / 30秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep613.html
+- 制作過程: [project-613/](project-613/)
+
+## 第614回　線を曲げたら、どんぶりが花びんに
+
+- 完成動画: [Release v0.614.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.614.0)（解説 1080×1920 / 30秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep614.html
+- 制作過程: [project-614/](project-614/)
+
+## 第615回　けん玉の玉の中、何が見える？
+
+- 完成動画: [Release v0.615.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.615.0)（解説 1080×1920 / 30秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep615.html
+- 制作過程: [project-615/](project-615/)

@@ -1,0 +1,157 @@
+{
+  "video": {
+    "sha256": "38f9b51bb7edf383fc2beb2f22c49d47675ce35e58ec37ca54993d90723b727b",
+    "width": 1080,
+    "height": 1920,
+    "codec": "h264",
+    "fps": 30.0,
+    "frames": 360,
+    "video_seconds": 12.0,
+    "container_seconds": 12.0,
+    "audio": "aac",
+    "sample_rate": 48000,
+    "channels": 2,
+    "integrated_lufs": -16.0,
+    "true_peak_dbtp": -2.4,
+    "decode_seconds": 0.521,
+    "bytes": 2708011,
+    "ai_audio": false,
+    "paid_promotion": false
+  },
+  "making": {
+    "sha256": "6823325d110f7031bc3405f86b06c1346efd3e23ada86f98df72ee016339b96d",
+    "width": 1080,
+    "height": 1920,
+    "codec": "h264",
+    "fps": 30.0,
+    "frames": 900,
+    "video_seconds": 30.0,
+    "container_seconds": 30.0,
+    "audio": "aac",
+    "sample_rate": 48000,
+    "channels": 2,
+    "integrated_lufs": -16.0,
+    "true_peak_dbtp": -5.4,
+    "decode_seconds": 1.043,
+    "bytes": 6463947,
+    "ai_audio": true,
+    "paid_promotion": false
+  },
+  "voice_seconds": [
+    4.2,
+    3.76,
+    3.92,
+    3.48,
+    3.64,
+    3.48
+  ],
+  "loop_mean_abs_diff": 0.9139,
+  "scene_sha256": "b1170d5fa9c79bda33bb818aee3171f705173f20e66e41f97b1961add37d5b1c",
+  "experiment": {
+    "section": [
+      [
+        1,
+        7760,
+        0,
+        1.129697
+      ],
+      [
+        10,
+        7760,
+        0,
+        1.129697
+      ],
+      [
+        20,
+        7760,
+        0,
+        1.129697
+      ],
+      [
+        30,
+        7760,
+        0,
+        1.12665
+      ],
+      [
+        40,
+        7760,
+        0,
+        1.117898
+      ],
+      [
+        50,
+        7760,
+        0,
+        1.142358
+      ],
+      [
+        60,
+        7760,
+        0,
+        1.199301
+      ],
+      [
+        70,
+        7760,
+        0,
+        1.243786
+      ],
+      [
+        80,
+        7760,
+        0,
+        1.256072
+      ],
+      [
+        90,
+        7760,
+        0,
+        1.254485
+      ],
+      [
+        100,
+        7760,
+        0,
+        1.254485
+      ],
+      [
+        110,
+        7760,
+        0,
+        1.264527
+      ],
+      [
+        120,
+        7760,
+        0,
+        1.302752
+      ],
+      [
+        130,
+        7760,
+        0,
+        1.359249
+      ],
+      [
+        140,
+        7760,
+        0,
+        1.391671
+      ],
+      [
+        150,
+        7760,
+        0,
+        1.391671
+      ]
+    ],
+    "wall": 0.064,
+    "steps": 80,
+    "rim_radius": [
+      1.815,
+      0.402,
+      0.968
+    ]
+  }
+}
