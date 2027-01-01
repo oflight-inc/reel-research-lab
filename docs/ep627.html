@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 627｜大ハズレなのに、缶が全部倒れた</title>
+<meta name="description" content="当たってないよね？
+潜水艇のカメラに続き、今回は保存した物理計算を確認します。前のテイクの球を重ねて、缶が倒れた理由を探ります。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第627回　大ハズレなのに、缶が全部倒れた</h1>
+  <p class="sub">当たってないよね？
+潜水艇のカメラに続き、今回は保存した物理計算を確認します。前のテイクの球を重ねて、缶が倒れた理由を探ります。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover627.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.627.0/video-ep627.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">解説 1080×1920 / 30秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.627.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep626.html">第626回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>潜水艇のカメラに続き、今回は保存した物理計算を確認します。前のテイクの球を重ねて、缶が倒れた理由を探ります。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>空振りで総崩れ？</td><td>ボールは右を通過。古い計算結果を残した場合の再現。</td></tr>
+    <tr><td>前の投球を見る</td><td>缶の真ん中に命中。ボールと缶にリジッドボディを設定。</td></tr>
+    <tr><td>結果を保存する</td><td>計算した動きをベイク。シーン → リジッドボディワールド。</td></tr>
+    <tr><td>軌道だけ変更すると</td><td>缶だけは前の動きで倒れる。保存した結果を使った比較用の再現。</td></tr>
+    <tr><td>計算をやり直す</td><td>古いベイクを解除して再計算。終了91フレーム、１コマ12分割。</td></tr>
+    <tr><td>命中と空振り</td><td>倒れた缶は９本と０本。傾きが60度を超えた缶を数えた。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-627">リポジトリの project-627 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>Blenderシーン生成と描画</td><td>27.39秒</td></tr>
+    <tr><td>本編の合成と圧縮</td><td>3.615秒</td></tr>
+    <tr><td>解説の合成と圧縮</td><td>7.426秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep627-frame1.jpg" alt="第627回の検証フレーム"><figcaption>ep627-frame1</figcaption></figure>
+    <figure><img src="assets/ep627-frame2.jpg" alt="第627回の検証フレーム"><figcaption>ep627-frame2</figcaption></figure>
+    <figure><img src="assets/ep627-frame3.jpg" alt="第627回の検証フレーム"><figcaption>ep627-frame3</figcaption></figure>
+    <figure><img src="assets/ep627-frame4.jpg" alt="第627回の検証フレーム"><figcaption>ep627-frame4</figcaption></figure>
+    <figure><img src="assets/ep627-frame5.jpg" alt="第627回の検証フレーム"><figcaption>ep627-frame5</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>剛体計算を２条件でベイクしました。失敗例は命中時の缶の動きに空振りの球を合わせた再現です。半透明の球は比較用。軌道を変えるだけで必ずこの現象が起こるわけではありません。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    映像は自作CG。音楽と効果音はプログラムで合成し、Blenderの設定表示には自作パネルを使い、解説にIrodori-TTSの男性Bを使用しました。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>

@@ -3795,3 +3795,21 @@
 - 完成動画: [Release v0.624.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.624.0)（解説 1080×1920 / 30秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション）
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep624.html
 - 制作過程: [project-624/](project-624/)
+
+## 第625回　角砂糖は無事。ロボのひじだけ大事件
+
+- 完成動画: [Release v0.625.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.625.0)（解説 1080×1920 / 30秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep625.html
+- 制作過程: [project-625/](project-625/)
+
+## 第626回　潜水艇に寄ると外装が輪切りに
+
+- 完成動画: [Release v0.626.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.626.0)（解説 1080×1920 / 30秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep626.html
+- 制作過程: [project-626/](project-626/)
+
+## 第627回　大ハズレなのに、缶が全部倒れた
+
+- 完成動画: [Release v0.627.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.627.0)（解説 1080×1920 / 30秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep627.html
+- 制作過程: [project-627/](project-627/)
