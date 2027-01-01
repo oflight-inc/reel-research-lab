@@ -5022,6 +5022,15 @@
    "script.md": 4833,
    "video.mp4": 35444643
   },
+  "ep600": {
+   "cover.jpg": 523309,
+   "episode.json": 2655,
+   "project/README.md": 1991,
+   "project/making.mp4": 16133505,
+   "project/verification.json": 1214,
+   "script.md": 1476,
+   "video.mp4": 7850487
+  },
   "ep61": {
    "cover.jpg": 1001783,
    "episode.json": 3918,
@@ -11135,6 +11144,12 @@
     "project/work/scene-check.json": 5869,
     "project/work/sim-check.json": 73
    },
+   "ep600": {
+    "project/licenses/Irodori/Irodori-TTS-LICENSE": 1178,
+    "project/licenses/Irodori/NOTICE": 1231,
+    "project/licenses/Irodori/Semantic-DACVAE-LICENSE": 1470,
+    "project/licenses/Irodori/llm-jp-3-150m-LICENSE": 11507
+   },
    "ep61": {
     "project/Autumn.hipnc": 2846247,
     "project/work/camera.json": 160,
@@ -12011,7 +12026,7 @@
   },
   "legacy": {}
  },
- "generated_at": "2027-01-02T03:02:20+09:00",
+ "generated_at": "2027-01-02T03:05:26+09:00",
  "legacy": {
   "ep01": {
    "cover.jpg": 278489,
