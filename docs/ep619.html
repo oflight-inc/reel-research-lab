@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 619｜パンケーキがフライパンを追いかける</title>
+<meta name="description" content="空中で横に逃げた？
+サボテンが形を共有した前回に続いて、今度は親の動きが空中の生地に伝わってしまう場面を直します。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第619回　パンケーキがフライパンを追いかける</h1>
+  <p class="sub">空中で横に逃げた？
+サボテンが形を共有した前回に続いて、今度は親の動きが空中の生地に伝わってしまう場面を直します。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover619.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.619.0/video-ep619.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">解説 1080×1920 / 30秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.619.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep618.html">第618回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>サボテンが形を共有した前回に続いて、今度は親の動きが空中の生地に伝わってしまう場面を直します。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>どこまでついてくる？</td><td>ひっくり返す途中で横移動。フライパンと生地の位置関係に注目。</td></tr>
+    <tr><td>親を決める</td><td>生地に Child Of を追加。ターゲットはフライパン。</td></tr>
+    <tr><td>離れても親子のまま</td><td>横の動きまで拾ってしまう。上から落ちてくるはずが横へ。</td></tr>
+    <tr><td>飛ぶときだけ切る</td><td>空中では影響を０にする。オブジェクトコンストレイント → 影響。</td></tr>
+    <tr><td>位置を保って切り替え</td><td>親の移動量が０のときに離す。空中の位置と回転には別のキーを打つ。</td></tr>
+    <tr><td>くるっと着地</td><td>戻ったところで影響を１に。同じ位置でつなげば跳ねない。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-619">リポジトリの project-619 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>Blenderシーン生成と描画</td><td>24.43秒</td></tr>
+    <tr><td>本編の合成と圧縮</td><td>3.857秒</td></tr>
+    <tr><td>解説の合成と圧縮</td><td>5.543秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep619-frame1.jpg" alt="第619回の検証フレーム"><figcaption>ep619-frame1</figcaption></figure>
+    <figure><img src="assets/ep619-frame2.jpg" alt="第619回の検証フレーム"><figcaption>ep619-frame2</figcaption></figure>
+    <figure><img src="assets/ep619-frame3.jpg" alt="第619回の検証フレーム"><figcaption>ep619-frame3</figcaption></figure>
+    <figure><img src="assets/ep619-frame4.jpg" alt="第619回の検証フレーム"><figcaption>ep619-frame4</figcaption></figure>
+    <figure><img src="assets/ep619-frame5.jpg" alt="第619回の検証フレーム"><figcaption>ep619-frame5</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>制約とキーで作った宙返りです。離陸と着地で親の移動量をゼロにそろえ、親の影響の有無を比較。空中の軌道は手付けです。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    映像は自作CG。音楽と効果音はプログラムで合成し、Blenderの設定表示には自作パネルを使い、解説にIrodori-TTSの男性Bを使用しました。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>

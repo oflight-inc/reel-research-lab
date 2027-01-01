@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 618｜一鉢だけ曲げたのに、温室じゅうがペコリ</title>
+<meta name="description" content="全員に頼んだっけ？
+浮き輪の見えない面に続き、12鉢のサボテンが共有する見えないつながりを探します。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第618回　一鉢だけ曲げたのに、温室じゅうがペコリ</h1>
+  <p class="sub">全員に頼んだっけ？
+浮き輪の見えない面に続き、12鉢のサボテンが共有する見えないつながりを探します。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover618.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.618.0/video-ep618.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">解説 1080×1920 / 30秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.618.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep617.html">第617回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>浮き輪の見えない面に続き、12鉢のサボテンが共有する見えないつながりを探します。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>全員がぺこり</td><td>３番だけ曲げたい。鉢の番号に注目。</td></tr>
+    <tr><td>もとは一鉢</td><td>サボテンの形を共有。鉢と番号札は別のオブジェクト。</td></tr>
+    <tr><td>同じ形を共有する</td><td>Alt ＋ D でリンク複製。編集モードの変形はみんなに届く。</td></tr>
+    <tr><td>共有先を確認</td><td>別の鉢にも編集が伝わる。下の表示は分離後のデータ名。</td></tr>
+    <tr><td>３番だけ独立</td><td>メッシュの利用者数をクリック。データプロパティで１個だけ分離。</td></tr>
+    <tr><td>３番だけ曲がった</td><td>ほかの11個は共有したまま。動きはシェイプキーで再現。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-618">リポジトリの project-618 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>Blenderシーン生成と描画</td><td>17.59秒</td></tr>
+    <tr><td>本編の合成と圧縮</td><td>5.446秒</td></tr>
+    <tr><td>解説の合成と圧縮</td><td>11.152秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep618-frame1.jpg" alt="第618回の検証フレーム"><figcaption>ep618-frame1</figcaption></figure>
+    <figure><img src="assets/ep618-frame2.jpg" alt="第618回の検証フレーム"><figcaption>ep618-frame2</figcaption></figure>
+    <figure><img src="assets/ep618-frame3.jpg" alt="第618回の検証フレーム"><figcaption>ep618-frame3</figcaption></figure>
+    <figure><img src="assets/ep618-frame4.jpg" alt="第618回の検証フレーム"><figcaption>ep618-frame4</figcaption></figure>
+    <figure><img src="assets/ep618-frame5.jpg" alt="第618回の検証フレーム"><figcaption>ep618-frame5</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>メッシュを共有する11個と独立した１個を作成。編集途中のお辞儀は同じ変形をシェイプキーで再現しています。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    映像は自作CG。音楽と効果音はプログラムで合成し、Blenderの設定表示には自作パネルを使い、解説にIrodori-TTSの男性Bを使用しました。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 617｜浮き輪の穴に、ボールが置けた</title>
+<meta name="description" content="なぜ落ちない？
+模様の座標から衝突の形へ。真上のボールが落ちない原因を横から確かめます。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第617回　浮き輪の穴に、ボールが置けた</h1>
+  <p class="sub">なぜ落ちない？
+模様の座標から衝突の形へ。真上のボールが落ちない原因を横から確かめます。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover617.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.617.0/video-ep617.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">解説 1080×1920 / 30秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.617.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep616.html">第616回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>模様の座標から衝突の形へ。真上のボールが落ちない原因を横から確かめます。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>穴の上で止まった</td><td>ボールを真ん中に落とす。浮き輪にはパッシブの剛体を設定。</td></tr>
+    <tr><td>横から見てみよう</td><td>下に支えはないのに…。ボールの半径 0.515　穴の半径 0.903。</td></tr>
+    <tr><td>見えないふた</td><td>水色の線は判定面の図。外側を包む「凸包」で計算。</td></tr>
+    <tr><td>形を切り替える</td><td>凸包は穴もふさいでしまう。物理演算 → リジッドボディ → 衝突。</td></tr>
+    <tr><td>メッシュに変更</td><td>表面の形で判定し直す。上が修正前、下が修正後。</td></tr>
+    <tr><td>下のベルに届いた</td><td>落とす高さも球も同じ。判定に使う形だけを変更。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-617">リポジトリの project-617 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>Blenderシーン生成と描画</td><td>20.15秒</td></tr>
+    <tr><td>本編の合成と圧縮</td><td>6.785秒</td></tr>
+    <tr><td>解説の合成と圧縮</td><td>9.028秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep617-frame1.jpg" alt="第617回の検証フレーム"><figcaption>ep617-frame1</figcaption></figure>
+    <figure><img src="assets/ep617-frame2.jpg" alt="第617回の検証フレーム"><figcaption>ep617-frame2</figcaption></figure>
+    <figure><img src="assets/ep617-frame3.jpg" alt="第617回の検証フレーム"><figcaption>ep617-frame3</figcaption></figure>
+    <figure><img src="assets/ep617-frame4.jpg" alt="第617回の検証フレーム"><figcaption>ep617-frame4</figcaption></figure>
+    <figure><img src="assets/ep617-frame5.jpg" alt="第617回の検証フレーム"><figcaption>ep617-frame5</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>固定した浮き輪で衝突形状を比較しました。水色の線は凸包の上面を表す補助図です。長さはBlenderのシーン単位です。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    映像は自作CG。音楽と効果音はプログラムで合成し、Blenderの設定表示には自作パネルを使い、解説にIrodori-TTSの男性Bを使用しました。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>

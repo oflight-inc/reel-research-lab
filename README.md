@@ -3741,3 +3741,39 @@
 - 完成動画: [Release v0.615.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.615.0)（解説 1080×1920 / 30秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション）
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep615.html
 - 制作過程: [project-615/](project-615/)
+
+## 第616回　スイカは回る。しま模様だけ止まる。
+
+- 完成動画: [Release v0.616.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.616.0)（解説 1080×1920 / 30秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep616.html
+- 制作過程: [project-616/](project-616/)
+
+## 第617回　浮き輪の穴に、ボールが置けた
+
+- 完成動画: [Release v0.617.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.617.0)（解説 1080×1920 / 30秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep617.html
+- 制作過程: [project-617/](project-617/)
+
+## 第618回　一鉢だけ曲げたのに、温室じゅうがペコリ
+
+- 完成動画: [Release v0.618.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.618.0)（解説 1080×1920 / 30秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep618.html
+- 制作過程: [project-618/](project-618/)
+
+## 第619回　パンケーキがフライパンを追いかける
+
+- 完成動画: [Release v0.619.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.619.0)（解説 1080×1920 / 30秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep619.html
+- 制作過程: [project-619/](project-619/)
+
+## 第620回　こいのぼり、風を入れたら全員脱走
+
+- 完成動画: [Release v0.620.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.620.0)（解説 1080×1920 / 30秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep620.html
+- 制作過程: [project-620/](project-620/)
+
+## 第621回　真っ黒なスプーンを、塗らずに銀色に
+
+- 完成動画: [Release v0.621.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.621.0)（解説 1080×1920 / 30秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep621.html
+- 制作過程: [project-621/](project-621/)
