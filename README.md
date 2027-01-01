@@ -3603,3 +3603,9 @@
 - 完成動画: [Release v0.592.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.592.0)（解説 1080×1920 / 30秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション）
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep592.html
 - 制作過程: [project-592/](project-592/)
+
+## 第593回　波が消えたあと、砂だけが覚えてる
+
+- 完成動画: [Release v0.593.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.593.0)（解説 1080×1920 / 30秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep593.html
+- 制作過程: [project-593/](project-593/)
