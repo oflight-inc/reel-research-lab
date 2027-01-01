@@ -3597,3 +3597,9 @@
 - 完成動画: [Release v0.591.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.591.0)（解説 1080×1920 / 60秒 / 30fps / H.264・AAC 48kHz ステレオ / 日本語ナレーション）
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep591.html
 - 制作過程: [project-591/](project-591/)
+
+## 第592回　泳ぐのをやめた瞬間、見えた？
+
+- 完成動画: [Release v0.592.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.592.0)（解説 1080×1920 / 30秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep592.html
+- 制作過程: [project-592/](project-592/)
