@@ -3777,3 +3777,21 @@
 - 完成動画: [Release v0.621.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.621.0)（解説 1080×1920 / 30秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション）
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep621.html
 - 制作過程: [project-621/](project-621/)
+
+## 第622回　除雪車が走るのに、足元は空回り
+
+- 完成動画: [Release v0.622.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.622.0)（解説 1080×1920 / 30秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep622.html
+- 制作過程: [project-622/](project-622/)
+
+## 第623回　口を開けると自分のあごを食べるカバ
+
+- 完成動画: [Release v0.623.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.623.0)（解説 1080×1920 / 30秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep623.html
+- 制作過程: [project-623/](project-623/)
+
+## 第624回　回転ずし、カーブだけ大渋滞
+
+- 完成動画: [Release v0.624.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.624.0)（解説 1080×1920 / 30秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep624.html
+- 制作過程: [project-624/](project-624/)
