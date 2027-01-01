@@ -3663,3 +3663,9 @@
 - 完成動画: [Release v0.602.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.602.0)（解説 1080×1920 / 30秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション）
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep602.html
 - 制作過程: [project-602/](project-602/)
+
+## 第603回　逆回転するプロペラの正体
+
+- 完成動画: [Release v0.603.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.603.0)（解説 1080×1920 / 30秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep603.html
+- 制作過程: [project-603/](project-603/)
