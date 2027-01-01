@@ -190,6 +190,7 @@
 ## 第24回　腕を組むと袖はどうなる？ Blenderで『零時投票』の布同士の衝突を試す
 
 - 完成動画: [Release v0.24.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.24.0)（1080×1920 / 60秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 23.66 MB）
+- YouTube Shorts: https://youtube.com/shorts/ELummF1dsKU
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep24.html
 - 制作過程: [project-24/](project-24/)
 
