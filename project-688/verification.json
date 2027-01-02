@@ -1,0 +1,106 @@
+{
+  "video": {
+    "sha256": "7a7cdbbcdb599358a665137edf4e8809977aef1c1d009a3f79c18d7df37dc12f",
+    "width": 1080,
+    "height": 1920,
+    "codec": "h264",
+    "fps": 30.0,
+    "frames": 480,
+    "video_seconds": 16.0,
+    "container_seconds": 16.0,
+    "audio": "aac",
+    "sample_rate": 48000,
+    "channels": 2,
+    "integrated_lufs": -16.0,
+    "true_peak_dbtp": -2.6,
+    "decode_seconds": 0.775,
+    "bytes": 1872325,
+    "ai_audio": false,
+    "paid_promotion": false
+  },
+  "making": {
+    "sha256": "14a88bcfec6effe687c6fd113862998eccbe7c21404fa8d3175c8bcf94521e38",
+    "width": 1080,
+    "height": 1920,
+    "codec": "h264",
+    "fps": 30.0,
+    "frames": 1200,
+    "video_seconds": 40.0,
+    "container_seconds": 40.0,
+    "audio": "aac",
+    "sample_rate": 48000,
+    "channels": 2,
+    "integrated_lufs": -16.0,
+    "true_peak_dbtp": -4.4,
+    "decode_seconds": 1.647,
+    "bytes": 4345220,
+    "ai_audio": true,
+    "paid_promotion": false
+  },
+  "voice_seconds": [
+    3.88,
+    3.48,
+    3.36,
+    4.28,
+    4.0,
+    4.0,
+    3.76,
+    4.4
+  ],
+  "loop_mean_abs_diff": 0.7447,
+  "experiment": {
+    "before": [
+      "",
+      ":",
+      ":m",
+      ":mt"
+    ],
+    "after": [
+      "",
+      ":",
+      ":m",
+      "会場は月の間です。\n２階へお越しください。"
+    ],
+    "miss": [
+      "",
+      ":",
+      ":m",
+      ":mx"
+    ],
+    "lines": [
+      "会場は月の間です。",
+      "２階へお越しください。"
+    ],
+    "key": ":mt",
+    "ok": true
+  },
+  "source": {
+    "ink.js": "25b98fb2c5dc7c6d195fb0c8aa208ddcfa9f26bbc552a8f3ef2074699830c235",
+    "measure.py": "a2d9fe2aa5f3012b3068a5467a2a9cee84acd8e54b0aa055802470ee702524f6",
+    "reel.py": "5e6586a6565b64295aa133fafdf7f9942d6e40ad6ae19698207ab6c6a7d838ca",
+    "score.py": "e5768e86eed9685c3adb68515fcfa5c82c64089300284b371774872ccb20912e",
+    "shoot.cjs": "0513aadd074b0bc709e43b0c3bb9143373ff297d9ed30a4661480de82c515852",
+    "synth.py": "6e7e5560fdb9d3d74507e3812227707e311cf1d00a930ffd4b610fcac4edc000",
+    "talk.py": "7b6a30458fbfe08669644dbd06827249848d067bddbdfb9ba23133c45ec3fea5",
+    "typography.py": "ec93dfffe81fb745e6e96b355421f0231f11bf19175029a6882d5c4ba0e5a969",
+    "B017/change.txt": "817400ff2da41cc70bbf9f83d191c7fab7a44e5904182ea41697d9ea3fd0d48b",
+    "B017/data.json": "3f944389046f9ffe1de63dfa77471aab477aeef4b62665421ae667e8ff570c25",
+    "B017/experiment.py": "70f0ae98d839896dc068a2712cb903cbf14a7ef9e7d18a9a76823b338c0db5b0",
+    "B017/notice.yml": "005f24227eb2c0cc355bf88d93eab6b627816f29c80afc78f008863d9a0d7608",
+    "B017/plan.txt": "67087aa425b9597e2218de1607262bdad50d498eee315924544416d057b0e037",
+    "B017/scene.js": "6bf514f7ac176e442471ae371ebe76c121fd8e3227aede241bc9f1d40529f77c",
+    "B017/seconds": "08ff698b8dbe4775ea1ea9a7de97e529b35d62edc6095b6dee24b77623e0757d",
+    "B017/setup.py": "867dc80555818554b792d15a824b6147a4278e332f83f7e069efc5d48b17eb39",
+    "B017/steps.txt": "f9c3d4e88330d57d8ce211220d3454fe2977761b0a0882b6014625b5118a6ae3",
+    "B017/test.json": "b27d7a9f86d2f77c18d78ad197049d1af6f45deb9520bf8e5287f47cc1ac81a0",
+    "B017/trigger.rs": "ba6aa26dc85dbce6837cc0bf13c14cf2ecaebdff06e022098f55c404d9b6ff20",
+    "B017/voice/0.wav": "e2f957dc3606e72faae34a6bda9c4057103da73b21d080b05fbc5a483ac52bdb",
+    "B017/voice/1.wav": "ec63630cb826e58c7651d1181ebededcf1497a64a055d5cee3c5bfaebaf060f5",
+    "B017/voice/2.wav": "d481b49e7eeabb86beb6943836d04314bc26df5817cd8df78a4c577d59f9752c",
+    "B017/voice/3.wav": "e7b242daa45605277bfef5369098c88c5c98760c2788ecdf5e0d299ae90c50b2",
+    "B017/voice/4.wav": "4414b9075ba21837f55ff042a6e4c9ec491ba8ca8cd884a9af82ac405873b16c",
+    "B017/voice/5.wav": "fe05b80648e78a8ff7acc01744d9156f3b30e4ad0c1fa6d6a4f329d63d87f27b",
+    "B017/voice/6.wav": "ace979ef0a5ec8fb990984c2476db92c2dfae708ee328adbdadf493263f6074d",
+    "B017/voice/7.wav": "8475c24fd460827d76750f3c2e1e1a2d5f47f146cb0160bee391d61006b54b74"
+  }
+}

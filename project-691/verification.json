@@ -1,0 +1,109 @@
+{
+  "video": {
+    "sha256": "3b41c0d9c3b9cb81237211e99376173de9f4d2c8c938e4aea00354675f3bd402",
+    "width": 1080,
+    "height": 1920,
+    "codec": "h264",
+    "fps": 30.0,
+    "frames": 480,
+    "video_seconds": 16.0,
+    "container_seconds": 16.0,
+    "audio": "aac",
+    "sample_rate": 48000,
+    "channels": 2,
+    "integrated_lufs": -16.0,
+    "true_peak_dbtp": -3.2,
+    "decode_seconds": 0.556,
+    "bytes": 2406928,
+    "ai_audio": false,
+    "paid_promotion": false
+  },
+  "making": {
+    "sha256": "2800a82572d0c0ae7368d42c60a9b29a35c0ee163add8b6c0d628816d52fa1bb",
+    "width": 1080,
+    "height": 1920,
+    "codec": "h264",
+    "fps": 30.0,
+    "frames": 1200,
+    "video_seconds": 40.0,
+    "container_seconds": 40.0,
+    "audio": "aac",
+    "sample_rate": 48000,
+    "channels": 2,
+    "integrated_lufs": -16.1,
+    "true_peak_dbtp": -4.7,
+    "decode_seconds": 1.124,
+    "bytes": 6007635,
+    "ai_audio": true,
+    "paid_promotion": false
+  },
+  "voice_seconds": [
+    3.76,
+    4.16,
+    3.48,
+    4.28,
+    3.88,
+    3.48,
+    3.36,
+    4.16
+  ],
+  "loop_mean_abs_diff": 0.8454,
+  "experiment": {
+    "saved": {
+      "旅の予定": {
+        "dest": "帰りの電車",
+        "lines": [
+          "午前　海辺を散歩",
+          "午後　星の岬へ"
+        ]
+      },
+      "帰りの電車": {
+        "dest": "旅の予定",
+        "lines": [
+          "星の岬駅　発",
+          "16:30"
+        ]
+      }
+    },
+    "path": [
+      "旅の予定",
+      "帰りの電車",
+      "旅の予定"
+    ],
+    "online": false,
+    "requests": 0,
+    "ok": true
+  },
+  "source": {
+    "ink.js": "25b98fb2c5dc7c6d195fb0c8aa208ddcfa9f26bbc552a8f3ef2074699830c235",
+    "measure.py": "a2d9fe2aa5f3012b3068a5467a2a9cee84acd8e54b0aa055802470ee702524f6",
+    "reel.py": "5e6586a6565b64295aa133fafdf7f9942d6e40ad6ae19698207ab6c6a7d838ca",
+    "score.py": "33588786f05bf30fbffd632a46d50d601c3e1218a99c0727f5537eeeef09ea23",
+    "shoot.cjs": "0513aadd074b0bc709e43b0c3bb9143373ff297d9ed30a4661480de82c515852",
+    "synth.py": "6e7e5560fdb9d3d74507e3812227707e311cf1d00a930ffd4b610fcac4edc000",
+    "talk.py": "7b6a30458fbfe08669644dbd06827249848d067bddbdfb9ba23133c45ec3fea5",
+    "typography.py": "ec93dfffe81fb745e6e96b355421f0231f11bf19175029a6882d5c4ba0e5a969",
+    "B020/change.txt": "82f71a275928f30efeaa33937ffc206f1d36e73b9180990eb80909c3a6f54e80",
+    "B020/data.json": "a366815fbd87d66bf42894160c39c19bc4711e7e8acc1b0c344933f65d80b333",
+    "B020/local.cjs": "36f0884b1635b49978c46fe40687fcccaece3184e1313d6a0f778a4c896a1d65",
+    "B020/media0.png": "2369d6e22c58dda44f59773ba239671e185160bee2688e9e693604b71d8c0ffe",
+    "B020/media1.png": "b460eda19b720a82c674561ccff030fb36afcac92f4b9d514531e546a0776860",
+    "B020/media2.png": "2369d6e22c58dda44f59773ba239671e185160bee2688e9e693604b71d8c0ffe",
+    "B020/plan.txt": "8759acae92515eed6fea0f02c7cf0f4722bc596cd7fcd67d5500036c9798d063",
+    "B020/scene.js": "d5790c1056bb68720d69b2272de80727e6f696d899d0a5b77cf7c528b32ebbc3",
+    "B020/seconds": "0f3ade507ae084f3f28bc73edb9438760fd335c3c13ef5b9fd7862cfb604b730",
+    "B020/steps.txt": "d7b655e2747aa7da96aa2fbcb00c89e573a419bec2912b69bf2ccfbc1692b088",
+    "B020/test.json": "2cd6f52697545a8c85563f63b5f381f6dbdd973ea4293d8dc02f3179c0051d35",
+    "B020/trip.html": "90fcb573ac8ba28120d96bec816f91e144b97ed07fd2b1c309fe8869782502cd",
+    "B020/帰りの電車.md": "1c1b8f13c63bd3263fa625cf0023c633b5b80d286e87181dc57e10c0ae560cc6",
+    "B020/旅の予定.md": "815de1863aeafb14538f153de9c18ccc13307c213631cc9ff2a7e36fd0f8a2c8",
+    "B020/voice/0.wav": "65642b587f0188e12c9e46aef64b717307036941a5fb9f07ff9d969ff8172b97",
+    "B020/voice/1.wav": "200e6ff49aa266dd6d22a3af9763846f23567547ce3d02ffbb505fbc7268b774",
+    "B020/voice/2.wav": "f195523996aeb53463e9338f6a0a4e984accde0362d9c9a4f516f3a6e17ecfa2",
+    "B020/voice/3.wav": "2dc5cde1b494f48ba77a6382ff62d9d919fbf4d1223b6a65ef782ca9af8e9d3d",
+    "B020/voice/4.wav": "ab57849104da9e6b62333f3d24c6e34d1404a5cea91c4fda790a7268da7f528d",
+    "B020/voice/5.wav": "7cba63aaeaae4e8d07c88cd323dff9abcac5bcb94ff5ea671a7ce11749f83e25",
+    "B020/voice/6.wav": "8b9494aafb6a5e93a73e4b73b0453e5d443c6149f11d90b622e753f1fba2ced7",
+    "B020/voice/7.wav": "9a2816aab6bfcd00271c0dba18a803d0530c89cd09e85f2b513878777d3a7f83"
+  }
+}

@@ -1,0 +1,152 @@
+{
+  "video": {
+    "sha256": "690c5a68760ba074319152cf2ed799916fb602b360ec4e6db44e4960531453d8",
+    "width": 1080,
+    "height": 1920,
+    "codec": "h264",
+    "fps": 30.0,
+    "frames": 480,
+    "video_seconds": 16.0,
+    "container_seconds": 16.0,
+    "audio": "aac",
+    "sample_rate": 48000,
+    "channels": 2,
+    "integrated_lufs": -16.1,
+    "true_peak_dbtp": -1.9,
+    "decode_seconds": 0.921,
+    "bytes": 1738538,
+    "ai_audio": false,
+    "paid_promotion": false
+  },
+  "making": {
+    "sha256": "b436f4784710d39413ef31df6eff3080b6556fa446e116ac6ebda51dca548d49",
+    "width": 1080,
+    "height": 1920,
+    "codec": "h264",
+    "fps": 30.0,
+    "frames": 1200,
+    "video_seconds": 40.0,
+    "container_seconds": 40.0,
+    "audio": "aac",
+    "sample_rate": 48000,
+    "channels": 2,
+    "integrated_lufs": -16.0,
+    "true_peak_dbtp": -5.0,
+    "decode_seconds": 1.449,
+    "bytes": 4269517,
+    "ai_audio": true,
+    "paid_promotion": false
+  },
+  "voice_seconds": [
+    4.28,
+    4.56,
+    3.76,
+    3.76,
+    4.28,
+    3.6,
+    4.16,
+    4.0
+  ],
+  "loop_mean_abs_diff": 0.6894,
+  "experiment": {
+    "actions": [
+      {
+        "kind": "click",
+        "target": "#note"
+      },
+      {
+        "kind": "insert",
+        "text": "集合　08:30",
+        "value": "集合　08:30"
+      },
+      {
+        "kind": "insert",
+        "text": "\n",
+        "value": "集合　08:30\n"
+      },
+      {
+        "kind": "insert",
+        "text": "出発　09:00",
+        "value": "集合　08:30\n出発　09:00"
+      },
+      {
+        "kind": "insert",
+        "text": "\n",
+        "value": "集合　08:30\n出発　09:00\n"
+      },
+      {
+        "kind": "insert",
+        "text": "到着　10:15",
+        "value": "集合　08:30\n出発　09:00\n到着　10:15"
+      }
+    ],
+    "initial": "",
+    "original": "集合　08:30\n出発　09:00\n到着　10:15",
+    "copy": "集合　08:30\n出発　09:00\n到着　10:15",
+    "again": [
+      {
+        "kind": "click",
+        "target": "#note"
+      },
+      {
+        "kind": "insert",
+        "text": "集合　08:30",
+        "value": "集合　08:30"
+      },
+      {
+        "kind": "insert",
+        "text": "\n",
+        "value": "集合　08:30\n"
+      },
+      {
+        "kind": "insert",
+        "text": "出発　09:00",
+        "value": "集合　08:30\n出発　09:00"
+      },
+      {
+        "kind": "insert",
+        "text": "\n",
+        "value": "集合　08:30\n出発　09:00\n"
+      },
+      {
+        "kind": "insert",
+        "text": "到着　10:15",
+        "value": "集合　08:30\n出発　09:00\n到着　10:15"
+      }
+    ],
+    "ok": true
+  },
+  "source": {
+    "ink.js": "25b98fb2c5dc7c6d195fb0c8aa208ddcfa9f26bbc552a8f3ef2074699830c235",
+    "measure.py": "a2d9fe2aa5f3012b3068a5467a2a9cee84acd8e54b0aa055802470ee702524f6",
+    "reel.py": "5e6586a6565b64295aa133fafdf7f9942d6e40ad6ae19698207ab6c6a7d838ca",
+    "score.py": "e3a218b1cd2d2f12305a5ea24f4a2c2021a40de47c4a664c7a4e3034d6f9fc32",
+    "shoot.cjs": "0513aadd074b0bc709e43b0c3bb9143373ff297d9ed30a4661480de82c515852",
+    "synth.py": "6e7e5560fdb9d3d74507e3812227707e311cf1d00a930ffd4b610fcac4edc000",
+    "talk.py": "7b6a30458fbfe08669644dbd06827249848d067bddbdfb9ba23133c45ec3fea5",
+    "typography.py": "ec93dfffe81fb745e6e96b355421f0231f11bf19175029a6882d5c4ba0e5a969",
+    "B018/change.txt": "4146b63f9df5efde899f142bfa9a7ab29eb612ca24f0ba57f0709df96b97af63",
+    "B018/data.json": "fffb1026e1677eb0b0ae0cfd01bd10a2fd34f5b17f107dcb639001441cdee655",
+    "B018/media0.png": "94c8b849929a91a654cb2a4e74893965241c243995de49f23dd9087b73efa294",
+    "B018/media1.png": "6ad739c570bb692f9a986e852797a3cdf82fe5978aa411b793ef77c2cad88c2e",
+    "B018/media2.png": "b063b346643ae5b788e66b676d97976309b4ab27d98351526fe59b54c59e41f4",
+    "B018/media3.png": "5222c835639b796118b6e9d1715c86b22b119f865d4195bf6a18d1e4f7d84d3e",
+    "B018/media4.png": "8bb83ef2a43b37b98b8ac2f0768aac71b0a46cb7324bab9da9c27519ef3e9309",
+    "B018/media5.png": "8bb83ef2a43b37b98b8ac2f0768aac71b0a46cb7324bab9da9c27519ef3e9309",
+    "B018/memo.html": "53a457cc71972b84c8816cc291ee5869c3c1e878812d0798edbbaf69df3b9df1",
+    "B018/plan.txt": "99b5740c70051c7106b23ae295f6198bc93ba64a10e77168b63fb8e3693f8c4e",
+    "B018/record.cjs": "84b660c5dd4ec2427c21d346a64ee9964652a7612cde7ff8d9bb6f4689d80455",
+    "B018/scene.js": "688d82086bf118e2a2b7d32567bd64c1323a53b4d0079a5750aa3cb2a3787c86",
+    "B018/seconds": "98630ded72c513fc463db80bdd1f595eb73f6ccdf998b6a6c3e862fa19ce71c8",
+    "B018/steps.txt": "02d3252d8224caeb9a859210209a497b5806aa72a96d1732043f8933ee5271fc",
+    "B018/test.json": "35020b530b4412052b9ed9153e7be86d94e90d94c5570c413321f9ec56658781",
+    "B018/voice/0.wav": "ff0a94efa5a07516921c157de7982e12ef04455244e4cc479bf74090efef53f1",
+    "B018/voice/1.wav": "290c82b82effe292e8cc200b58a56a918f8036450d6ae1e7c46c18ed063d3bdd",
+    "B018/voice/2.wav": "c3dfb10875a76ec4242f2bbe3894d6ffe3a406385580cf2e5b1202f798582752",
+    "B018/voice/3.wav": "6db4fb1614d7eed1f1863e30f7f9dbbf20141d2e69c79f6bb53b88efc35e102d",
+    "B018/voice/4.wav": "fa0942cc286c4d01e4abae791d02327374c051aed4cf11077463cbeff58ed299",
+    "B018/voice/5.wav": "c4dacefbc6780f44f17d105623ef29ae4425716e819c13b2f717ea59cafdbb58",
+    "B018/voice/6.wav": "314b16c9245a2a5c6f0c96c5c9874f61936231439a4dcb65909941b54dc54fbe",
+    "B018/voice/7.wav": "c711876660c2be8a0f1f4fcd956b56aefe467dd254cf73f3757ec33ec948faa1"
+  }
+}

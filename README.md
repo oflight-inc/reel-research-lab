@@ -4174,3 +4174,27 @@
 - 完成動画: [Release v0.687.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.687.0)（解説 1080×1920 / 40秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション）
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep687.html
 - 制作過程: [project-687/](project-687/)
+
+## 第688回　同じ案内文を３文字で呼び出す
+
+- 完成動画: [Release v0.688.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.688.0)（解説 1080×1920 / 40秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep688.html
+- 制作過程: [project-688/](project-688/)
+
+## 第689回　メモの３行、操作ごと再生
+
+- 完成動画: [Release v0.689.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.689.0)（解説 1080×1920 / 40秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep689.html
+- 制作過程: [project-689/](project-689/)
+
+## 第690回　ファイル名をまとめて表にする
+
+- 完成動画: [Release v0.690.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.690.0)（解説 1080×1920 / 40秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep690.html
+- 制作過程: [project-690/](project-690/)
+
+## 第691回　圏外でも、次の電車は何時？
+
+- 完成動画: [Release v0.691.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.691.0)（解説 1080×1920 / 40秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep691.html
+- 制作過程: [project-691/](project-691/)

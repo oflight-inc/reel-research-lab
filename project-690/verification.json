@@ -1,0 +1,99 @@
+{
+  "video": {
+    "sha256": "7aa7e9c28ed2859e5b078e5369f98fc8479f4f85cfcf7f5b932028b8cab2b384",
+    "width": 1080,
+    "height": 1920,
+    "codec": "h264",
+    "fps": 30.0,
+    "frames": 480,
+    "video_seconds": 16.0,
+    "container_seconds": 16.0,
+    "audio": "aac",
+    "sample_rate": 48000,
+    "channels": 2,
+    "integrated_lufs": -16.1,
+    "true_peak_dbtp": -2.9,
+    "decode_seconds": 0.815,
+    "bytes": 2675060,
+    "ai_audio": false,
+    "paid_promotion": false
+  },
+  "making": {
+    "sha256": "7e9e3d10c95c9a58e395ebe4c4b7f9af38e4bbf0f5786b9a8c0777b403495b4b",
+    "width": 1080,
+    "height": 1920,
+    "codec": "h264",
+    "fps": 30.0,
+    "frames": 1200,
+    "video_seconds": 40.0,
+    "container_seconds": 40.0,
+    "audio": "aac",
+    "sample_rate": 48000,
+    "channels": 2,
+    "integrated_lufs": -16.0,
+    "true_peak_dbtp": -5.4,
+    "decode_seconds": 1.466,
+    "bytes": 5824610,
+    "ai_audio": true,
+    "paid_promotion": false
+  },
+  "voice_seconds": [
+    3.6,
+    4.0,
+    4.4,
+    3.6,
+    4.4,
+    4.72,
+    3.88,
+    3.76
+  ],
+  "loop_mean_abs_diff": 0.6576,
+  "experiment": {
+    "version": "7.7.0",
+    "filename": [
+      "cloud.svg",
+      "moon.svg",
+      "rain.svg",
+      "snow.svg",
+      "sun.svg"
+    ],
+    "bytes": [
+      179,
+      230,
+      334,
+      308,
+      286
+    ],
+    "dirs": [
+      "parts"
+    ],
+    "ok": true
+  },
+  "source": {
+    "ink.js": "25b98fb2c5dc7c6d195fb0c8aa208ddcfa9f26bbc552a8f3ef2074699830c235",
+    "measure.py": "a2d9fe2aa5f3012b3068a5467a2a9cee84acd8e54b0aa055802470ee702524f6",
+    "reel.py": "5e6586a6565b64295aa133fafdf7f9942d6e40ad6ae19698207ab6c6a7d838ca",
+    "score.py": "75da192b7cdd626ee6feb8e36c127cc69a37b8eb7ef3f3eed46b6bdd2053bc11",
+    "shoot.cjs": "0513aadd074b0bc709e43b0c3bb9143373ff297d9ed30a4661480de82c515852",
+    "synth.py": "6e7e5560fdb9d3d74507e3812227707e311cf1d00a930ffd4b610fcac4edc000",
+    "talk.py": "7b6a30458fbfe08669644dbd06827249848d067bddbdfb9ba23133c45ec3fea5",
+    "typography.py": "ec93dfffe81fb745e6e96b355421f0231f11bf19175029a6882d5c4ba0e5a969",
+    "B019/change.txt": "40ed27998fc43d4c6d565fe6a676e5a6ab375fe0a479b9913c14c0da80657875",
+    "B019/data.json": "bc2ee61b72d245880dddeaa9ab5cdde82818ff7f746a826e6cfee33690e170db",
+    "B019/list-tiles.ps1": "ed67cb9abc0699840e707fa280b7173a72225bf4d4cbadbe35d9c5cf101896a7",
+    "B019/list.csv": "47206c854de98daf845f32788d8dbf5d8f6d4d0df3c0e925ffb6beaff5af8246",
+    "B019/plan.txt": "8230927e53d76054e0a39b47f206639cb96683bbe2f6f50860da26a61ddd01e6",
+    "B019/scene.js": "411477b5dc07fc12cf54de725332e16f6138a2b6d3c19d764774c750ce44c36e",
+    "B019/seconds": "14a7ec16ce1977698d1835c1060470c8804d5d690b466e19931cd347c9c2731c",
+    "B019/steps.txt": "ee2020bbf47a80cab66c7aa126ed9ea1baf2b43cec29beb295f2127b517a4556",
+    "B019/test.json": "e2e2b6f906f3041f73c51556f51cee8d8b393eb48da423c6f23f14d96d02eb5b",
+    "B019/voice/0.wav": "a0ec61d352e110c8d62bfdf475df28ece3604f030d7b6257678ff69aba086db4",
+    "B019/voice/1.wav": "845471d76dbe5ae22ad7ecd43c879c3fc4ef604a238bc03ae283f5705211c2ce",
+    "B019/voice/2.wav": "a74975134745082644bcb08d6dc3fc6231156e0cb2e564bb46ec27ce8785674e",
+    "B019/voice/3.wav": "d2829ce54de246539f969e316cf59c3b94c975ecbeac8a0875bf538c0690ab33",
+    "B019/voice/4.wav": "a3a2cafbf217845e4ce5fac7fd0970a788a7613fad6b40b4dffaaf3d573b9cb2",
+    "B019/voice/5.wav": "80c014046302b55111a30377442cc05530e577c7b485bda491a7c0d40596985d",
+    "B019/voice/6.wav": "ed3384b21ffa3d732a54e6a1445549d9b176f40638da9b06345d126cbb9a00dd",
+    "B019/voice/7.wav": "f12dc3e11344b7ebf8c4f027d337983663835ec451d42d37844038f047567e86"
+  }
+}
