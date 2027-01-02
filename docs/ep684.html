@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 684｜名前を忘れたファイルを探す</title>
+<meta name="description" content="名前を忘れたファイルを探す
+架空の素材名24件を対象に、拡張子と名前の一部を組み合わせました。Everythingで条件ごとの実際の候補を出し、一覧を比べました。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第684回　名前を忘れたファイルを探す</h1>
+  <p class="sub">名前を忘れたファイルを探す
+架空の素材名24件を対象に、拡張子と名前の一部を組み合わせました。Everythingで条件ごとの実際の候補を出し、一覧を比べました。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover684.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.684.0/video-ep684.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">解説 1080×1920 / 40秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.684.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep683.html">第683回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>架空の素材名24件を対象に、拡張子と名前の一部を組み合わせました。Everythingで条件ごとの実際の候補を出し、一覧を比べました。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>あの雲の動画、どこ？</td><td>名前を全部思い出せない　24 files</td></tr>
+    <tr><td>雲だけで探すと？</td><td>星印は０文字以上の文字列　*雲*</td></tr>
+    <tr><td>まだ８件ある</td><td>画像や音の名前にも「雲」　8 / 24</td></tr>
+    <tr><td>動画の種類は？</td><td>末尾が .mp4 の６件に　*.mp4</td></tr>
+    <tr><td>両方を合わせる</td><td>「雲」を含む .mp4 に絞る　*雲*.mp4</td></tr>
+    <tr><td>残り２件！</td><td>朝の雲か、夕暮れの雲か　2 / 24</td></tr>
+    <tr><td>夕方に撮った！</td><td>「夕」のあとに「雲」がある　*夕*雲*.mp4</td></tr>
+    <tr><td>１件に絞れた</td><td>形式と、名前の一部を使う　夕暮れの雲.mp4</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-684">リポジトリの project-684 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>実演と画面の書き出し</td><td>41.213秒</td></tr>
+    <tr><td>本編の合成と圧縮</td><td>7.058秒</td></tr>
+    <tr><td>解説の合成と圧縮</td><td>7.859秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep684-how-095.jpg" alt="第684回の検証フレーム"><figcaption>ep684-how-095</figcaption></figure>
+    <figure><img src="assets/ep684-how-605.jpg" alt="第684回の検証フレーム"><figcaption>ep684-how-605</figcaption></figure>
+    <figure><img src="assets/ep684-main-044.jpg" alt="第684回の検証フレーム"><figcaption>ep684-main-044</figcaption></figure>
+    <figure><img src="assets/ep684-main-193.jpg" alt="第684回の検証フレーム"><figcaption>ep684-main-193</figcaption></figure>
+    <figure><img src="assets/ep684-main-351.jpg" alt="第684回の検証フレーム"><figcaption>ep684-main-351</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>実在のファイルを使わず、６種類の名前と４種類の拡張子で空の練習用ファイルを24個作りました。Everythingのファイルリスト作成用フィルターに５つの条件を渡し、Pythonが数えた結果とも照合しています。アプリの操作画面は撮影せず、結果を図解しました。参照 https://www.voidtools.com/support/everything/command_line_options/</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    Everything 1.5.0.1427b x64 ／ 2027年1月3日実行。映像は自作のCGと図解です。解説の声はIrodori-TTS 男性B、音楽・効果音は自作です。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>

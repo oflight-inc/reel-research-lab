@@ -4150,3 +4150,15 @@
 - 完成動画: [Release v0.683.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.683.0)（解説 1080×1920 / 40秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション）
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep683.html
 - 制作過程: [project-683/](project-683/)
+
+## 第684回　名前を忘れたファイルを探す
+
+- 完成動画: [Release v0.684.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.684.0)（解説 1080×1920 / 40秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep684.html
+- 制作過程: [project-684/](project-684/)
+
+## 第685回　毎回ずれる３つの窓をぴたりと並べる
+
+- 完成動画: [Release v0.685.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.685.0)（解説 1080×1920 / 40秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep685.html
+- 制作過程: [project-685/](project-685/)

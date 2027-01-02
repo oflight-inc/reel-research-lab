@@ -1,0 +1,150 @@
+{
+  "video": {
+    "sha256": "93f824268d5bf12620ed25db7b854cecb3332b7fbd498737cb9ac1dd2bd92335",
+    "width": 1080,
+    "height": 1920,
+    "codec": "h264",
+    "fps": 30.0,
+    "frames": 480,
+    "video_seconds": 16.0,
+    "container_seconds": 16.0,
+    "audio": "aac",
+    "sample_rate": 48000,
+    "channels": 2,
+    "integrated_lufs": -16.0,
+    "true_peak_dbtp": -3.2,
+    "decode_seconds": 0.547,
+    "bytes": 1929556,
+    "ai_audio": false,
+    "paid_promotion": false
+  },
+  "making": {
+    "sha256": "eacc926650a89a09f63509d0bd304e62c8f5a9deb24e93eeb28a069868050f7e",
+    "width": 1080,
+    "height": 1920,
+    "codec": "h264",
+    "fps": 30.0,
+    "frames": 1200,
+    "video_seconds": 40.0,
+    "container_seconds": 40.0,
+    "audio": "aac",
+    "sample_rate": 48000,
+    "channels": 2,
+    "integrated_lufs": -16.0,
+    "true_peak_dbtp": -4.9,
+    "decode_seconds": 1.085,
+    "bytes": 4514370,
+    "ai_audio": true,
+    "paid_promotion": false
+  },
+  "voice_seconds": [
+    3.6,
+    4.16,
+    3.76,
+    3.6,
+    4.0,
+    3.48,
+    4.28,
+    4.0
+  ],
+  "loop_mean_abs_diff": 0.773,
+  "experiment": {
+    "windows": [
+      {
+        "zone": 0,
+        "cursor": [
+          180,
+          300
+        ],
+        "start": [
+          36,
+          58,
+          541,
+          401
+        ],
+        "end": [
+          16,
+          16,
+          348,
+          654
+        ]
+      },
+      {
+        "zone": 1,
+        "cursor": [
+          528,
+          300
+        ],
+        "start": [
+          226,
+          135,
+          731,
+          478
+        ],
+        "end": [
+          364,
+          16,
+          696,
+          654
+        ]
+      },
+      {
+        "zone": 2,
+        "cursor": [
+          876,
+          300
+        ],
+        "start": [
+          416,
+          212,
+          921,
+          555
+        ],
+        "end": [
+          712,
+          16,
+          1044,
+          654
+        ]
+      }
+    ],
+    "before": [
+      83790,
+      23625,
+      83790
+    ],
+    "after": [
+      0,
+      0,
+      0
+    ],
+    "ok": true
+  },
+  "source": {
+    "ink.js": "25b98fb2c5dc7c6d195fb0c8aa208ddcfa9f26bbc552a8f3ef2074699830c235",
+    "measure.py": "a2d9fe2aa5f3012b3068a5467a2a9cee84acd8e54b0aa055802470ee702524f6",
+    "reel.py": "5e6586a6565b64295aa133fafdf7f9942d6e40ad6ae19698207ab6c6a7d838ca",
+    "score.py": "7efb02c71042bcdf21e7a8b9385bacff3915679c1aaec638a872632bf6a0cd40",
+    "shoot.cjs": "0513aadd074b0bc709e43b0c3bb9143373ff297d9ed30a4661480de82c515852",
+    "synth.py": "6e7e5560fdb9d3d74507e3812227707e311cf1d00a930ffd4b610fcac4edc000",
+    "talk.py": "7b6a30458fbfe08669644dbd06827249848d067bddbdfb9ba23133c45ec3fea5",
+    "typography.py": "ec93dfffe81fb745e6e96b355421f0231f11bf19175029a6882d5c4ba0e5a969",
+    "B014/change.txt": "5a16c17fcf91d724faff34466a50dbee00316df33b9c00df93b9feea28bef534",
+    "B014/columns.cpp": "0bf0baf92f26d1de06421ba9f315bf95a25305a61dbef90802d5c1743e3c2fa0",
+    "B014/data.json": "d168817f7b8b7faa6078eed433c0d49e105fce2a4a16165317e898d0810e10f9",
+    "B014/experiment.py": "d87113df83affd3d218bd732cc5dbf389421f20fd6533d20827f652ed5640f9d",
+    "B014/plan.txt": "bc051b4e457f4b9d98e363c616e923b7f44a10614c8e96f3b9e7b8ec018cabac",
+    "B014/scene.js": "485aa3da83d715f384b956a0ba1e3b59d8e7f78e59aeb10d7038907afc295bcd",
+    "B014/seconds": "ec1740bca3edbf09f1c6f29f38b715c5970be1f2fbcb7d4e59a58a61a2d5274a",
+    "B014/steps.txt": "f706130be122f9d8ffd3aadd30ebbb64ed79ac866d153b3ec2f1e2826145b9f7",
+    "B014/test.json": "74c0b381767e26de9308e15dc0857dc98a37e734e9fd6f8297ac2c6cb7e05df8",
+    "B014/voice/0.wav": "4d1deaa723965917ee9cc2afbe03052a722670ff3bad704a257c77a311e45797",
+    "B014/voice/1.wav": "f47944f9e28d64fcde170441572aa8cc5afeafe0c049c8e22329afc8ec3e5970",
+    "B014/voice/2.wav": "9b5eb8d8721f9eb6842a9e9b0435651ff7028519e6f6910fb015e2d423e5f21d",
+    "B014/voice/3.wav": "3bc9858c4b834ffc09ba24cf13167a3fb5a1d4d78615fb4af1fc9163ef45944c",
+    "B014/voice/4.wav": "c3d22d5482709b2febc603ae42b04ae77a05640fe8cc6d2453d501c89cc04e77",
+    "B014/voice/5.wav": "1bf272574c33a2f7f7757379383790b32735954a96c69579134b1f1783a70e91",
+    "B014/voice/6.wav": "09401b3fa167674baa61023e20f53233b7dd7e51e54291a8d9c8797fba90d9db",
+    "B014/voice/7.wav": "0a536ab3267440cf084bbb29a42e1ef02e06c50b8c8e4334a5265d377ea406c0"
+  }
+}
