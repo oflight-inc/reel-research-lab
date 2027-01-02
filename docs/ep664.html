@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 664｜100枚の切符から、座席番号だけ抜ける？</title>
+<meta name="description" content="100枚の切符から、座席番号だけ抜ける？
+座席の書式と照合する場所を順に指定し、100枚の切符で誤検出と見逃しを比べました。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第664回　100枚の切符から、座席番号だけ抜ける？</h1>
+  <p class="sub">100枚の切符から、座席番号だけ抜ける？
+座席の書式と照合する場所を順に指定し、100枚の切符で誤検出と見逃しを比べました。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover664.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.664.0/video-ep664.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">解説 1080×1920 / 40秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.664.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep663.html">第663回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>座席の書式と照合する場所を順に指定し、100枚の切符で誤検出と見逃しを比べました。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>座席はどっち？</td><td>B02 と A12 を見分ける　RegExp</td></tr>
+    <tr><td>文字の形で探す</td><td>正規表現で条件を書く　[A-F][0-9]{2}</td></tr>
+    <tr><td>余計な番号も拾った</td><td>区間の番号まで一致　B02   /   A12</td></tr>
+    <tr><td>前の言葉も見る</td><td>「座席」の後ろに限定　座席 ([A-F][0-9]{2})</td></tr>
+    <tr><td>３桁だとどうなる？</td><td>途中で切れるのを防ぐ　[0-9]{2}\b</td></tr>
+    <tr><td>小文字も見逃さない</td><td>大文字と小文字を区別しない　/pattern/i</td></tr>
+    <tr><td>100枚で試した結果</td><td>余計に拾った数と見逃し　100 tickets</td></tr>
+    <tr><td>正解はA12！</td><td>今回の100枚では両方０件　A12</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-664">リポジトリの project-664 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>実演と画面の書き出し</td><td>15.29秒</td></tr>
+    <tr><td>本編の合成と圧縮</td><td>4.033秒</td></tr>
+    <tr><td>解説の合成と圧縮</td><td>7.252秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep664-how-095.jpg" alt="第664回の検証フレーム"><figcaption>ep664-how-095</figcaption></figure>
+    <figure><img src="assets/ep664-how-605.jpg" alt="第664回の検証フレーム"><figcaption>ep664-how-605</figcaption></figure>
+    <figure><img src="assets/ep664-main-044.jpg" alt="第664回の検証フレーム"><figcaption>ep664-main-044</figcaption></figure>
+    <figure><img src="assets/ep664-main-193.jpg" alt="第664回の検証フレーム"><figcaption>ep664-main-193</figcaption></figure>
+    <figure><img src="assets/ep664-main-351.jpg" alt="第664回の検証フレーム"><figcaption>ep664-main-351</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>架空の切符100枚のうち、座席付き80枚、対象外20枚です。この例で有効な席は、AからFの英字１つと半角数字２つ。小文字も受け付けます。正解は位置と文字で照合し、余計に拾った件数と見逃した件数を別々に集計しました。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    JavaScript 正規表現・Chrome 159 ／ 2027年1月2日に実行。映像は自作のCGと図解です。解説の声はIrodori-TTS 男性B、音楽・効果音は自作です。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>

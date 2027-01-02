@@ -1,0 +1,109 @@
+{
+  "video": {
+    "sha256": "b384879492fbfff5285eada424b04b385db7973fc54dcfbd44fca4474e255597",
+    "width": 1080,
+    "height": 1920,
+    "codec": "h264",
+    "fps": 30.0,
+    "frames": 480,
+    "video_seconds": 16.0,
+    "container_seconds": 16.0,
+    "audio": "aac",
+    "sample_rate": 48000,
+    "channels": 2,
+    "integrated_lufs": -16.0,
+    "true_peak_dbtp": -2.9,
+    "decode_seconds": 0.536,
+    "bytes": 2573062,
+    "ai_audio": false,
+    "paid_promotion": false
+  },
+  "making": {
+    "sha256": "8962d3b950c1e76875493b6b194ec7547b737ba83b3af215f4b37f1ac2e4149f",
+    "width": 1080,
+    "height": 1920,
+    "codec": "h264",
+    "fps": 30.0,
+    "frames": 1200,
+    "video_seconds": 40.0,
+    "container_seconds": 40.0,
+    "audio": "aac",
+    "sample_rate": 48000,
+    "channels": 2,
+    "integrated_lufs": -16.0,
+    "true_peak_dbtp": -5.0,
+    "decode_seconds": 1.048,
+    "bytes": 5244833,
+    "ai_audio": true,
+    "paid_promotion": false
+  },
+  "voice_seconds": [
+    3.76,
+    4.0,
+    3.36,
+    3.6,
+    3.76,
+    4.0,
+    3.88,
+    4.4
+  ],
+  "loop_mean_abs_diff": 0.5575,
+  "experiment": {
+    "total": 100,
+    "examples": [
+      "区間 B02   座席 A12",
+      "区間 B02   座席 e17",
+      "区間 B02   座席 A123",
+      "区間 B02   座席 ---"
+    ],
+    "results": [
+      {
+        "pattern": "/[A-F][0-9]{2}/g",
+        "tp": 75,
+        "fp": 110,
+        "fn": 5
+      },
+      {
+        "pattern": "/座席 ([A-F][0-9]{2})/g",
+        "tp": 75,
+        "fp": 10,
+        "fn": 5
+      },
+      {
+        "pattern": "/座席 ([A-F][0-9]{2})\\b/g",
+        "tp": 75,
+        "fp": 0,
+        "fn": 5
+      },
+      {
+        "pattern": "/座席 ([A-F][0-9]{2})\\b/gi",
+        "tp": 80,
+        "fp": 0,
+        "fn": 0
+      }
+    ],
+    "ok": true
+  },
+  "source": {
+    "ink.js": "25b98fb2c5dc7c6d195fb0c8aa208ddcfa9f26bbc552a8f3ef2074699830c235",
+    "measure.py": "a2d9fe2aa5f3012b3068a5467a2a9cee84acd8e54b0aa055802470ee702524f6",
+    "reel.py": "eb68cfdd4e8846fe5ab59e4f6bd61ddf161f62edd323f6687d15d57beaf67685",
+    "score.py": "9ded2ce382b3a670acc3304b6f0004f81642989ebf070e66510c0aec127fced5",
+    "shoot.cjs": "0513aadd074b0bc709e43b0c3bb9143373ff297d9ed30a4661480de82c515852",
+    "synth.py": "6e7e5560fdb9d3d74507e3812227707e311cf1d00a930ffd4b610fcac4edc000",
+    "talk.py": "c161032c9b1ffcd0f4202405056dc90cba3356fe028440aff91f0291db7014e9",
+    "typography.py": "ec93dfffe81fb745e6e96b355421f0231f11bf19175029a6882d5c4ba0e5a969",
+    "A17/plan.txt": "9e22512abb03798e039c869dc50a55c5a1f264f7a4f562ce8502c618bd7ed482",
+    "A17/scene.js": "a78b87643e52c172aae603ba84adbd6dd73b821f68ef9589be76fe2e3af7f368",
+    "A17/seconds": "207600629146322b9114527485b1ffa243023f4d92b56d317649352454fc45a7",
+    "A17/test.json": "c6a080b9c2d978b204c91c68c5a82e610ff2bb910fb0559465b06e851c9cb568",
+    "A17/voice/0.wav": "b8913587ad0c3613ea735a9f595ae748659b8893c867e30544e48f8204d3a0fd",
+    "A17/voice/1.wav": "1b77179fae1df859f73678447c8e46de79c6bfd213e58dadfdec61f7ed4b8b62",
+    "A17/voice/2.wav": "6a947b0543d69a1cc0c00c3dd2d40e454bac1e4b00d91dc56cee1ec01eddc511",
+    "A17/voice/3.wav": "33dc2756baea386cd47dc44defcd73d50969f514574c2f610739692d73e095b0",
+    "A17/voice/4.wav": "34772e7873a17f12367cd1fb63159bedee86d4691a817920e1626eebb9c05907",
+    "A17/voice/5.wav": "8a654bd706178eb91be3c05e51f607bd1cbad04cfe157e93e0cc56be3db789ea",
+    "A17/voice/6.wav": "8d2488270e300cc733d45ab48f40212b49f101cd87e57bd3678529cd675d1cfc",
+    "A17/voice/7.wav": "9b2ad072481ac1223083d96eb7e99feff971c3d004384211fd558a5592762c93"
+  }
+}

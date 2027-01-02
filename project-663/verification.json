@@ -1,0 +1,137 @@
+{
+  "video": {
+    "sha256": "0c0dc65911891ce9a0131e952d6c67dae034e9ac1e0dd705e76cb56351644fdc",
+    "width": 1080,
+    "height": 1920,
+    "codec": "h264",
+    "fps": 30.0,
+    "frames": 480,
+    "video_seconds": 16.0,
+    "container_seconds": 16.0,
+    "audio": "aac",
+    "sample_rate": 48000,
+    "channels": 2,
+    "integrated_lufs": -16.2,
+    "true_peak_dbtp": -2.1,
+    "decode_seconds": 0.834,
+    "bytes": 1619893,
+    "ai_audio": false,
+    "paid_promotion": false
+  },
+  "making": {
+    "sha256": "38630e47eb659d43632d8b941c84e1046866da627392ad313de03dcf6e50591b",
+    "width": 1080,
+    "height": 1920,
+    "codec": "h264",
+    "fps": 30.0,
+    "frames": 1200,
+    "video_seconds": 40.0,
+    "container_seconds": 40.0,
+    "audio": "aac",
+    "sample_rate": 48000,
+    "channels": 2,
+    "integrated_lufs": -16.0,
+    "true_peak_dbtp": -5.0,
+    "decode_seconds": 1.367,
+    "bytes": 4036475,
+    "ai_audio": true,
+    "paid_promotion": false
+  },
+  "voice_seconds": [
+    4.16,
+    3.6,
+    3.36,
+    3.76,
+    4.0,
+    4.0,
+    4.0,
+    3.6
+  ],
+  "loop_mean_abs_diff": 0.5613,
+  "experiment": {
+    "untyped": "10050",
+    "numeric": 150,
+    "raw": "50",
+    "tests": [
+      [
+        "50",
+        150
+      ],
+      [
+        "50a",
+        null
+      ],
+      [
+        "",
+        null
+      ],
+      [
+        "1000",
+        null
+      ],
+      [
+        "-1",
+        null
+      ],
+      [
+        "25.0",
+        null
+      ],
+      [
+        "０",
+        null
+      ],
+      [
+        "42",
+        142
+      ],
+      [
+        "0",
+        100
+      ],
+      [
+        "999",
+        1099
+      ]
+    ],
+    "bad": [
+      {
+        "code": 2345,
+        "message": "Argument of type 'string' is not assignable to parameter of type 'number'.",
+        "line": 5
+      }
+    ],
+    "good": [],
+    "ts": "5.9.3",
+    "node": "22.14.0",
+    "ok": true
+  },
+  "source": {
+    "ink.js": "25b98fb2c5dc7c6d195fb0c8aa208ddcfa9f26bbc552a8f3ef2074699830c235",
+    "measure.py": "a2d9fe2aa5f3012b3068a5467a2a9cee84acd8e54b0aa055802470ee702524f6",
+    "reel.py": "c0f6d924214e1c4025157b5dbda5b763f832e309275b4934011c74df9d65311b",
+    "score.py": "9a15b97b354743d727c4737307cb4c87ad50cf3c1c428e2578e1c17b8665e003",
+    "shoot.cjs": "0513aadd074b0bc709e43b0c3bb9143373ff297d9ed30a4661480de82c515852",
+    "synth.py": "6e7e5560fdb9d3d74507e3812227707e311cf1d00a930ffd4b610fcac4edc000",
+    "talk.py": "c161032c9b1ffcd0f4202405056dc90cba3356fe028440aff91f0291db7014e9",
+    "typography.py": "ec93dfffe81fb745e6e96b355421f0231f11bf19175029a6882d5c4ba0e5a969",
+    "A16/data.json": "0adff3b82b6b704bf759a7a7cedef0ceb597f9182b8c1fc3fd430aed7f6f6275",
+    "A16/judge.cjs": "b144a6635e0a27fbb7e75cfaf7ecde5bfa9bd65959de7063f84d95d9521cc1ee",
+    "A16/mixed.ts": "d4d588a439401a93031d94552cb5b7f6c2bf895439ac3c40e7e0b03d20f91d8c",
+    "A16/plan.txt": "60f49f0db9ffcdf4d237b295391d0d4d719bc36e020b6f6377b8929467fe6c1f",
+    "A16/points.cjs": "3839a5bffd5463fe0adb6924c27c0e7a05391958393782ff910446f0c95d3610",
+    "A16/points.ts": "ccd87983bf93625cf3442e13b0ad3a802d818c3315e00bb0b567492fd53b7324",
+    "A16/scene.js": "6fc4b06330c0df83347267db265a5955f46c31438df49f661bf64f6a55d21363",
+    "A16/seconds": "e2b00a1a4a8ad36394296366f7fa9d42ae1225fcc327e66b5bf1a81f81473263",
+    "A16/steps.txt": "2cabdaeccafbdc57087c164a87ad45c628c49d33e2f4548a58d606aced5354a7",
+    "A16/test.json": "7f38d97e629c66681b50ec7204c64911c21f3b21a4ab819e3ac16b5ddb9e3755",
+    "A16/voice/0.wav": "59fd85c244bdb777f9db08c09ad01cca61b2fef9bf5e0cc43243ea226d60eb65",
+    "A16/voice/1.wav": "41718af829248c33442d7238baabead26ee9a315967ea54080e135f51a5f2feb",
+    "A16/voice/2.wav": "9b1ac53feb5185da1b35761265ef9a6dd61376d174a67923bee5798f373d128f",
+    "A16/voice/3.wav": "68ef1b38dedd2ca7e0298b8ed95f2d1043810c9f2aa45c23d548777cf381e003",
+    "A16/voice/4.wav": "88c40ba2425c1dbb53f536b3c1328908038f0628900f34591521eb8ece066645",
+    "A16/voice/5.wav": "4a42e32d17a80268e0af968500740dea9d6275651c7650b5327657dfaf9dc054",
+    "A16/voice/6.wav": "4a31224572b816bdf46e340c15ca02d98f9f2df1f432a3d144baf2fe87a591c1",
+    "A16/voice/7.wav": "38273ca60fae0c2800bddedf71d775117bac3e76b85cb96df220ed072c50c6b5"
+  }
+}

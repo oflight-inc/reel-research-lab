@@ -4024,3 +4024,15 @@
 - 完成動画: [Release v0.662.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.662.0)（解説 1080×1920 / 40秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション）
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep662.html
 - 制作過程: [project-662/](project-662/)
+
+## 第663回　100点に50点足したら、10050点？
+
+- 完成動画: [Release v0.663.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.663.0)（解説 1080×1920 / 40秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep663.html
+- 制作過程: [project-663/](project-663/)
+
+## 第664回　100枚の切符から、座席番号だけ抜ける？
+
+- 完成動画: [Release v0.664.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.664.0)（解説 1080×1920 / 40秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep664.html
+- 制作過程: [project-664/](project-664/)

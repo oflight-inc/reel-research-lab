@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 663｜100点に50点足したら、10050点？</title>
+<meta name="description" content="100点に50点足したら、10050点？
+得点板に文字の50を渡した結果と、型検査の指摘を見比べます。数に変換する前の入力チェックも10件試しました。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第663回　100点に50点足したら、10050点？</h1>
+  <p class="sub">100点に50点足したら、10050点？
+得点板に文字の50を渡した結果と、型検査の指摘を見比べます。数に変換する前の入力チェックも10件試しました。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover663.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.663.0/video-ep663.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">解説 1080×1920 / 40秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.663.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep662.html">第662回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>得点板に文字の50を渡した結果と、型検査の指摘を見比べます。数に変換する前の入力チェックも10件試しました。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>合計が10050点？</td><td>100点に50点を足したら　100 + &quot;50&quot;</td></tr>
+    <tr><td>見た目は同じ50</td><td>片方は数、片方は文字　50   /   &quot;50&quot;</td></tr>
+    <tr><td>文字だと連結される</td><td>100の後ろに50が付く　&quot;100&quot; + &quot;50&quot;</td></tr>
+    <tr><td>数を受け取ると宣言</td><td>足し算の関数に型を付ける　function add(n: number)</td></tr>
+    <tr><td>実行する前に気づける</td><td>文字を渡すと型の指摘　add(&quot;50&quot;)    TS2345</td></tr>
+    <tr><td>入力の中身も確認</td><td>半角の数字１〜３桁　/^[0-9]{1,3}$/</td></tr>
+    <tr><td>数に変えてから足す</td><td>文字の50を数の50へ　add(Number(raw))</td></tr>
+    <tr><td>今度は150点！</td><td>型と中身を両方チェック　100 + 50 === 150</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-663">リポジトリの project-663 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>実演と画面の書き出し</td><td>14.458秒</td></tr>
+    <tr><td>本編の合成と圧縮</td><td>6.708秒</td></tr>
+    <tr><td>解説の合成と圧縮</td><td>7.361秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep663-how-095.jpg" alt="第663回の検証フレーム"><figcaption>ep663-how-095</figcaption></figure>
+    <figure><img src="assets/ep663-how-605.jpg" alt="第663回の検証フレーム"><figcaption>ep663-how-605</figcaption></figure>
+    <figure><img src="assets/ep663-main-044.jpg" alt="第663回の検証フレーム"><figcaption>ep663-main-044</figcaption></figure>
+    <figure><img src="assets/ep663-main-193.jpg" alt="第663回の検証フレーム"><figcaption>ep663-main-193</figcaption></figure>
+    <figure><img src="assets/ep663-main-351.jpg" alt="第663回の検証フレーム"><figcaption>ep663-main-351</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>架空の得点板を使用。文字を連結する例はJavaScriptで実行しました。TypeScriptでは数字を受け取る関数に文字列を渡し、型検査の指摘を確認。修正版では１〜３桁の半角数字だけを受け付け、変換後に加算しています。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    TypeScript 5.9.3・Node.js 22.14.0 ／ 2027年1月2日に実行。映像は自作のCGと図解です。解説の声はIrodori-TTS 男性B、音楽・効果音は自作です。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>
