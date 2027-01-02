@@ -4048,3 +4048,9 @@
 - 完成動画: [Release v0.666.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.666.0)（解説 1080×1920 / 40秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション）
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep666.html
 - 制作過程: [project-666/](project-666/)
+
+## 第667回　１軒から、街を作るのに何行？
+
+- 完成動画: [Release v0.667.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.667.0)（解説 1080×1920 / 40秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep667.html
+- 制作過程: [project-667/](project-667/)

@@ -1,0 +1,633 @@
+{
+  "video": {
+    "sha256": "6b7736264f28b38333abb3f897d317c350522b7856cb2e979e36f1516c93fa1f",
+    "width": 1080,
+    "height": 1920,
+    "codec": "h264",
+    "fps": 30.0,
+    "frames": 480,
+    "video_seconds": 16.0,
+    "container_seconds": 16.0,
+    "audio": "aac",
+    "sample_rate": 48000,
+    "channels": 2,
+    "integrated_lufs": -16.0,
+    "true_peak_dbtp": -3.3,
+    "decode_seconds": 0.589,
+    "bytes": 2750940,
+    "ai_audio": false,
+    "paid_promotion": false
+  },
+  "making": {
+    "sha256": "b4e687c741e1e3e50700d3e80853fcfdba566982c641486c9b04a61da446f987",
+    "width": 1080,
+    "height": 1920,
+    "codec": "h264",
+    "fps": 30.0,
+    "frames": 1200,
+    "video_seconds": 40.0,
+    "container_seconds": 40.0,
+    "audio": "aac",
+    "sample_rate": 48000,
+    "channels": 2,
+    "integrated_lufs": -16.0,
+    "true_peak_dbtp": -4.7,
+    "decode_seconds": 1.237,
+    "bytes": 6480891,
+    "ai_audio": true,
+    "paid_promotion": false
+  },
+  "voice_seconds": [
+    4.28,
+    3.88,
+    3.48,
+    3.76,
+    3.6,
+    4.16,
+    4.16,
+    3.88
+  ],
+  "loop_mean_abs_diff": 0.7419,
+  "experiment": {
+    "version": "5.3.1",
+    "code": [
+      "def town(n, road=True):",
+      "    for y in range(n):",
+      "        for x in range(n):",
+      "            if road and n//2 in (x,y):",
+      "                continue",
+      "            house(x,y,(x+y)%3)"
+    ],
+    "scenes": [
+      {
+        "size": 1,
+        "road": false,
+        "houses": [
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "count": 1
+      },
+      {
+        "size": 5,
+        "road": false,
+        "houses": [
+          [
+            0,
+            2,
+            0
+          ],
+          [
+            1,
+            2,
+            0
+          ],
+          [
+            2,
+            2,
+            0
+          ],
+          [
+            3,
+            2,
+            0
+          ],
+          [
+            4,
+            2,
+            0
+          ]
+        ],
+        "count": 5
+      },
+      {
+        "size": 5,
+        "road": false,
+        "houses": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            2,
+            0,
+            0
+          ],
+          [
+            3,
+            0,
+            0
+          ],
+          [
+            4,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            1,
+            0
+          ],
+          [
+            2,
+            1,
+            0
+          ],
+          [
+            3,
+            1,
+            0
+          ],
+          [
+            4,
+            1,
+            0
+          ],
+          [
+            0,
+            2,
+            0
+          ],
+          [
+            1,
+            2,
+            0
+          ],
+          [
+            2,
+            2,
+            0
+          ],
+          [
+            3,
+            2,
+            0
+          ],
+          [
+            4,
+            2,
+            0
+          ],
+          [
+            0,
+            3,
+            0
+          ],
+          [
+            1,
+            3,
+            0
+          ],
+          [
+            2,
+            3,
+            0
+          ],
+          [
+            3,
+            3,
+            0
+          ],
+          [
+            4,
+            3,
+            0
+          ],
+          [
+            0,
+            4,
+            0
+          ],
+          [
+            1,
+            4,
+            0
+          ],
+          [
+            2,
+            4,
+            0
+          ],
+          [
+            3,
+            4,
+            0
+          ],
+          [
+            4,
+            4,
+            0
+          ]
+        ],
+        "count": 25
+      },
+      {
+        "size": 5,
+        "road": true,
+        "houses": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            3,
+            0,
+            0
+          ],
+          [
+            4,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            1,
+            0
+          ],
+          [
+            3,
+            1,
+            0
+          ],
+          [
+            4,
+            1,
+            0
+          ],
+          [
+            0,
+            3,
+            0
+          ],
+          [
+            1,
+            3,
+            0
+          ],
+          [
+            3,
+            3,
+            0
+          ],
+          [
+            4,
+            3,
+            0
+          ],
+          [
+            0,
+            4,
+            0
+          ],
+          [
+            1,
+            4,
+            0
+          ],
+          [
+            3,
+            4,
+            0
+          ],
+          [
+            4,
+            4,
+            0
+          ]
+        ],
+        "count": 16
+      },
+      {
+        "size": 5,
+        "road": true,
+        "houses": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            3,
+            0,
+            0
+          ],
+          [
+            4,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            2
+          ],
+          [
+            3,
+            1,
+            1
+          ],
+          [
+            4,
+            1,
+            2
+          ],
+          [
+            0,
+            3,
+            0
+          ],
+          [
+            1,
+            3,
+            1
+          ],
+          [
+            3,
+            3,
+            0
+          ],
+          [
+            4,
+            3,
+            1
+          ],
+          [
+            0,
+            4,
+            1
+          ],
+          [
+            1,
+            4,
+            2
+          ],
+          [
+            3,
+            4,
+            1
+          ],
+          [
+            4,
+            4,
+            2
+          ]
+        ],
+        "count": 16
+      },
+      {
+        "size": 7,
+        "road": true,
+        "houses": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            2,
+            0,
+            2
+          ],
+          [
+            4,
+            0,
+            1
+          ],
+          [
+            5,
+            0,
+            2
+          ],
+          [
+            6,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            2
+          ],
+          [
+            2,
+            1,
+            0
+          ],
+          [
+            4,
+            1,
+            2
+          ],
+          [
+            5,
+            1,
+            0
+          ],
+          [
+            6,
+            1,
+            1
+          ],
+          [
+            0,
+            2,
+            2
+          ],
+          [
+            1,
+            2,
+            0
+          ],
+          [
+            2,
+            2,
+            1
+          ],
+          [
+            4,
+            2,
+            0
+          ],
+          [
+            5,
+            2,
+            1
+          ],
+          [
+            6,
+            2,
+            2
+          ],
+          [
+            0,
+            4,
+            1
+          ],
+          [
+            1,
+            4,
+            2
+          ],
+          [
+            2,
+            4,
+            0
+          ],
+          [
+            4,
+            4,
+            2
+          ],
+          [
+            5,
+            4,
+            0
+          ],
+          [
+            6,
+            4,
+            1
+          ],
+          [
+            0,
+            5,
+            2
+          ],
+          [
+            1,
+            5,
+            0
+          ],
+          [
+            2,
+            5,
+            1
+          ],
+          [
+            4,
+            5,
+            0
+          ],
+          [
+            5,
+            5,
+            1
+          ],
+          [
+            6,
+            5,
+            2
+          ],
+          [
+            0,
+            6,
+            0
+          ],
+          [
+            1,
+            6,
+            1
+          ],
+          [
+            2,
+            6,
+            2
+          ],
+          [
+            4,
+            6,
+            1
+          ],
+          [
+            5,
+            6,
+            2
+          ],
+          [
+            6,
+            6,
+            0
+          ]
+        ],
+        "count": 36
+      }
+    ],
+    "ok": true
+  },
+  "source": {
+    "ink.js": "25b98fb2c5dc7c6d195fb0c8aa208ddcfa9f26bbc552a8f3ef2074699830c235",
+    "measure.py": "a2d9fe2aa5f3012b3068a5467a2a9cee84acd8e54b0aa055802470ee702524f6",
+    "reel.py": "99bfc4305dc48807deabdde1fbdfa2302a404c2636dd8a219c52021e453b5ec0",
+    "score.py": "222ddec4339fdb76203a00285d9b62ac2dfa395eb2ce0a0fefa10936ba4acf5f",
+    "shoot.cjs": "0513aadd074b0bc709e43b0c3bb9143373ff297d9ed30a4661480de82c515852",
+    "synth.py": "6e7e5560fdb9d3d74507e3812227707e311cf1d00a930ffd4b610fcac4edc000",
+    "talk.py": "8efeca6f646bcdd4dce3d1f15644050545fb7daf712a4d5ea1b63ba163f40b0c",
+    "typography.py": "ec93dfffe81fb745e6e96b355421f0231f11bf19175029a6882d5c4ba0e5a969",
+    "A20/data.json": "4cfebde5087b47d884bc9250a85700c71601023f2bc1b78be27b44834bcff5e9",
+    "A20/media0.png": "c1483f9982b7b20b4e52f3699058dc2743b071849a7d597fc15b3bfa7e2f30d6",
+    "A20/media1.png": "710b43807082794e5a36cfdc39551bc7bc54853af523a292c1e5171829cb20c1",
+    "A20/media2.png": "1e3d4e6cba425dd7fa6f61c9932eff108a37139cd27ac01a6dd4d5c7b711128a",
+    "A20/media3.png": "cf1cded7b2398fd583da7a72adbc82c4f16d7e232b14b5a0a8241f0fab001513",
+    "A20/media4.png": "f5818ca2117743f33888c12527a2338cc4c21b18f23d9588acf5eaeabd612bbe",
+    "A20/media5.png": "63f9a6a9f984f27e58e1bdbcd46ad4e3a8894f76060b3eed2d284caba59a00b2",
+    "A20/plan.txt": "8fcb8f1e98cb2520fa98115f1e6c48472a1e999673a79d27ad6df5f76819a72a",
+    "A20/scene.js": "5ee12b33a5069b608d1c8ae8c4e0124ca52126a6a9c2c89fde16107c44666623",
+    "A20/seconds": "5e19cc23128f0d3a85c7f479f42656924cc7e7f7c963602cdc278a6ed4906d1c",
+    "A20/steps.txt": "7089e0ef33ae70c793c5a806643c542eae6e950251fea26132762e81e88219a7",
+    "A20/test.json": "35fe6a5bc63a388d22d95b73f6a37daace0776904c5a3975b0096d4f26e8490b",
+    "A20/town.py": "1dad3bb0edcd98f5c9bf9a701368ba71987e258bd4651e69549e8a0cb8b0c6cd",
+    "A20/voice/0.wav": "d1ddc25587e43e5b0cde77a6255edc01438b534407f6e4cb0c375d3316a5b494",
+    "A20/voice/1.wav": "19ee99c43e48355f1277081e158703124b455eef794c85b96646fdf9a6d9c85f",
+    "A20/voice/2.wav": "63e03af0f1121a59e42f9de01d8bb41be90bacca4ba4a6f9827831d91822f3a3",
+    "A20/voice/3.wav": "c38406c79b5f24d6d9f5f072cc83e11a756ea77d3989f5c4b9a99d98422be6e9",
+    "A20/voice/4.wav": "fe02e74eecb286a57b1fbaac12a0a3e1da59fd58088ff4cacfe497f3b5377e12",
+    "A20/voice/5.wav": "c59aa5a921964a6e8bffba027d2eff9a0a511ee4b634ea3a3fe34c2e8fdd8ecd",
+    "A20/voice/6.wav": "18f2df244f47c76b991768c51afe17db0f5b4891eb29f57346ecb74d77e13b64",
+    "A20/voice/7.wav": "a3436a00d96ced7135985ecd4498a568d19ae63299a0bff416513755949536b6"
+  }
+}
