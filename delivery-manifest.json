@@ -5832,6 +5832,15 @@
    "script.md": 2290,
    "video.mp4": 1704614
   },
+  "ep682": {
+   "cover.jpg": 472480,
+   "episode.json": 4086,
+   "project/README.md": 3028,
+   "project/making.mp4": 7387283,
+   "project/verification.json": 10758,
+   "script.md": 2667,
+   "video.mp4": 3100177
+  },
   "ep69": {
    "cover.jpg": 627773,
    "episode.json": 3326,
@@ -12479,6 +12488,12 @@
     "project/licenses/Irodori/Semantic-DACVAE-LICENSE": 1470,
     "project/licenses/Irodori/llm-jp-3-150m-LICENSE": 11507
    },
+   "ep682": {
+    "project/licenses/Irodori/Irodori-TTS-LICENSE": 1178,
+    "project/licenses/Irodori/NOTICE": 1231,
+    "project/licenses/Irodori/Semantic-DACVAE-LICENSE": 1470,
+    "project/licenses/Irodori/llm-jp-3-150m-LICENSE": 11507
+   },
    "ep69": {
     "project/checks.json": 2210,
     "project/clean-time.json": 27,
@@ -13241,7 +13256,7 @@
   },
   "legacy": {}
  },
- "generated_at": "2027-01-02T23:49:37+09:00",
+ "generated_at": "2027-01-02T23:58:04+09:00",
  "legacy": {
   "ep01": {
    "cover.jpg": 278489,
