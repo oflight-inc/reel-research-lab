@@ -4072,3 +4072,15 @@
 - 完成動画: [Release v0.670.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.670.0)（解説 1080×1920 / 40秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション）
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep670.html
 - 制作過程: [project-670/](project-670/)
+
+## 第671回　二乗の式に、なぜ「２」が入る？
+
+- 完成動画: [Release v0.671.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.671.0)（解説 1080×1920 / 40秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep671.html
+- 制作過程: [project-671/](project-671/)
+
+## 第672回　ボタンを押すと、部屋が夜になる
+
+- 完成動画: [Release v0.672.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.672.0)（解説 1080×1920 / 40秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep672.html
+- 制作過程: [project-672/](project-672/)
