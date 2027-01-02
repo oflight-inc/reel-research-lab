@@ -197,6 +197,7 @@
 ## 第25回　雨のち、ふたり。｜駅のホームで交わす、30秒の恋愛アニメ
 
 - 完成動画: [Release v0.25.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.25.0)（1080×1920 / 60秒 / 30 fps / H.264 + AAC / 48 kHz ステレオ / 33.53 MB）
+- YouTube Shorts: https://youtube.com/shorts/-Y7ng_GoS9o
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep25.html
 - 制作過程: [project-25/](project-25/)
 
