@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 681｜直したはずの電卓を自動で採点</title>
+<meta name="description" content="直したはずの電卓を自動で採点
+実行すると止まる計算から、結果が出ても間違っている計算へ。ゼロを足す問題だけが通る理由を、３つの採点結果で見比べました。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第681回　直したはずの電卓を自動で採点</h1>
+  <p class="sub">直したはずの電卓を自動で採点
+実行すると止まる計算から、結果が出ても間違っている計算へ。ゼロを足す問題だけが通る理由を、３つの採点結果で見比べました。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover681.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.681.0/video-ep681.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">解説 1080×1920 / 40秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.681.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep680.html">第680回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>実行すると止まる計算から、結果が出ても間違っている計算へ。ゼロを足す問題だけが通る理由を、３つの採点結果で見比べました。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>電卓、直った？</td><td>７に０を足して、７　add(7, 0) == 7</td></tr>
+    <tr><td>もう１問だけ</td><td>７に３を足したら４？　add(7, 3)</td></tr>
+    <tr><td>答え合わせを自動に</td><td>期待する答えは10　assert add(7, 3) == 10</td></tr>
+    <tr><td>違うと、どうなる？</td><td>答えが違えば失敗を知らせる　AssertionError</td></tr>
+    <tr><td>負の数も試そう</td><td>７にマイナス２を足す　assert add(7, -2) == 5</td></tr>
+    <tr><td>原因は、この記号</td><td>引き算のままだった　return a - b</td></tr>
+    <tr><td>記号を直して再採点</td><td>同じ３問をもう一度　return a + b</td></tr>
+    <tr><td>３問とも合格！</td><td>条件を変えて確かめよう　3 / 3</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-681">リポジトリの project-681 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>実演と画面の書き出し</td><td>40.245秒</td></tr>
+    <tr><td>本編の合成と圧縮</td><td>7.313秒</td></tr>
+    <tr><td>解説の合成と圧縮</td><td>7.712秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep681-how-095.jpg" alt="第681回の検証フレーム"><figcaption>ep681-how-095</figcaption></figure>
+    <figure><img src="assets/ep681-how-605.jpg" alt="第681回の検証フレーム"><figcaption>ep681-how-605</figcaption></figure>
+    <figure><img src="assets/ep681-main-044.jpg" alt="第681回の検証フレーム"><figcaption>ep681-main-044</figcaption></figure>
+    <figure><img src="assets/ep681-main-193.jpg" alt="第681回の検証フレーム"><figcaption>ep681-main-193</figcaption></figure>
+    <figure><img src="assets/ep681-main-351.jpg" alt="第681回の検証フレーム"><figcaption>ep681-main-351</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>足し算を引き算にした関数と、直した関数を同じ３問で確認。各問でAssertionErrorを受け止め、次の問題も試しています。最適化オプションを使わず実行してください。３問の合格は、すべての入力で正しく動くことを保証しません。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    Python 3.13 ／ 2027年1月2日実行。映像は自作のCGと図解です。解説の声はIrodori-TTS 男性B、音楽・効果音は自作です。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>
