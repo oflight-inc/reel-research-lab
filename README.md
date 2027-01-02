@@ -3958,3 +3958,15 @@
 - 完成動画: [Release v0.651.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.651.0)（解説 1080×1920 / 40秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション）
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep651.html
 - 制作過程: [project-651/](project-651/)
+
+## 第652回　ドーナツを拡大したら、輪郭はどうなる？
+
+- 完成動画: [Release v0.652.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.652.0)（解説 1080×1920 / 40秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep652.html
+- 制作過程: [project-652/](project-652/)
+
+## 第653回　このオーロラ、元の絵は何枚？
+
+- 完成動画: [Release v0.653.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.653.0)（解説 1080×1920 / 40秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep653.html
+- 制作過程: [project-653/](project-653/)

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 653｜このオーロラ、元の絵は何枚？</title>
+<meta name="description" content="このオーロラ、元の絵は何枚？
+色を計算する式に時間を渡して、オーロラの揺れを作ります。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第653回　このオーロラ、元の絵は何枚？</h1>
+  <p class="sub">このオーロラ、元の絵は何枚？
+色を計算する式に時間を渡して、オーロラの揺れを作ります。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover653.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.653.0/video-ep653.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">解説 1080×1920 / 40秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.653.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep652.html">第652回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>色を計算する式に時間を渡して、オーロラの揺れを作ります。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>元の絵は何枚？</td><td>揺れる光のカーテン　GLSL   /   WebGL 2</td></tr>
+    <tr><td>用意するのは四角形</td><td>読み込む画像は０枚　TRIANGLE_STRIP, 0, 4</td></tr>
+    <tr><td>場所ごとに色を決める</td><td>色を計算するシェーダー　vec2 p = gl_FragCoord.xy / 720.;</td></tr>
+    <tr><td>光の線をうねらせる</td><td>横の位置で高さを変える　sin(8.0 * p.x)</td></tr>
+    <tr><td>光の帯にする</td><td>緑から紫へ、上ほど薄く　exp(-6.0 * h)</td></tr>
+    <tr><td>時間を足すと？</td><td>波の位置が少しずつ変わる　sin(8.0 * p.x + time)</td></tr>
+    <tr><td>時間だけ止める</td><td>近づいても波は止まったまま　time = 2.0</td></tr>
+    <tr><td>もう一度、時間を進める</td><td>四角形１枚に光が踊る　uniform float time;</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-653">リポジトリの project-653 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>実演と画面の書き出し</td><td>52.321秒</td></tr>
+    <tr><td>本編の合成と圧縮</td><td>7.377秒</td></tr>
+    <tr><td>解説の合成と圧縮</td><td>7.744秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep653-how-095.jpg" alt="第653回の検証フレーム"><figcaption>ep653-how-095</figcaption></figure>
+    <figure><img src="assets/ep653-how-605.jpg" alt="第653回の検証フレーム"><figcaption>ep653-how-605</figcaption></figure>
+    <figure><img src="assets/ep653-main-044.jpg" alt="第653回の検証フレーム"><figcaption>ep653-main-044</figcaption></figure>
+    <figure><img src="assets/ep653-main-193.jpg" alt="第653回の検証フレーム"><figcaption>ep653-main-193</figcaption></figure>
+    <figure><img src="assets/ep653-main-351.jpg" alt="第653回の検証フレーム"><figcaption>ep653-main-351</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>夜空、光、山並みは１枚の四角形にシェーダーで描画。写真や連番画像の入力は０枚です。時間を固定したときの画素の変化は、画面の枠やズームを加える前の描画結果で比べました。実際の大気の再現ではありません。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    WebGL 2・GLSL ES 3.00 ／ Chrome 159 ／ 2027年1月2日に実行。映像は自作のCGと図解です。解説の声はIrodori-TTS 男性B、音楽・効果音は自作です。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>
