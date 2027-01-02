@@ -1,0 +1,134 @@
+{
+  "video": {
+    "sha256": "02e62c8010b086ff7baeb7ca879f72c4e82e785d4a851e733b6ee983b57f1bc4",
+    "width": 1080,
+    "height": 1920,
+    "codec": "h264",
+    "fps": 30.0,
+    "frames": 480,
+    "video_seconds": 16.0,
+    "container_seconds": 16.0,
+    "audio": "aac",
+    "sample_rate": 48000,
+    "channels": 2,
+    "integrated_lufs": -16.1,
+    "true_peak_dbtp": -2.6,
+    "decode_seconds": 0.711,
+    "bytes": 3144269,
+    "ai_audio": false,
+    "paid_promotion": false
+  },
+  "making": {
+    "sha256": "18bedcebd00a26cae52891db7897761ca2fb6ef9465bca8c985a34597fd59616",
+    "width": 1080,
+    "height": 1920,
+    "codec": "h264",
+    "fps": 30.0,
+    "frames": 1200,
+    "video_seconds": 40.0,
+    "container_seconds": 40.0,
+    "audio": "aac",
+    "sample_rate": 48000,
+    "channels": 2,
+    "integrated_lufs": -16.0,
+    "true_peak_dbtp": -5.0,
+    "decode_seconds": 1.47,
+    "bytes": 7185066,
+    "ai_audio": true,
+    "paid_promotion": false
+  },
+  "voice_seconds": [
+    4.0,
+    4.16,
+    3.6,
+    3.2,
+    3.88,
+    3.36,
+    3.6,
+    3.88
+  ],
+  "loop_mean_abs_diff": 0.6259,
+  "experiment": {
+    "rows": [
+      {
+        "src": "sea.jpg",
+        "group": "2026-05-04",
+        "raw": "2026:05:04 11:12:35",
+        "dest": "sea.jpg",
+        "same": true
+      },
+      {
+        "src": "sun.jpg",
+        "group": "2026-05-05",
+        "raw": "2026:05:05 13:12:35",
+        "dest": "sun.jpg",
+        "same": true
+      },
+      {
+        "src": "sea.jpg",
+        "group": "2026-05-04",
+        "raw": "2026:05:04 15:12:35",
+        "dest": "sea_2.jpg",
+        "same": true
+      },
+      {
+        "src": "town.jpg",
+        "group": "2026-05-04",
+        "raw": "2026:05:04 17:12:35",
+        "dest": "town.jpg",
+        "same": true
+      },
+      {
+        "src": "hill.jpg",
+        "group": "2026-05-05",
+        "raw": "2026:05:05 19:12:35",
+        "dest": "hill.jpg",
+        "same": true
+      },
+      {
+        "src": "sky.jpg",
+        "group": "日付なし",
+        "raw": null,
+        "dest": "sky.jpg",
+        "same": true
+      }
+    ],
+    "counts": {
+      "2026-05-04": 3,
+      "2026-05-05": 2,
+      "日付なし": 1
+    },
+    "ok": true
+  },
+  "source": {
+    "ink.js": "25b98fb2c5dc7c6d195fb0c8aa208ddcfa9f26bbc552a8f3ef2074699830c235",
+    "measure.py": "a2d9fe2aa5f3012b3068a5467a2a9cee84acd8e54b0aa055802470ee702524f6",
+    "reel.py": "c0f6d924214e1c4025157b5dbda5b763f832e309275b4934011c74df9d65311b",
+    "score.py": "a8af9e657782e39fa3e42783c6182da3e5c427fdd26780b0e3f53843e489a2f1",
+    "shoot.cjs": "0513aadd074b0bc709e43b0c3bb9143373ff297d9ed30a4661480de82c515852",
+    "synth.py": "6e7e5560fdb9d3d74507e3812227707e311cf1d00a930ffd4b610fcac4edc000",
+    "talk.py": "dd02e6000f55c6950884680f6759d836091d0f1823574392ef65f964c1c57fba",
+    "typography.py": "ec93dfffe81fb745e6e96b355421f0231f11bf19175029a6882d5c4ba0e5a969",
+    "A13/data.json": "f458468aa69e904aa89832fce7d4f000b9efe11cc265bb6d3e0fef9f2389fc74",
+    "A13/media0.jpg": "69a3108a0db03792b42cc07bb375e1ba95899ffbbdda9b2723b31e25595733cf",
+    "A13/media1.jpg": "ca29b862b7ca1e19152fd09648c213e7601f6b5fc1321bee7686100154669e06",
+    "A13/media2.jpg": "d98517cb86d19a15bdda40d9e41c6a1a200a586f798aee72f6d5e62bf9e79eb6",
+    "A13/media3.jpg": "9094b77ce7efced6f8738f1b7f9ebc9172888190074122346a70250b005c0dd6",
+    "A13/media4.jpg": "2a2afcda6cd4c861942f1a5f492ef0f16a2e938fdec691d6c1f7c892beb0823d",
+    "A13/media5.jpg": "6c62d196c528a61e73bf2370d7c7e3dd0999ca2cacbe764390fd5010edcfc2fd",
+    "A13/photos.py": "6a85ca14c70edae7f6710a3a1b037f4cf5d784a3eba102e3fc4e9240b67426b5",
+    "A13/plan.txt": "dd616d43a4133ac5fa3fae7be02849d61d0f55476b95a7e34417de00c04d9d16",
+    "A13/scene.js": "d3c95bd45e3fe6042cf6087f866d9cfbd9454f324261d5748e28a0573ed4efed",
+    "A13/seconds": "39455787c3d3ac6b00eaa522ec7c972a1d966b885c67bbcd2f4c61fb039eb1ee",
+    "A13/steps.txt": "e295c9cefd7bce66924adbccf7ed5fb5879f1a7000bc46026214f8a5302ae799",
+    "A13/test.json": "ca3346c5fb1a4ea760a2ac27d04d8e4bff56be4d8e43f0cce3481e382fc0e705",
+    "A13/voice/0.wav": "7b846cbac98ad11fad6623d4ab021be81adb1a3b23d8394ba88d193613aadfa9",
+    "A13/voice/1.wav": "0ee071cf249e708158cc5a4baa701522776942c41a267a53da5fdcee95b01f52",
+    "A13/voice/2.wav": "8c7b30a12e46880026bce985ec8d64606f71c6c91e81d590cf39afaccc57cdd0",
+    "A13/voice/3.wav": "3707ca9ec3e880bca8ad17fef9098ff39bb2158c0dbe0bb70609711e23a444bb",
+    "A13/voice/4.wav": "49969b42357ccf115cd35c58b48dec2172f6282bd9a8a37f261bd14e28a09644",
+    "A13/voice/5.wav": "41f001d194d8dade710ff80e30e9921b6f80784dbd513012c59d1c7b48f3e842",
+    "A13/voice/6.wav": "59b3dae3838cf7791f14a01fbb3b9f88040813c03dd4cb5d445068500ea29268",
+    "A13/voice/7.wav": "511823fd319c77dbd1c491c1b377b4d91a36b1251ce114f7e3e5e3d9b6d0b3b0"
+  }
+}

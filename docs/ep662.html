@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 662｜10万枚の中から、金のカードを探せる？</title>
+<meta name="description" content="10万枚の中から、金のカードを探せる？
+同じカード番号の検索を索引の作成前後で実行し、結果と実行計画を照合してから、条件ごとの検索時間を比較しました。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第662回　10万枚の中から、金のカードを探せる？</h1>
+  <p class="sub">10万枚の中から、金のカードを探せる？
+同じカード番号の検索を索引の作成前後で実行し、結果と実行計画を照合してから、条件ごとの検索時間を比較しました。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover662.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.662.0/video-ep662.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">解説 1080×1920 / 40秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.662.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep661.html">第661回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>同じカード番号の検索を索引の作成前後で実行し、結果と実行計画を照合してから、条件ごとの検索時間を比較しました。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>金色は１枚だけ</td><td>10万枚から指定番号を探す　SQLite</td></tr>
+    <tr><td>番号と色を記録</td><td>架空のカードを登録　cards (num, color)</td></tr>
+    <tr><td>番号で検索する</td><td>条件に合う色を取り出す　SELECT color FROM cards WHERE num=?</td></tr>
+    <tr><td>どこを探した？</td><td>表を順番に調べる　SCAN cards</td></tr>
+    <tr><td>索引をつける</td><td>番号から探せる目印を作る　CREATE INDEX idx ON cards(num)</td></tr>
+    <tr><td>同じ番号でもう一度</td><td>今度は索引を使った　SEARCH cards USING INDEX idx</td></tr>
+    <tr><td>結果は同じ？</td><td>どちらも金のカード１枚　before == after</td></tr>
+    <tr><td>検索時間を比べる</td><td>各101回の中央値　median   /   µs</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-662">リポジトリの project-662 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>実演と画面の書き出し</td><td>18.951秒</td></tr>
+    <tr><td>本編の合成と圧縮</td><td>6.95秒</td></tr>
+    <tr><td>解説の合成と圧縮</td><td>7.596秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep662-how-095.jpg" alt="第662回の検証フレーム"><figcaption>ep662-how-095</figcaption></figure>
+    <figure><img src="assets/ep662-how-605.jpg" alt="第662回の検証フレーム"><figcaption>ep662-how-605</figcaption></figure>
+    <figure><img src="assets/ep662-main-044.jpg" alt="第662回の検証フレーム"><figcaption>ep662-main-044</figcaption></figure>
+    <figure><img src="assets/ep662-main-193.jpg" alt="第662回の検証フレーム"><figcaption>ep662-main-193</figcaption></figure>
+    <figure><img src="assets/ep662-main-351.jpg" alt="第662回の検証フレーム"><figcaption>ep662-main-351</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>10万枚はメモリー上の架空のデータです。探す番号は既知で、色を確認する設定です。同じ検索を索引の作成前後に各101回繰り返し、Pythonで結果を受け取るまでの中央値を測りました。準備と索引作成は含みません。図は検索方法の模式図で、時間はこの環境での一例です。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    SQLite 3.50.4・Python 3.13.17 ／ 2027年1月2日に実行。映像は自作のCGと図解です。解説の声はIrodori-TTS 男性B、音楽・効果音は自作です。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>

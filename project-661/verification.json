@@ -1,0 +1,128 @@
+{
+  "video": {
+    "sha256": "939cbba9fa8786ed7e1a3540627e3b2fa500b839c7590c01295578d2672d498c",
+    "width": 1080,
+    "height": 1920,
+    "codec": "h264",
+    "fps": 30.0,
+    "frames": 480,
+    "video_seconds": 16.0,
+    "container_seconds": 16.0,
+    "audio": "aac",
+    "sample_rate": 48000,
+    "channels": 2,
+    "integrated_lufs": -16.0,
+    "true_peak_dbtp": -3.0,
+    "decode_seconds": 0.59,
+    "bytes": 3042930,
+    "ai_audio": false,
+    "paid_promotion": false
+  },
+  "making": {
+    "sha256": "f2173f2f5016e7f44695ba5bdb41bc7a02dd8d3e3f11308eafc29cf99e64cdab",
+    "width": 1080,
+    "height": 1920,
+    "codec": "h264",
+    "fps": 30.0,
+    "frames": 1200,
+    "video_seconds": 40.0,
+    "container_seconds": 40.0,
+    "audio": "aac",
+    "sample_rate": 48000,
+    "channels": 2,
+    "integrated_lufs": -16.0,
+    "true_peak_dbtp": -5.2,
+    "decode_seconds": 1.182,
+    "bytes": 6775555,
+    "ai_audio": true,
+    "paid_promotion": false
+  },
+  "voice_seconds": [
+    3.2,
+    3.88,
+    3.88,
+    3.88,
+    4.0,
+    3.6,
+    3.6,
+    4.4
+  ],
+  "loop_mean_abs_diff": 1.1132,
+  "experiment": {
+    "version": "2.5.4",
+    "shape": [
+      240,
+      320,
+      3
+    ],
+    "sample": [
+      210,
+      49
+    ],
+    "channels": [
+      255,
+      201,
+      121
+    ],
+    "gray": 192,
+    "diff": 0,
+    "milliseconds": {
+      "single": [
+        98.2069,
+        100.6776,
+        95.5913,
+        112.2658,
+        108.5509,
+        104.8788,
+        110.9717,
+        95.0364,
+        98.4189
+      ],
+      "bulk": [
+        1.3831,
+        1.2825,
+        1.4524,
+        1.3314,
+        1.1134,
+        1.4149,
+        1.733,
+        1.4679,
+        1.3288
+      ]
+    },
+    "median": [
+      100.6776,
+      1.3831
+    ],
+    "wrong": 0,
+    "ok": true
+  },
+  "source": {
+    "ink.js": "25b98fb2c5dc7c6d195fb0c8aa208ddcfa9f26bbc552a8f3ef2074699830c235",
+    "measure.py": "a2d9fe2aa5f3012b3068a5467a2a9cee84acd8e54b0aa055802470ee702524f6",
+    "reel.py": "c0f6d924214e1c4025157b5dbda5b763f832e309275b4934011c74df9d65311b",
+    "score.py": "0fc8011a0a48ddb8964be5fb06c0957575bac3f6078f9aa733d72043799b14b9",
+    "shoot.cjs": "0513aadd074b0bc709e43b0c3bb9143373ff297d9ed30a4661480de82c515852",
+    "synth.py": "6e7e5560fdb9d3d74507e3812227707e311cf1d00a930ffd4b610fcac4edc000",
+    "talk.py": "dd02e6000f55c6950884680f6759d836091d0f1823574392ef65f964c1c57fba",
+    "typography.py": "ec93dfffe81fb745e6e96b355421f0231f11bf19175029a6882d5c4ba0e5a969",
+    "A14/data.json": "61f7bcff7309b2966a6c2965abbf41c1c82c72047b6c03177c0bd045cda5733b",
+    "A14/media0.png": "0fc0dbb814dfcf0dc6db290099784a78d752e2bb1f113a12853513a6b3ea6efa",
+    "A14/media1.png": "8b92394de0eb6d10b28f0d99a9ec3d85bc6673594bc38e4b4b44b49c7c44a667",
+    "A14/media2.png": "8b92394de0eb6d10b28f0d99a9ec3d85bc6673594bc38e4b4b44b49c7c44a667",
+    "A14/night.py": "abcf63d43defaf79809b237dd1210563e1a0b3ee911d5d19465d35f703e9ad68",
+    "A14/plan.txt": "b3b872c9db03c69fa60267e8efc8dacfdf9e1213830032fcf8fcf73d359a7dfe",
+    "A14/scene.js": "d98f2d063e627843d0572c741ebbc56fdd40d89e8701f59fe8e72cb2ed3c6c3b",
+    "A14/seconds": "12c972807b9417bc45e9e4022981e11ecd51bb592ca4909a9f3120e8e05beb15",
+    "A14/steps.txt": "e6870807454ebcddd2338dd2b3e40e4265d5f64afe45360e5663e1241644d0f7",
+    "A14/test.json": "03764f2a2522a2dd17507030c73070c12ef8d6483a05affed2a484ef1ad0c978",
+    "A14/voice/0.wav": "9d323d6a26bd54e9f007c1f5c675ef7e88832566c74c888a11ac832ed8d70b3c",
+    "A14/voice/1.wav": "9a192e75838e5ea4a9d9f1f5de1c1617b4f98a1ac069e38a44f50069fc93a2d1",
+    "A14/voice/2.wav": "9374d70457e85fe0d56a830e78639ead4539c6fb44fb1e3e0030630fec6ed641",
+    "A14/voice/3.wav": "5cbf6398edffa982519c04bb22ecedc2b722b72037dcdad6dbdf1f4220ff75e2",
+    "A14/voice/4.wav": "5e8521e3f2c7eecaebfe625d7e7cd5e90873bfe8ced47c981ebee02e6fc8837d",
+    "A14/voice/5.wav": "bcc6e4a1dc3094fdfa4eaf89397d42f0db7c686b36b0a57cb7d5a9106ae05e00",
+    "A14/voice/6.wav": "cac40dcfaac76f1cab72c72937f1f343647162a540f68c85309854b9a30025d1",
+    "A14/voice/7.wav": "838151e5556fd3d7e571b68d186f2e90031342af0b00265a76ce3044fda70894"
+  }
+}

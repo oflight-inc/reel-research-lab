@@ -4006,3 +4006,21 @@
 - 完成動画: [Release v0.659.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.659.0)（解説 1080×1920 / 40秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション）
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep659.html
 - 制作過程: [project-659/](project-659/)
+
+## 第660回　写真を撮った日ごとに仕分けられる？
+
+- 完成動画: [Release v0.660.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.660.0)（解説 1080×1920 / 40秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep660.html
+- 制作過程: [project-660/](project-660/)
+
+## 第661回　夜景をモノクロにする時、１点ずつ計算する？
+
+- 完成動画: [Release v0.661.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.661.0)（解説 1080×1920 / 40秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep661.html
+- 制作過程: [project-661/](project-661/)
+
+## 第662回　10万枚の中から、金のカードを探せる？
+
+- 完成動画: [Release v0.662.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.662.0)（解説 1080×1920 / 40秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep662.html
+- 制作過程: [project-662/](project-662/)
