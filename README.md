@@ -4054,3 +4054,15 @@
 - 完成動画: [Release v0.667.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.667.0)（解説 1080×1920 / 40秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション）
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep667.html
 - 制作過程: [project-667/](project-667/)
+
+## 第668回　色をちょんと置くだけで、どこまで塗れる？
+
+- 完成動画: [Release v0.668.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.668.0)（解説 1080×1920 / 40秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep668.html
+- 制作過程: [project-668/](project-668/)
+
+## 第669回　赤い風船だけ、色を残せる？
+
+- 完成動画: [Release v0.669.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.669.0)（解説 1080×1920 / 40秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep669.html
+- 制作過程: [project-669/](project-669/)

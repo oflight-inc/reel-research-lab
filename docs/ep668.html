@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 668｜色をちょんと置くだけで、どこまで塗れる？</title>
+<meta name="description" content="色をちょんと置くだけで、どこまで塗れる？
+Kritaで自作の輪に14か所の色を置いて更新。１か所のすき間で変わった画素を数え、線を閉じると全画素が元に戻ることを確かめました。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第668回　色をちょんと置くだけで、どこまで塗れる？</h1>
+  <p class="sub">色をちょんと置くだけで、どこまで塗れる？
+Kritaで自作の輪に14か所の色を置いて更新。１か所のすき間で変わった画素を数え、線を閉じると全画素が元に戻ることを確かめました。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover668.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.668.0/video-ep668.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">解説 1080×1920 / 40秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.668.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep667.html">第667回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>Kritaで自作の輪に14か所の色を置いて更新。１か所のすき間で変わった画素を数え、線を閉じると全画素が元に戻ることを確かめました。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>これ、全部塗る？</td><td>ステンドグラス風の線画　Krita 5.3.5</td></tr>
+    <tr><td>線画にマスクを追加</td><td>色を置く場所を作る　Colorize Mask</td></tr>
+    <tr><td>色をちょん、ちょん</td><td>背景も含めて14か所　14 strokes</td></tr>
+    <tr><td>更新すると…</td><td>すき間まで色が広がる　updateMask()</td></tr>
+    <tr><td>線を１か所消す</td><td>上の輪に注目　640 × 640 px</td></tr>
+    <tr><td>同じ色を置いて更新</td><td>赤はどこまで入る？　updateMask()</td></tr>
+    <tr><td>黄色に赤が入った！</td><td>円の内側で色の差を確認　1,308 / 46,701 px</td></tr>
+    <tr><td>線を閉じると元通り</td><td>内側の約2.8％が変化　2.8%</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-668">リポジトリの project-668 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>実演と画面の書き出し</td><td>39.999秒</td></tr>
+    <tr><td>本編の合成と圧縮</td><td>7.017秒</td></tr>
+    <tr><td>解説の合成と圧縮</td><td>7.453秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep668-how-095.jpg" alt="第668回の検証フレーム"><figcaption>ep668-how-095</figcaption></figure>
+    <figure><img src="assets/ep668-how-605.jpg" alt="第668回の検証フレーム"><figcaption>ep668-how-605</figcaption></figure>
+    <figure><img src="assets/ep668-main-044.jpg" alt="第668回の検証フレーム"><figcaption>ep668-main-044</figcaption></figure>
+    <figure><img src="assets/ep668-main-193.jpg" alt="第668回の検証フレーム"><figcaption>ep668-main-193</figcaption></figure>
+    <figure><img src="assets/ep668-main-351.jpg" alt="第668回の検証フレーム"><figcaption>ep668-main-351</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>自作の線画に14本の色の目印を置きました。輪の上部を１か所だけ消し、同じ設定で再計算。中央から半径122画素未満の46,701画素のうち、RGBいずれかの差が16を超えたのは1,308画素（約2.8％）でした。線を消した部分は集計に含みません。変化は線や設定によって異なります。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    Krita 5.3.5 ／ KritaRunner・Colorize Mask ／ 2027年1月2日に実行。映像は自作のCGと図解です。解説の声はIrodori-TTS 男性B、音楽・効果音は自作です。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>
