@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 646｜光を当てて回すだけ。何行いる？</title>
+<meta name="description" content="光を当てて回すだけ。何行いる？
+同じ立方体を2通りのコードで回し、角の座標や光の計算をどこに書くか比べます。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第646回　光を当てて回すだけ。何行いる？</h1>
+  <p class="sub">光を当てて回すだけ。何行いる？
+同じ立方体を2通りのコードで回し、角の座標や光の計算をどこに書くか比べます。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover646.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.646.0/video-ep646.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">解説 1080×1920 / 40秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.646.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep645.html">第645回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>同じ立方体を2通りのコードで回し、角の座標や光の計算をどこに書くか比べます。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>どっちが短いコード？</td><td>同じ角度・同じ光　WebGL 2     /     Three.js</td></tr>
+    <tr><td>立方体の材料</td><td>角の位置を数字で渡す　gl.bufferData(…)</td></tr>
+    <tr><td>形をひとつ呼び出す</td><td>幅・高さ・奥行きは２　new T.BoxGeometry(2, 2, 2)</td></tr>
+    <tr><td>カメラを置く</td><td>正面の少し離れた位置へ　camera.position.z = 5</td></tr>
+    <tr><td>光で面を分ける</td><td>明るい面と暗い面を見る　new T.DirectionalLight(…)</td></tr>
+    <tr><td>裏で何を計算？</td><td>面の向きと光の向きを比較　dot(normal, light)</td></tr>
+    <tr><td>角度を少しずつ変える</td><td>同じ時刻に同じ角度へ　cube.rotation.set(…)</td></tr>
+    <tr><td>今回書いた行数は？</td><td>空行・共通部分・ライブラリを除外　WebGL   /   Three.js</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-646">リポジトリの project-646 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>実演と画面の書き出し</td><td>43.974秒</td></tr>
+    <tr><td>本編の合成と圧縮</td><td>6.975秒</td></tr>
+    <tr><td>解説の合成と圧縮</td><td>7.124秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep646-how-095.jpg" alt="第646回の検証フレーム"><figcaption>ep646-how-095</figcaption></figure>
+    <figure><img src="assets/ep646-how-605.jpg" alt="第646回の検証フレーム"><figcaption>ep646-how-605</figcaption></figure>
+    <figure><img src="assets/ep646-main-044.jpg" alt="第646回の検証フレーム"><figcaption>ep646-main-044</figcaption></figure>
+    <figure><img src="assets/ep646-main-193.jpg" alt="第646回の検証フレーム"><figcaption>ep646-main-193</figcaption></figure>
+    <figure><img src="assets/ep646-main-351.jpg" alt="第646回の検証フレーム"><figcaption>ep646-main-351</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>正投影の立方体に環境光と平行光を当てる自作例。共通の呼び出し側、ライブラリ本体、空行は数えず、シェーダーを含む２ファイルをPrettierの同じ設定で整形しました。今回はWebGL 2が86行、Three.jsが25行。書き方で行数は変わります。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    Three.js r187 ／ Chrome・WebGL 2。映像は自作のCGと図解です。解説の声はIrodori-TTS 男性B、音楽・効果音は自作です。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>
