@@ -4066,3 +4066,9 @@
 - 完成動画: [Release v0.669.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.669.0)（解説 1080×1920 / 40秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション）
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep669.html
 - 制作過程: [project-669/](project-669/)
+
+## 第670回　この「ピーッ」、音楽を残して消せる？
+
+- 完成動画: [Release v0.670.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.670.0)（解説 1080×1920 / 40秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep670.html
+- 制作過程: [project-670/](project-670/)

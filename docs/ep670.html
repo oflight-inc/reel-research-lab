@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 670｜この「ピーッ」、音楽を残して消せる？</title>
+<meta name="description" content="この「ピーッ」、音楽を残して消せる？
+Audacityの純正ノッチフィルターで自作の一定音を抑え、同じ音量設定で聴き比べます。処理前後の1,200 Hzと440 Hzを分けて測りました。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第670回　この「ピーッ」、音楽を残して消せる？</h1>
+  <p class="sub">この「ピーッ」、音楽を残して消せる？
+Audacityの純正ノッチフィルターで自作の一定音を抑え、同じ音量設定で聴き比べます。処理前後の1,200 Hzと440 Hzを分けて測りました。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover670.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.670.0/video-ep670.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">解説 1080×1920 / 40秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.670.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep669.html">第669回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>Audacityの純正ノッチフィルターで自作の一定音を抑え、同じ音量設定で聴き比べます。処理前後の1,200 Hzと440 Hzを分けて測りました。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>この音、聞こえる？</td><td>音量は控えめに　Audacity  /  Nyquist</td></tr>
+    <tr><td>音を高さで分ける</td><td>右ほど高い音　Spectrum</td></tr>
+    <tr><td>動かない山を探す</td><td>一定の音はどれ？　1,200 Hz</td></tr>
+    <tr><td>狙う高さを決める</td><td>中心を1,200 Hzに設定　Notch Filter</td></tr>
+    <tr><td>狭い範囲を弱める</td><td>今回はＱを12に設定　Q = 12</td></tr>
+    <tr><td>同じ音量で聴き比べ</td><td>処理前から処理後へ　Before   →   After</td></tr>
+    <tr><td>楽器の音は？</td><td>440 Hzの音を確認　440 Hz</td></tr>
+    <tr><td>山が小さくなった！</td><td>同じ高さの音には注意　notch.ny</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-670">リポジトリの project-670 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>実演と画面の書き出し</td><td>44.63秒</td></tr>
+    <tr><td>本編の合成と圧縮</td><td>6.566秒</td></tr>
+    <tr><td>解説の合成と圧縮</td><td>7.416秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep670-how-095.jpg" alt="第670回の検証フレーム"><figcaption>ep670-how-095</figcaption></figure>
+    <figure><img src="assets/ep670-how-605.jpg" alt="第670回の検証フレーム"><figcaption>ep670-how-605</figcaption></figure>
+    <figure><img src="assets/ep670-main-044.jpg" alt="第670回の検証フレーム"><figcaption>ep670-main-044</figcaption></figure>
+    <figure><img src="assets/ep670-main-193.jpg" alt="第670回の検証フレーム"><figcaption>ep670-main-193</figcaption></figure>
+    <figure><img src="assets/ep670-main-351.jpg" alt="第670回の検証フレーム"><figcaption>ep670-main-351</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>Audacity公式ソースからビルドした音声処理エンジンで、付属ノッチフィルターを実行した図解です。前後は共通の音量設定で比較。測定には２秒の音源全体にハン窓を掛け、1,200 Hzと440 Hzの成分を調べました。音楽にも同じ高さの音があれば一緒に弱まります。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    Audacity 3.7.7 の libnyquist・notch.ny ／ 自作音源 48 kHz ／ 2027年1月2日実行。映像は自作のCGと図解です。解説の声はIrodori-TTS 男性B、音楽・効果音は自作です。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>
