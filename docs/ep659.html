@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 659｜イカ１匹から、水族館を作れる？</title>
+<meta name="description" content="イカ１匹から、水族館を作れる？
+３匹のイカを60回ずつ動かし、全員が同じ数を使う場合と、１匹ずつ数を持つ場合で進んだ距離を比べます。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第659回　イカ１匹から、水族館を作れる？</h1>
+  <p class="sub">イカ１匹から、水族館を作れる？
+３匹のイカを60回ずつ動かし、全員が同じ数を使う場合と、１匹ずつ数を持つ場合で進んだ距離を比べます。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover659.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.659.0/video-ep659.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">解説 1080×1920 / 40秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.659.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep658.html">第658回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>３匹のイカを60回ずつ動かし、全員が同じ数を使う場合と、１匹ずつ数を持つ場合で進んだ距離を比べます。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>もとは１匹？</td><td>増えたイカの動きを見る　clone</td></tr>
+    <tr><td>横に進む動き</td><td>右へ少しずつ進める　change x by 2</td></tr>
+    <tr><td>３匹に増やす</td><td>同じ仕組みをコピー　create clone of myself</td></tr>
+    <tr><td>全員で数を共有</td><td>３匹とも２ずつ進む　speed = 2</td></tr>
+    <tr><td>１匹ずつ数を持たせる</td><td>それぞれに速さを記録　local speed</td></tr>
+    <tr><td>同時にスタート！</td><td>１、２、３ずつ進む　change x by speed</td></tr>
+    <tr><td>60回進んだ結果</td><td>どれだけ離れた？　60 / 120 / 180</td></tr>
+    <tr><td>動きが変わる理由</td><td>共有するか、別々に持つか　shared  /  local</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-659">リポジトリの project-659 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>実演と画面の書き出し</td><td>38.062秒</td></tr>
+    <tr><td>本編の合成と圧縮</td><td>9.631秒</td></tr>
+    <tr><td>解説の合成と圧縮</td><td>11.393秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep659-how-095.jpg" alt="第659回の検証フレーム"><figcaption>ep659-how-095</figcaption></figure>
+    <figure><img src="assets/ep659-how-605.jpg" alt="第659回の検証フレーム"><figcaption>ep659-how-605</figcaption></figure>
+    <figure><img src="assets/ep659-main-044.jpg" alt="第659回の検証フレーム"><figcaption>ep659-main-044</figcaption></figure>
+    <figure><img src="assets/ep659-main-193.jpg" alt="第659回の検証フレーム"><figcaption>ep659-main-193</figcaption></figure>
+    <figure><img src="assets/ep659-main-351.jpg" alt="第659回の検証フレーム"><figcaption>ep659-main-351</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>１つのスプライトから３つのクローンを生成。Scratch VMで変数の読み書きと移動を実行しました。表示はイカを自作して記録値を図にしたものです。移動量の単位は１回あたりの横座標の変化です。比較はいずれも同じ位置から60回動かしています。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    Scratch VM 5.0.300 ／ Chrome 159 ／ 2027年1月2日に実行。映像は自作のCGと図解です。解説の声はIrodori-TTS 男性B、音楽・効果音は自作です。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>

@@ -3994,3 +3994,15 @@
 - 完成動画: [Release v0.657.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.657.0)（解説 1080×1920 / 40秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション）
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep657.html
 - 制作過程: [project-657/](project-657/)
+
+## 第658回　押す長さで、小鳥の表情が変わる？
+
+- 完成動画: [Release v0.658.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.658.0)（解説 1080×1920 / 40秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep658.html
+- 制作過程: [project-658/](project-658/)
+
+## 第659回　イカ１匹から、水族館を作れる？
+
+- 完成動画: [Release v0.659.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.659.0)（解説 1080×1920 / 40秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep659.html
+- 制作過程: [project-659/](project-659/)
