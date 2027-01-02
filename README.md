@@ -3946,3 +3946,15 @@
 - 完成動画: [Release v0.649.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.649.0)（解説 1080×1920 / 45秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション）
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep649.html
 - 制作過程: [project-649/](project-649/)
+
+## 第650回　ひまわりの種、何度ずつ回してる？
+
+- 完成動画: [Release v0.650.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.650.0)（解説 1080×1920 / 40秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep650.html
+- 制作過程: [project-650/](project-650/)
+
+## 第651回　同じロゴ、どうして止まり方が違う？
+
+- 完成動画: [Release v0.651.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.651.0)（解説 1080×1920 / 40秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep651.html
+- 制作過程: [project-651/](project-651/)
