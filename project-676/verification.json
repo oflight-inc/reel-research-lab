@@ -1,0 +1,127 @@
+{
+  "video": {
+    "sha256": "172163c5e2470965c9093cfc86c89ca97d3184cd18622a0012185926a311ec25",
+    "width": 1080,
+    "height": 1920,
+    "codec": "h264",
+    "fps": 30.0,
+    "frames": 480,
+    "video_seconds": 16.0,
+    "container_seconds": 16.0,
+    "audio": "aac",
+    "sample_rate": 48000,
+    "channels": 2,
+    "integrated_lufs": -16.1,
+    "true_peak_dbtp": -2.8,
+    "decode_seconds": 0.733,
+    "bytes": 2445217,
+    "ai_audio": false,
+    "paid_promotion": false
+  },
+  "making": {
+    "sha256": "423bf80b84f0f2782ddffb602d41f7bf9e5274510c961d120b318b266bc174fa",
+    "width": 1080,
+    "height": 1920,
+    "codec": "h264",
+    "fps": 30.0,
+    "frames": 1200,
+    "video_seconds": 40.0,
+    "container_seconds": 40.0,
+    "audio": "aac",
+    "sample_rate": 48000,
+    "channels": 2,
+    "integrated_lufs": -16.0,
+    "true_peak_dbtp": -4.4,
+    "decode_seconds": 1.392,
+    "bytes": 5742365,
+    "ai_audio": true,
+    "paid_promotion": false
+  },
+  "voice_seconds": [
+    3.08,
+    3.48,
+    3.36,
+    3.6,
+    3.36,
+    3.08,
+    3.08,
+    3.36
+  ],
+  "loop_mean_abs_diff": 0.5079,
+  "experiment": {
+    "seed": 22,
+    "cards": [
+      "水やり",
+      "図書",
+      "放送",
+      "黒板",
+      "給食",
+      "体育"
+    ],
+    "bad": [
+      "図書",
+      "図書",
+      "水やり"
+    ],
+    "draws": [
+      {
+        "index": 1,
+        "taken": "図書",
+        "left": [
+          "水やり",
+          "放送",
+          "黒板",
+          "給食",
+          "体育"
+        ]
+      },
+      {
+        "index": 1,
+        "taken": "放送",
+        "left": [
+          "水やり",
+          "黒板",
+          "給食",
+          "体育"
+        ]
+      },
+      {
+        "index": 0,
+        "taken": "水やり",
+        "left": [
+          "黒板",
+          "給食",
+          "体育"
+        ]
+      }
+    ],
+    "orders": 120,
+    "ok": true
+  },
+  "source": {
+    "ink.js": "25b98fb2c5dc7c6d195fb0c8aa208ddcfa9f26bbc552a8f3ef2074699830c235",
+    "measure.py": "a2d9fe2aa5f3012b3068a5467a2a9cee84acd8e54b0aa055802470ee702524f6",
+    "reel.py": "5e6586a6565b64295aa133fafdf7f9942d6e40ad6ae19698207ab6c6a7d838ca",
+    "score.py": "8f143d32776c8aca7c1574c66caccabd5e709c9ab8f720b39e78d39194a2e393",
+    "shoot.cjs": "0513aadd074b0bc709e43b0c3bb9143373ff297d9ed30a4661480de82c515852",
+    "synth.py": "6e7e5560fdb9d3d74507e3812227707e311cf1d00a930ffd4b610fcac4edc000",
+    "talk.py": "7b6a30458fbfe08669644dbd06827249848d067bddbdfb9ba23133c45ec3fea5",
+    "typography.py": "ec93dfffe81fb745e6e96b355421f0231f11bf19175029a6882d5c4ba0e5a969",
+    "B005/change.txt": "b8a7046a361175573d67543224594951269d60ce611b93bf13714e3e4ecdab1a",
+    "B005/data.json": "52e70a60781524d452bef890a9569d71a80b43166c5a36910ae3a3be82625462",
+    "B005/experiment.py": "5623a6c795c6a790a6e82feb171f3e35d60c15ceaa583f2e6ca455e5edfc6b65",
+    "B005/plan.txt": "027f3f2097186b1c462cb9ad007f4ef6cb3024a9e9bce21f52d08d85af1a36d8",
+    "B005/scene.js": "f21dd20e4bd85ea911c804007af549a5fc2653dc15f06a23dbf33d3a9699bbc7",
+    "B005/seconds": "e372e5f6e9e12564bd8175c14e0c683d8e9391420c5c8d956e6ce5452b6f923a",
+    "B005/steps.txt": "0bd890a7ea8e8544becb4c4b78dea5a7cc02cebb57af429193687e8c05ccaf04",
+    "B005/test.json": "1c87abd1f11c36c63b53a88b6450eca7b3087b9adaa31f079dc128b6c59132b5",
+    "B005/voice/0.wav": "d66c4e56b10184904dae29bee5823449c29aa3284af4e010a0c241896a73fcd6",
+    "B005/voice/1.wav": "42f639f0d90537092a50ddc0e575c9321b1d8487ceb4087a84918e32434994f1",
+    "B005/voice/2.wav": "7db497e20f6da6636f13102a5100dafc2f2a343605c4e28ebbdf28716d0a30d3",
+    "B005/voice/3.wav": "c7e7a26a43e9743396fc45a33c0bffd1bd292b0dd8d87da7488fd1eaf209a3fc",
+    "B005/voice/4.wav": "13ed0e14684644de27bf04ceeb3a3c87d8674d6d4525c9b39be86096c80346e7",
+    "B005/voice/5.wav": "a95ca3969aabb0c2c3012275a3ad2fbcf924902eab9c62e8247363cf7f721405",
+    "B005/voice/6.wav": "e3995a400146414005ba9ac50ed0074b5e421591ed04ae027802a8c1defe56ac",
+    "B005/voice/7.wav": "f4064202c6f693dcdf529053803a3e697b2f5a06146becb8bf412da752bd5257"
+  }
+}

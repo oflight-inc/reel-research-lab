@@ -1,0 +1,189 @@
+{
+  "video": {
+    "sha256": "539880cebf7a876d6885b39c4700947352e511ef26e1d6c116d85b7e7ef309e8",
+    "width": 1080,
+    "height": 1920,
+    "codec": "h264",
+    "fps": 30.0,
+    "frames": 480,
+    "video_seconds": 16.0,
+    "container_seconds": 16.0,
+    "audio": "aac",
+    "sample_rate": 48000,
+    "channels": 2,
+    "integrated_lufs": -16.0,
+    "true_peak_dbtp": -3.0,
+    "decode_seconds": 0.691,
+    "bytes": 2340087,
+    "ai_audio": false,
+    "paid_promotion": false
+  },
+  "making": {
+    "sha256": "bb97511499b2a08449e1a0792582e6e169365ef59405242334e5d708aa293c34",
+    "width": 1080,
+    "height": 1920,
+    "codec": "h264",
+    "fps": 30.0,
+    "frames": 1200,
+    "video_seconds": 40.0,
+    "container_seconds": 40.0,
+    "audio": "aac",
+    "sample_rate": 48000,
+    "channels": 2,
+    "integrated_lufs": -16.0,
+    "true_peak_dbtp": -4.9,
+    "decode_seconds": 1.4,
+    "bytes": 5375104,
+    "ai_audio": true,
+    "paid_promotion": false
+  },
+  "voice_seconds": [
+    3.88,
+    3.6,
+    3.48,
+    3.48,
+    3.88,
+    3.76,
+    3.48,
+    3.88
+  ],
+  "loop_mean_abs_diff": 0.6864,
+  "experiment": {
+    "names": [
+      "りんご",
+      "みかん",
+      "ぶどう"
+    ],
+    "fruits": [
+      "りんご",
+      "みかん",
+      "りんご",
+      "ぶどう",
+      "みかん",
+      "りんご",
+      "りんご",
+      "みかん",
+      "ぶどう",
+      "りんご",
+      "みかん",
+      "ぶどう",
+      "りんご",
+      "みかん",
+      "りんご"
+    ],
+    "records": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        2,
+        1,
+        0
+      ],
+      [
+        2,
+        1,
+        1
+      ],
+      [
+        2,
+        2,
+        1
+      ],
+      [
+        3,
+        2,
+        1
+      ],
+      [
+        4,
+        2,
+        1
+      ],
+      [
+        4,
+        3,
+        1
+      ],
+      [
+        4,
+        3,
+        2
+      ],
+      [
+        5,
+        3,
+        2
+      ],
+      [
+        5,
+        4,
+        2
+      ],
+      [
+        5,
+        4,
+        3
+      ],
+      [
+        6,
+        4,
+        3
+      ],
+      [
+        6,
+        5,
+        3
+      ],
+      [
+        7,
+        5,
+        3
+      ]
+    ],
+    "batch": [
+      7,
+      5,
+      3
+    ],
+    "ok": true
+  },
+  "source": {
+    "ink.js": "25b98fb2c5dc7c6d195fb0c8aa208ddcfa9f26bbc552a8f3ef2074699830c235",
+    "measure.py": "a2d9fe2aa5f3012b3068a5467a2a9cee84acd8e54b0aa055802470ee702524f6",
+    "reel.py": "5e6586a6565b64295aa133fafdf7f9942d6e40ad6ae19698207ab6c6a7d838ca",
+    "score.py": "a4868ad1348db04797e6fdc6f56bbe86e61d020a47d415a93f463595ef97fb3f",
+    "shoot.cjs": "0513aadd074b0bc709e43b0c3bb9143373ff297d9ed30a4661480de82c515852",
+    "synth.py": "6e7e5560fdb9d3d74507e3812227707e311cf1d00a930ffd4b610fcac4edc000",
+    "talk.py": "7b6a30458fbfe08669644dbd06827249848d067bddbdfb9ba23133c45ec3fea5",
+    "typography.py": "ec93dfffe81fb745e6e96b355421f0231f11bf19175029a6882d5c4ba0e5a969",
+    "B007/change.txt": "0eb223753d3795348d930da38f55398ca085145b73269921823b030b3675c6b0",
+    "B007/data.json": "000f6117b7d1fc2f772648e3f7c87e9a519f8ed76ad23fbdd018b46305aa114a",
+    "B007/experiment.py": "95b2a46e2729b562a64cddae772d2979d4905d5be9d51be6840933f8d5f10c03",
+    "B007/plan.txt": "796d9a3994954b463243cc1171f8578ae73397e6bdacac99b42f6b1ae408456a",
+    "B007/scene.js": "5c521a3e064af897fbcea9f12f362c4e15135f96153c3d895737421670dea4ec",
+    "B007/seconds": "2ddb57761c6373a89afc0605d89dcf66bceef1cedd8c5adf93b2ca3c791c9477",
+    "B007/steps.txt": "2d84bf0e5cdc0dff0caf1778972683eeb35cc541223adc9c41097be5c12a358b",
+    "B007/test.json": "25b4baf47d9fc4e7a7ce6746cfec6f13a0f6ad6ddb643c80918d2d083f0e5ddc",
+    "B007/voice/0.wav": "91d7869277a7e2f704faceb8dffd37d0171a067c82714f847339e78404056932",
+    "B007/voice/1.wav": "f524dd27486092b6be71f9ce1f4c10771f3c760e6dc18196e480632d6a43cda0",
+    "B007/voice/2.wav": "255dcbc4d438afb5a14a645b5391d3773df86cabe9919e3cde4a9ccad7f31cd6",
+    "B007/voice/3.wav": "7aec9fd3d374fa343f67c69733e823c62ac9b3dc38bafb88505825723bd68e99",
+    "B007/voice/4.wav": "5b9a6e8bba4ee7fdfcbea74fba80576b9ca5d780cb9d7e635ecd874334de614a",
+    "B007/voice/5.wav": "af134082e651b7ee0ff4756c5a316a7af7ba040bd988fcc23765480a28c1b755",
+    "B007/voice/6.wav": "be212db405feadfe9c9241a26c88a9bae9c68ee202e59d8b3673c45f061222ab",
+    "B007/voice/7.wav": "71408aa8fdd2b95636d324502d299b72d6a349fde756c201ae5b992e7f05ae62"
+  }
+}

@@ -4102,3 +4102,27 @@
 - 完成動画: [Release v0.675.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.675.0)（解説 1080×1920 / 40秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション）
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep675.html
 - 制作過程: [project-675/](project-675/)
+
+## 第676回　くじ引きで同じ当番を２回引かない方法
+
+- 完成動画: [Release v0.676.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.676.0)（解説 1080×1920 / 40秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep676.html
+- 制作過程: [project-676/](project-676/)
+
+## 第677回　忘れ物を１個だけ光らせる
+
+- 完成動画: [Release v0.677.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.677.0)（解説 1080×1920 / 40秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep677.html
+- 制作過程: [project-677/](project-677/)
+
+## 第678回　「りんご」が何個あったか、一瞬で数える
+
+- 完成動画: [Release v0.678.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.678.0)（解説 1080×1920 / 40秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep678.html
+- 制作過程: [project-678/](project-678/)
+
+## 第679回　料理を３人分から７人分にする
+
+- 完成動画: [Release v0.679.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.679.0)（解説 1080×1920 / 40秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep679.html
+- 制作過程: [project-679/](project-679/)
