@@ -1,0 +1,63 @@
+{
+  "episode": 687,
+  "title": "小さな設定を拡大して矢印で示す",
+  "youtube_title": "小さな設定を拡大して矢印で示す｜ZoomIt・自動保存のスイッチに寄る｜リール動画作成研究 687",
+  "youtube_description": "小さな設定を拡大して矢印で示す\nZoomIt の「自動保存のスイッチに寄る」を、８つの場面で試します。\nPowerToys 公開コードの計算を図解 ／ 2027年1月3日\n\n0:00　自動保存はどこ？\n0:05　カーソルを合わせる\n0:10　ぐっと近づく\n0:15　ここに描きたい\n0:20　ペンの色は赤\n0:25　矢印は先から\n0:30　指したのはここ\n0:35　矢印を消すには\n\nZoomIt の既定キーを例に、架空の設定画面を拡大して赤い矢印を引く手順です。PowerToys の ZoomAnimation と DrawArrow の座標計算を抜き出して単体で実行しました。倍率は例として１倍から３倍を指定。キー操作は図解で、アプリの画面録画や実機の速度測定ではありません。参照 https://learn.microsoft.com/en-us/sysinternals/downloads/zoomit 及び https://github.com/microsoft/PowerToys/tree/main/src/modules/ZoomIt/ZoomIt （Microsoft、MITライセンス）\n映像は自作のCGと図解です。解説の声はIrodori-TTS 男性B、音楽・効果音は自作です。\n\n#ZoomIt #動画制作 #作り方",
+  "summary": "小さな設定を拡大して矢印で示す\n前回は時刻の文字を読み取りました。今回は１つのスイッチの見せ方に注目し、拡大と描画を別々の操作として実演しました。",
+  "specs": "解説 1080×1920 / 40秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション",
+  "changes": "前回は時刻の文字を読み取りました。今回は１つのスイッチの見せ方に注目し、拡大と描画を別々の操作として実演しました。",
+  "how": [
+    [
+      "自動保存はどこ？",
+      "小さなスイッチを探して　ZoomIt  /  操作の図解"
+    ],
+    [
+      "カーソルを合わせる",
+      "見せたい場所を先に選ぶ　設定画面はサンプル"
+    ],
+    [
+      "ぐっと近づく",
+      "拡大してホイールを上へ　Ctrl + 1  →  ホイール"
+    ],
+    [
+      "ここに描きたい",
+      "拡大中に左クリック　描画モードに切り替え"
+    ],
+    [
+      "ペンの色は赤",
+      "キーボードで色を選ぶ　R  /  赤"
+    ],
+    [
+      "矢印は先から",
+      "２つのキーを押してドラッグ　Ctrl + Shift + ドラッグ"
+    ],
+    [
+      "指したのはここ",
+      "ボタンの少し手前で止める　自動保存  /  拡大例 ３倍"
+    ],
+    [
+      "矢印を消すには",
+      "ひとつ前の描画を取り消す　Ctrl + Z"
+    ]
+  ],
+  "timings": [
+    [
+      "実演と画面の書き出し",
+      "40.806秒"
+    ],
+    [
+      "本編の合成と圧縮",
+      "6.981秒"
+    ],
+    [
+      "解説の合成と圧縮",
+      "7.365秒"
+    ]
+  ],
+  "issues": [
+    "ZoomIt の既定キーを例に、架空の設定画面を拡大して赤い矢印を引く手順です。PowerToys の ZoomAnimation と DrawArrow の座標計算を抜き出して単体で実行しました。倍率は例として１倍から３倍を指定。キー操作は図解で、アプリの画面録画や実機の速度測定ではありません。参照 https://learn.microsoft.com/en-us/sysinternals/downloads/zoomit 及び https://github.com/microsoft/PowerToys/tree/main/src/modules/ZoomIt/ZoomIt （Microsoft、MITライセンス）"
+  ],
+  "sources_note": "PowerToys 公開コードの計算を図解 ／ 2027年1月3日。映像は自作のCGと図解です。解説の声はIrodori-TTS 男性B、音楽・効果音は自作です。",
+  "ai_audio": true,
+  "paid_promotion": false
+}

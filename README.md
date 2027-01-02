@@ -4162,3 +4162,15 @@
 - 完成動画: [Release v0.685.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.685.0)（解説 1080×1920 / 40秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション）
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep685.html
 - 制作過程: [project-685/](project-685/)
+
+## 第686回　スクショの文字を打ち直さず拾う
+
+- 完成動画: [Release v0.686.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.686.0)（解説 1080×1920 / 40秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep686.html
+- 制作過程: [project-686/](project-686/)
+
+## 第687回　小さな設定を拡大して矢印で示す
+
+- 完成動画: [Release v0.687.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.687.0)（解説 1080×1920 / 40秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep687.html
+- 制作過程: [project-687/](project-687/)
