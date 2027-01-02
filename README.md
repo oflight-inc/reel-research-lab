@@ -4198,3 +4198,15 @@
 - 完成動画: [Release v0.691.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.691.0)（解説 1080×1920 / 40秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション）
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep691.html
 - 制作過程: [project-691/](project-691/)
+
+## 第692回　チェック５個で、ロケット発射！
+
+- 完成動画: [Release v0.692.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.692.0)（解説 1080×1920 / 40秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep692.html
+- 制作過程: [project-692/](project-692/)
+
+## 第693回　締切が近い行だけ、信号色に
+
+- 完成動画: [Release v0.693.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.693.0)（解説 1080×1920 / 40秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep693.html
+- 制作過程: [project-693/](project-693/)
