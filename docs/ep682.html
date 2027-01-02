@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 682｜写真100枚に連番を付ける前に完成形を見る</title>
+<meta name="description" content="写真100枚に連番を付ける前に完成形を見る
+自作のJPGを100枚複製して名前の候補を作り、変更前後を見比べます。連番と拡張子を確認し、100枚の内容が元と同じか照合しました。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第682回　写真100枚に連番を付ける前に完成形を見る</h1>
+  <p class="sub">写真100枚に連番を付ける前に完成形を見る
+自作のJPGを100枚複製して名前の候補を作り、変更前後を見比べます。連番と拡張子を確認し、100枚の内容が元と同じか照合しました。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover682.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.682.0/video-ep682.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">解説 1080×1920 / 40秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.682.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep681.html">第681回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>自作のJPGを100枚複製して名前の候補を作り、変更前後を見比べます。連番と拡張子を確認し、100枚の内容が元と同じか照合しました。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>写真100枚、改名？</td><td>確定前に、名前を見比べる　PowerRename</td></tr>
+    <tr><td>練習用にコピー</td><td>複製だけを選択する　100 JPG</td></tr>
+    <tr><td>拡張子は残す</td><td>名前の部分だけを対象に　正規表現   ^.+$</td></tr>
+    <tr><td>旅行名と番号を付ける</td><td>項目の列挙をオンにする　海旅_${start=1,padding=3}</td></tr>
+    <tr><td>最初の１枚は？</td><td>プレビューで先頭を見る　海旅_001.jpg</td></tr>
+    <tr><td>最後は100番？</td><td>桁が変わる所も見る　009 → 010  /  099 → 100</td></tr>
+    <tr><td>確認してから変更</td><td>重複なし。複製に適用　100 / 100</td></tr>
+    <tr><td>予定と同じ100枚</td><td>画像の中身も変化なし　100 JPG</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-682">リポジトリの project-682 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>実演と画面の書き出し</td><td>45.856秒</td></tr>
+    <tr><td>本編の合成と圧縮</td><td>7.491秒</td></tr>
+    <tr><td>解説の合成と圧縮</td><td>8.189秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep682-how-095.jpg" alt="第682回の検証フレーム"><figcaption>ep682-how-095</figcaption></figure>
+    <figure><img src="assets/ep682-how-605.jpg" alt="第682回の検証フレーム"><figcaption>ep682-how-605</figcaption></figure>
+    <figure><img src="assets/ep682-main-044.jpg" alt="第682回の検証フレーム"><figcaption>ep682-main-044</figcaption></figure>
+    <figure><img src="assets/ep682-main-193.jpg" alt="第682回の検証フレーム"><figcaption>ep682-main-193</figcaption></figure>
+    <figure><img src="assets/ep682-main-351.jpg" alt="第682回の検証フレーム"><figcaption>ep682-main-351</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>自作の風景画像100枚の複製を使用しました。PowerRenameの連番処理を公式ソースから切り出し、変更予定を出力。名前の変更と照合はPythonで行いました。画面は結果に基づく図解です。操作例は「ファイル名のみ」「正規表現」「項目の列挙」を有効にし、検索に ^.+$、置換に 海旅_${start=1,padding=3} を指定します。参照 https://learn.microsoft.com/ja-jp/windows/powertoys/powerrename ／ 連番処理 https://github.com/microsoft/PowerToys/tree/main/src/modules/powerrename/lib （Microsoft、MITライセンス）</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    PowerToys・連番部分を単体実行 ／ 2027年1月2日。映像は自作のCGと図解です。解説の声はIrodori-TTS 男性B、音楽・効果音は自作です。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>

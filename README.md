@@ -4138,3 +4138,15 @@
 - 完成動画: [Release v0.681.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.681.0)（解説 1080×1920 / 40秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション）
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep681.html
 - 制作過程: [project-681/](project-681/)
+
+## 第682回　写真100枚に連番を付ける前に完成形を見る
+
+- 完成動画: [Release v0.682.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.682.0)（解説 1080×1920 / 40秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep682.html
+- 制作過程: [project-682/](project-682/)
+
+## 第683回　フォルダーのどこが重い？
+
+- 完成動画: [Release v0.683.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.683.0)（解説 1080×1920 / 40秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep683.html
+- 制作過程: [project-683/](project-683/)

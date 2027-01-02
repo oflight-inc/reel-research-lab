@@ -1,0 +1,215 @@
+{
+  "video": {
+    "sha256": "9c4e014a617472d0990f69c41aa1ee5e408c683ee46f8f77e9c6b6f42b59be6b",
+    "width": 1080,
+    "height": 1920,
+    "codec": "h264",
+    "fps": 30.0,
+    "frames": 480,
+    "video_seconds": 16.0,
+    "container_seconds": 16.0,
+    "audio": "aac",
+    "sample_rate": 48000,
+    "channels": 2,
+    "integrated_lufs": -16.0,
+    "true_peak_dbtp": -2.1,
+    "decode_seconds": 0.56,
+    "bytes": 1760890,
+    "ai_audio": false,
+    "paid_promotion": false
+  },
+  "making": {
+    "sha256": "78caa75e0539f00f72c24dd5e95e4bd525bb182a0154a02294d44f8730004f69",
+    "width": 1080,
+    "height": 1920,
+    "codec": "h264",
+    "fps": 30.0,
+    "frames": 1200,
+    "video_seconds": 40.0,
+    "container_seconds": 40.0,
+    "audio": "aac",
+    "sample_rate": 48000,
+    "channels": 2,
+    "integrated_lufs": -16.0,
+    "true_peak_dbtp": -3.7,
+    "decode_seconds": 1.154,
+    "bytes": 4409535,
+    "ai_audio": true,
+    "paid_promotion": false
+  },
+  "voice_seconds": [
+    3.88,
+    3.6,
+    4.56,
+    3.88,
+    3.08,
+    4.4,
+    4.0,
+    4.56
+  ],
+  "loop_mean_abs_diff": 0.79,
+  "experiment": {
+    "files": [
+      {
+        "name": "A.mp4",
+        "size": 289685,
+        "seconds": 8,
+        "type": "mp4"
+      },
+      {
+        "name": "B.mp4",
+        "size": 1994639,
+        "seconds": 4,
+        "type": "mp4"
+      },
+      {
+        "name": "C.mp4",
+        "size": 195653,
+        "seconds": 12,
+        "type": "mp4"
+      },
+      {
+        "name": "tone0.wav",
+        "size": 48078,
+        "seconds": 1,
+        "type": "wav"
+      },
+      {
+        "name": "tone1.wav",
+        "size": 60078,
+        "seconds": 1.25,
+        "type": "wav"
+      },
+      {
+        "name": "tone2.wav",
+        "size": 72078,
+        "seconds": 1.5,
+        "type": "wav"
+      },
+      {
+        "name": "tone3.wav",
+        "size": 84078,
+        "seconds": 1.75,
+        "type": "wav"
+      },
+      {
+        "name": "tone4.wav",
+        "size": 96078,
+        "seconds": 2,
+        "type": "wav"
+      }
+    ],
+    "total": 2840367,
+    "largest": "B.mp4",
+    "share": 70,
+    "rectangles": [
+      {
+        "name": "B.mp4",
+        "size": 1994639,
+        "seconds": 4,
+        "type": "mp4",
+        "x": 0,
+        "y": 0,
+        "w": 0.7022469279498037,
+        "h": 1
+      },
+      {
+        "name": "A.mp4",
+        "size": 289685,
+        "seconds": 8,
+        "type": "mp4",
+        "x": 0.7022469279498037,
+        "y": 0,
+        "w": 0.2977530720501963,
+        "h": 0.3425273846910591
+      },
+      {
+        "name": "C.mp4",
+        "size": 195653,
+        "seconds": 12,
+        "type": "mp4",
+        "x": 0.7022469279498037,
+        "y": 0.3425273846910591,
+        "w": 0.2977530720501963,
+        "h": 0.23134270119944
+      },
+      {
+        "name": "tone4.wav",
+        "size": 96078,
+        "seconds": 2,
+        "type": "wav",
+        "x": 0.7022469279498037,
+        "y": 0.573870085890499,
+        "w": 0.07937933809605917,
+        "h": 0.42612991410950096
+      },
+      {
+        "name": "tone3.wav",
+        "size": 84078,
+        "seconds": 1.75,
+        "type": "wav",
+        "x": 0.7816262660458628,
+        "y": 0.573870085890499,
+        "w": 0.06946497625304922,
+        "h": 0.42612991410950096
+      },
+      {
+        "name": "tone2.wav",
+        "size": 72078,
+        "seconds": 1.5,
+        "type": "wav",
+        "x": 0.8510912422989121,
+        "y": 0.573870085890499,
+        "w": 0.05955061441003926,
+        "h": 0.42612991410950096
+      },
+      {
+        "name": "tone1.wav",
+        "size": 60078,
+        "seconds": 1.25,
+        "type": "wav",
+        "x": 0.9106418567089514,
+        "y": 0.573870085890499,
+        "w": 0.04963625256702931,
+        "h": 0.42612991410950096
+      },
+      {
+        "name": "tone0.wav",
+        "size": 48078,
+        "seconds": 1,
+        "type": "wav",
+        "x": 0.9602781092759807,
+        "y": 0.573870085890499,
+        "w": 0.03972189072401936,
+        "h": 0.42612991410950096
+      }
+    ],
+    "ok": true
+  },
+  "source": {
+    "ink.js": "25b98fb2c5dc7c6d195fb0c8aa208ddcfa9f26bbc552a8f3ef2074699830c235",
+    "measure.py": "a2d9fe2aa5f3012b3068a5467a2a9cee84acd8e54b0aa055802470ee702524f6",
+    "reel.py": "5e6586a6565b64295aa133fafdf7f9942d6e40ad6ae19698207ab6c6a7d838ca",
+    "score.py": "b4920ecfff89c6840ea1e90e86fe42972534899a03f56da0274efe30e77e8270",
+    "shoot.cjs": "0513aadd074b0bc709e43b0c3bb9143373ff297d9ed30a4661480de82c515852",
+    "synth.py": "6e7e5560fdb9d3d74507e3812227707e311cf1d00a930ffd4b610fcac4edc000",
+    "talk.py": "7b6a30458fbfe08669644dbd06827249848d067bddbdfb9ba23133c45ec3fea5",
+    "typography.py": "ec93dfffe81fb745e6e96b355421f0231f11bf19175029a6882d5c4ba0e5a969",
+    "B012/change.txt": "4a5d555152eddf80916598024b010d5b22eed96398f0ec67340edd506d4991ca",
+    "B012/data.json": "8faa3aa39a7d6d8162cfce655b10b9617b6218ddf6426fa4b3b2baef1042ba67",
+    "B012/experiment.py": "46010f304872bab9e2877156f44781120a9490ee0a8f57c13c749d404c3c220a",
+    "B012/plan.txt": "a503fc6df52cd40455f337fd19e1faa2bcce83f76925b599b4a9b0b825c2b695",
+    "B012/scene.js": "afcd4b22e4ae7daf0220cf21b7b1b313a7131a320ff20e1ed8a3f3524d813810",
+    "B012/seconds": "78e4c9a608e00e9b15a10ab1191c38c67f68f27761d7c0290cf2a57551887ad2",
+    "B012/steps.txt": "04bb1743255f69bac62377a7add9cf1f2f3ec0320c2abe7881f5c7ce5178d1c7",
+    "B012/test.json": "7b95de616a8f73566befd6e0ab47373c05551d9c8966507ecfe3e23bcc14dcf8",
+    "B012/voice/0.wav": "b761923ac49e1cb04a52814e6f537d942ddcb383049d51f5a3bbfc1eba0b1ec9",
+    "B012/voice/1.wav": "75cb93e096a03a681c29bda417421e54349f28cbd1cf71581534abddb3a59fec",
+    "B012/voice/2.wav": "f2443f7fc2341f472a37d15c05fb0238fa5bca4f0bd296cde293919336a9ab5d",
+    "B012/voice/3.wav": "503411cc35ed769996d4c860d0e2092ed9ae3e36b087a88e0e336b2e5dc9fcb1",
+    "B012/voice/4.wav": "37d6a99f6fa9bab569092f478b99fae29d5eece6935dbe870101c0aa5788874a",
+    "B012/voice/5.wav": "fc7482ff4d64c07be8e729f830a855ad67429256f2eb83bff6983a0b2d23323d",
+    "B012/voice/6.wav": "84f240ce7d1b9ac0ce9922fcb75165787786f257e5b86ede96f08c35020f4a07",
+    "B012/voice/7.wav": "c0656e3a1d785b3f36c03ceb9dbc7f6f51dab794a6756eb665450688b8a82a34"
+  }
+}

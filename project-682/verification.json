@@ -1,0 +1,487 @@
+{
+  "video": {
+    "sha256": "85d870af95fa178e6e1983de4abc1e0655af68a84127549067a2925d775a507d",
+    "width": 1080,
+    "height": 1920,
+    "codec": "h264",
+    "fps": 30.0,
+    "frames": 480,
+    "video_seconds": 16.0,
+    "container_seconds": 16.0,
+    "audio": "aac",
+    "sample_rate": 48000,
+    "channels": 2,
+    "integrated_lufs": -16.3,
+    "true_peak_dbtp": -2.1,
+    "decode_seconds": 0.667,
+    "bytes": 3100177,
+    "ai_audio": false,
+    "paid_promotion": false
+  },
+  "making": {
+    "sha256": "709b77bf7d0b9ae1e8f7dac11d45fdeb50859ac51a8dbeddba2d5b773f1c7f87",
+    "width": 1080,
+    "height": 1920,
+    "codec": "h264",
+    "fps": 30.0,
+    "frames": 1200,
+    "video_seconds": 40.0,
+    "container_seconds": 40.0,
+    "audio": "aac",
+    "sample_rate": 48000,
+    "channels": 2,
+    "integrated_lufs": -16.0,
+    "true_peak_dbtp": -4.2,
+    "decode_seconds": 1.234,
+    "bytes": 7387283,
+    "ai_audio": true,
+    "paid_promotion": false
+  },
+  "voice_seconds": [
+    4.16,
+    4.16,
+    3.6,
+    4.0,
+    3.48,
+    4.28,
+    3.88,
+    3.6
+  ],
+  "loop_mean_abs_diff": 1.242,
+  "experiment": {
+    "files": [
+      [
+        "IMG_4021.jpg",
+        "海旅_001.jpg"
+      ],
+      [
+        "IMG_4022.jpg",
+        "海旅_002.jpg"
+      ],
+      [
+        "IMG_4023.jpg",
+        "海旅_003.jpg"
+      ],
+      [
+        "IMG_4024.jpg",
+        "海旅_004.jpg"
+      ],
+      [
+        "IMG_4025.jpg",
+        "海旅_005.jpg"
+      ],
+      [
+        "IMG_4026.jpg",
+        "海旅_006.jpg"
+      ],
+      [
+        "IMG_4027.jpg",
+        "海旅_007.jpg"
+      ],
+      [
+        "IMG_4028.jpg",
+        "海旅_008.jpg"
+      ],
+      [
+        "IMG_4029.jpg",
+        "海旅_009.jpg"
+      ],
+      [
+        "IMG_4030.jpg",
+        "海旅_010.jpg"
+      ],
+      [
+        "IMG_4031.jpg",
+        "海旅_011.jpg"
+      ],
+      [
+        "IMG_4032.jpg",
+        "海旅_012.jpg"
+      ],
+      [
+        "IMG_4033.jpg",
+        "海旅_013.jpg"
+      ],
+      [
+        "IMG_4034.jpg",
+        "海旅_014.jpg"
+      ],
+      [
+        "IMG_4035.jpg",
+        "海旅_015.jpg"
+      ],
+      [
+        "IMG_4036.jpg",
+        "海旅_016.jpg"
+      ],
+      [
+        "IMG_4037.jpg",
+        "海旅_017.jpg"
+      ],
+      [
+        "IMG_4038.jpg",
+        "海旅_018.jpg"
+      ],
+      [
+        "IMG_4039.jpg",
+        "海旅_019.jpg"
+      ],
+      [
+        "IMG_4040.jpg",
+        "海旅_020.jpg"
+      ],
+      [
+        "IMG_4041.jpg",
+        "海旅_021.jpg"
+      ],
+      [
+        "IMG_4042.jpg",
+        "海旅_022.jpg"
+      ],
+      [
+        "IMG_4043.jpg",
+        "海旅_023.jpg"
+      ],
+      [
+        "IMG_4044.jpg",
+        "海旅_024.jpg"
+      ],
+      [
+        "IMG_4045.jpg",
+        "海旅_025.jpg"
+      ],
+      [
+        "IMG_4046.jpg",
+        "海旅_026.jpg"
+      ],
+      [
+        "IMG_4047.jpg",
+        "海旅_027.jpg"
+      ],
+      [
+        "IMG_4048.jpg",
+        "海旅_028.jpg"
+      ],
+      [
+        "IMG_4049.jpg",
+        "海旅_029.jpg"
+      ],
+      [
+        "IMG_4050.jpg",
+        "海旅_030.jpg"
+      ],
+      [
+        "IMG_4051.jpg",
+        "海旅_031.jpg"
+      ],
+      [
+        "IMG_4052.jpg",
+        "海旅_032.jpg"
+      ],
+      [
+        "IMG_4053.jpg",
+        "海旅_033.jpg"
+      ],
+      [
+        "IMG_4054.jpg",
+        "海旅_034.jpg"
+      ],
+      [
+        "IMG_4055.jpg",
+        "海旅_035.jpg"
+      ],
+      [
+        "IMG_4056.jpg",
+        "海旅_036.jpg"
+      ],
+      [
+        "IMG_4057.jpg",
+        "海旅_037.jpg"
+      ],
+      [
+        "IMG_4058.jpg",
+        "海旅_038.jpg"
+      ],
+      [
+        "IMG_4059.jpg",
+        "海旅_039.jpg"
+      ],
+      [
+        "IMG_4060.jpg",
+        "海旅_040.jpg"
+      ],
+      [
+        "IMG_4061.jpg",
+        "海旅_041.jpg"
+      ],
+      [
+        "IMG_4062.jpg",
+        "海旅_042.jpg"
+      ],
+      [
+        "IMG_4063.jpg",
+        "海旅_043.jpg"
+      ],
+      [
+        "IMG_4064.jpg",
+        "海旅_044.jpg"
+      ],
+      [
+        "IMG_4065.jpg",
+        "海旅_045.jpg"
+      ],
+      [
+        "IMG_4066.jpg",
+        "海旅_046.jpg"
+      ],
+      [
+        "IMG_4067.jpg",
+        "海旅_047.jpg"
+      ],
+      [
+        "IMG_4068.jpg",
+        "海旅_048.jpg"
+      ],
+      [
+        "IMG_4069.jpg",
+        "海旅_049.jpg"
+      ],
+      [
+        "IMG_4070.jpg",
+        "海旅_050.jpg"
+      ],
+      [
+        "IMG_4071.jpg",
+        "海旅_051.jpg"
+      ],
+      [
+        "IMG_4072.jpg",
+        "海旅_052.jpg"
+      ],
+      [
+        "IMG_4073.jpg",
+        "海旅_053.jpg"
+      ],
+      [
+        "IMG_4074.jpg",
+        "海旅_054.jpg"
+      ],
+      [
+        "IMG_4075.jpg",
+        "海旅_055.jpg"
+      ],
+      [
+        "IMG_4076.jpg",
+        "海旅_056.jpg"
+      ],
+      [
+        "IMG_4077.jpg",
+        "海旅_057.jpg"
+      ],
+      [
+        "IMG_4078.jpg",
+        "海旅_058.jpg"
+      ],
+      [
+        "IMG_4079.jpg",
+        "海旅_059.jpg"
+      ],
+      [
+        "IMG_4080.jpg",
+        "海旅_060.jpg"
+      ],
+      [
+        "IMG_4081.jpg",
+        "海旅_061.jpg"
+      ],
+      [
+        "IMG_4082.jpg",
+        "海旅_062.jpg"
+      ],
+      [
+        "IMG_4083.jpg",
+        "海旅_063.jpg"
+      ],
+      [
+        "IMG_4084.jpg",
+        "海旅_064.jpg"
+      ],
+      [
+        "IMG_4085.jpg",
+        "海旅_065.jpg"
+      ],
+      [
+        "IMG_4086.jpg",
+        "海旅_066.jpg"
+      ],
+      [
+        "IMG_4087.jpg",
+        "海旅_067.jpg"
+      ],
+      [
+        "IMG_4088.jpg",
+        "海旅_068.jpg"
+      ],
+      [
+        "IMG_4089.jpg",
+        "海旅_069.jpg"
+      ],
+      [
+        "IMG_4090.jpg",
+        "海旅_070.jpg"
+      ],
+      [
+        "IMG_4091.jpg",
+        "海旅_071.jpg"
+      ],
+      [
+        "IMG_4092.jpg",
+        "海旅_072.jpg"
+      ],
+      [
+        "IMG_4093.jpg",
+        "海旅_073.jpg"
+      ],
+      [
+        "IMG_4094.jpg",
+        "海旅_074.jpg"
+      ],
+      [
+        "IMG_4095.jpg",
+        "海旅_075.jpg"
+      ],
+      [
+        "IMG_4096.jpg",
+        "海旅_076.jpg"
+      ],
+      [
+        "IMG_4097.jpg",
+        "海旅_077.jpg"
+      ],
+      [
+        "IMG_4098.jpg",
+        "海旅_078.jpg"
+      ],
+      [
+        "IMG_4099.jpg",
+        "海旅_079.jpg"
+      ],
+      [
+        "IMG_4100.jpg",
+        "海旅_080.jpg"
+      ],
+      [
+        "IMG_4101.jpg",
+        "海旅_081.jpg"
+      ],
+      [
+        "IMG_4102.jpg",
+        "海旅_082.jpg"
+      ],
+      [
+        "IMG_4103.jpg",
+        "海旅_083.jpg"
+      ],
+      [
+        "IMG_4104.jpg",
+        "海旅_084.jpg"
+      ],
+      [
+        "IMG_4105.jpg",
+        "海旅_085.jpg"
+      ],
+      [
+        "IMG_4106.jpg",
+        "海旅_086.jpg"
+      ],
+      [
+        "IMG_4107.jpg",
+        "海旅_087.jpg"
+      ],
+      [
+        "IMG_4108.jpg",
+        "海旅_088.jpg"
+      ],
+      [
+        "IMG_4109.jpg",
+        "海旅_089.jpg"
+      ],
+      [
+        "IMG_4110.jpg",
+        "海旅_090.jpg"
+      ],
+      [
+        "IMG_4111.jpg",
+        "海旅_091.jpg"
+      ],
+      [
+        "IMG_4112.jpg",
+        "海旅_092.jpg"
+      ],
+      [
+        "IMG_4113.jpg",
+        "海旅_093.jpg"
+      ],
+      [
+        "IMG_4114.jpg",
+        "海旅_094.jpg"
+      ],
+      [
+        "IMG_4115.jpg",
+        "海旅_095.jpg"
+      ],
+      [
+        "IMG_4116.jpg",
+        "海旅_096.jpg"
+      ],
+      [
+        "IMG_4117.jpg",
+        "海旅_097.jpg"
+      ],
+      [
+        "IMG_4118.jpg",
+        "海旅_098.jpg"
+      ],
+      [
+        "IMG_4119.jpg",
+        "海旅_099.jpg"
+      ],
+      [
+        "IMG_4120.jpg",
+        "海旅_100.jpg"
+      ]
+    ],
+    "identical": 100,
+    "method": "PowerRename Enumerator, Python Path.rename",
+    "ok": true
+  },
+  "source": {
+    "ink.js": "25b98fb2c5dc7c6d195fb0c8aa208ddcfa9f26bbc552a8f3ef2074699830c235",
+    "measure.py": "a2d9fe2aa5f3012b3068a5467a2a9cee84acd8e54b0aa055802470ee702524f6",
+    "reel.py": "5e6586a6565b64295aa133fafdf7f9942d6e40ad6ae19698207ab6c6a7d838ca",
+    "score.py": "bfa45984c2e59f5db36e8ea57ee5a675d666b27eadf9554f1db524354811bf78",
+    "shoot.cjs": "0513aadd074b0bc709e43b0c3bb9143373ff297d9ed30a4661480de82c515852",
+    "synth.py": "6e7e5560fdb9d3d74507e3812227707e311cf1d00a930ffd4b610fcac4edc000",
+    "talk.py": "7b6a30458fbfe08669644dbd06827249848d067bddbdfb9ba23133c45ec3fea5",
+    "typography.py": "ec93dfffe81fb745e6e96b355421f0231f11bf19175029a6882d5c4ba0e5a969",
+    "B011/change.txt": "66bb7312d23737b819903520f1560f10cbdff42166a0b0c4bdd0b8a857534a9b",
+    "B011/data.json": "081b1278d29e0d53119c4aae2a535fbca05a804cf2c1825866347e1eae65fb9c",
+    "B011/experiment.py": "638d78dd2e1ed4555710fc85f4d9f53acd6236c6ef3a238b2f0ee947d9d8df4b",
+    "B011/media.jpg": "95a0256ef485c9c1505aaad3a5c47cb59f1b0dceecd83a15eb9fc8de54d02a44",
+    "B011/plan.txt": "957d9e1509c730a22caa9939b9d7153b17409c6f6460e22f0dc1d6c19c35738e",
+    "B011/PowerToys-LICENSE.txt": "7b62cb7a84314ffbbcbb751639f478eaae1db95957db1623dbfa1e89c31a5c4c",
+    "B011/preview.cpp": "98eb4d02d151c4131b282a393ce16663704d3db98bbe5137739efb1db80bee9d",
+    "B011/scene.js": "2418ff817ea654973c788ba95b8e42a78751b4833e106f6486210d1586b83f1b",
+    "B011/seconds": "39f4e40252b1183e03b315bc921c0fb657cd0cb8bcb98d2a484838aeb193c711",
+    "B011/steps.txt": "a9d43ae62f6f720f3ec74c86b90685a5c8d5fdffb3ce55bca34d079df063195f",
+    "B011/test.json": "24ea27f05f37de3b139597d27485606abbcc0a5b071576d349540147f30b6ba5",
+    "B011/voice/0.wav": "144dcf0183c549cb33ee9d04c845e0c67da3f088b5a364b0e49fdf8c9063e6d8",
+    "B011/voice/1.wav": "570db895baed729e8faf745f6d70a0b8b7a89e9e758497480e0f71a3f65e71c2",
+    "B011/voice/2.wav": "39723b87a899662774a42b87d88c021bc995aacd83c4ba9bc9de980eed032a3f",
+    "B011/voice/3.wav": "61f7086d6dee21d7c6bcf4c299c7c854fc4387dde6f57f8e71f3e8bcfa9a0d3f",
+    "B011/voice/4.wav": "2216fe97db8efb50ca607e6d97361af366167c840356adc7324e9dc9714511c4",
+    "B011/voice/5.wav": "26bfba1c46ea07016ace276b4915c1e92b57e0d7bfcd916f7b5f90c2c4b9eebf",
+    "B011/voice/6.wav": "00a69801db439011e08c5027f0341bcb60893a16ea9db42fa7fee55bdef5ec11",
+    "B011/voice/7.wav": "4abd0b9a779d9b7dc3de4f9e55f495324ae08e1fe7746c46cefd5cd9dc4e1b2d"
+  }
+}
