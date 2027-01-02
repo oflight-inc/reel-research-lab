@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 673｜150円入れたのに、買えない？</title>
+<meta name="description" content="150円入れたのに、買えない？
+119円、120円、150円の判定を光る道で追い、おつり用の10円玉を２枚から３枚にした結果を比べます。1,505通りの組み合わせで分岐を検査しました。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第673回　150円入れたのに、買えない？</h1>
+  <p class="sub">150円入れたのに、買えない？
+119円、120円、150円の判定を光る道で追い、おつり用の10円玉を２枚から３枚にした結果を比べます。1,505通りの組み合わせで分岐を検査しました。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover673.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.673.0/video-ep673.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">解説 1080×1920 / 40秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.673.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep672.html">第672回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>119円、120円、150円の判定を光る道で追い、おつり用の10円玉を２枚から３枚にした結果を比べます。1,505通りの組み合わせで分岐を検査しました。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>150円で買えない？</td><td>ジュースは120円　price = 120</td></tr>
+    <tr><td>まずは金額を比べる</td><td>119円だと１円不足　if paid &lt; price:</td></tr>
+    <tr><td>ぴったりなら？</td><td>120円なら、そのまま買える　elif paid == price:</td></tr>
+    <tr><td>150円なら？</td><td>必要なおつりは30円　change = paid - price</td></tr>
+    <tr><td>中を見てみよう</td><td>10円玉は２枚だけ　coins = 2</td></tr>
+    <tr><td>おつりが足りない</td><td>あと10円分、返せない　change &gt; coins * 10</td></tr>
+    <tr><td>もう１枚あったら？</td><td>10円玉を３枚に変更　coins = 3</td></tr>
+    <tr><td>今度は買えた！</td><td>同じ150円でも結果が変化　150 - 120 = 30</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-673">リポジトリの project-673 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>実演と画面の書き出し</td><td>42.098秒</td></tr>
+    <tr><td>本編の合成と圧縮</td><td>9.813秒</td></tr>
+    <tr><td>解説の合成と圧縮</td><td>10.838秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep673-how-095.jpg" alt="第673回の検証フレーム"><figcaption>ep673-how-095</figcaption></figure>
+    <figure><img src="assets/ep673-how-605.jpg" alt="第673回の検証フレーム"><figcaption>ep673-how-605</figcaption></figure>
+    <figure><img src="assets/ep673-main-044.jpg" alt="第673回の検証フレーム"><figcaption>ep673-main-044</figcaption></figure>
+    <figure><img src="assets/ep673-main-193.jpg" alt="第673回の検証フレーム"><figcaption>ep673-main-193</figcaption></figure>
+    <figure><img src="assets/ep673-main-351.jpg" alt="第673回の検証フレーム"><figcaption>ep673-main-351</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>120円の飲み物を題材にした自作シミュレーションです。おつり用の硬貨は10円玉だけ。119円は条件の境目を試す仮の入力値です。４例に加え、投入額と硬貨の数を変えて判定を照合しました。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    Python 3.13 ／ 架空の自動販売機 ／ 2027年1月2日実行。映像は自作のCGと図解です。解説の声はIrodori-TTS 男性B、音楽・効果音は自作です。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>

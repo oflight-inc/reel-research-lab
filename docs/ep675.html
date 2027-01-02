@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 675｜一度作った雪だるまを親子にする</title>
+<meta name="description" content="一度作った雪だるまを親子にする
+九九の繰り返しから、描き方を関数にまとめる工夫へ。３つの半径を渡し、体と顔の大きさ、飾りの位置を比べました。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第675回　一度作った雪だるまを親子にする</h1>
+  <p class="sub">一度作った雪だるまを親子にする
+九九の繰り返しから、描き方を関数にまとめる工夫へ。３つの半径を渡し、体と顔の大きさ、飾りの位置を比べました。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover675.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.675.0/video-ep675.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">解説 1080×1920 / 40秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.675.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep674.html">第674回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>九九の繰り返しから、描き方を関数にまとめる工夫へ。３つの半径を渡し、体と顔の大きさ、飾りの位置を比べました。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>雪だるまを親子に</td><td>小さい子も、一から描く？　snow(140)</td></tr>
+    <tr><td>体は大きな丸</td><td>半径をひとつ決める　pen.circle(r)</td></tr>
+    <tr><td>顔は小さな丸</td><td>体の半径の８割に　pen.circle(0.8 * r)</td></tr>
+    <tr><td>ひとつにまとめる</td><td>帽子やマフラーも一緒に　def snow(r):</td></tr>
+    <tr><td>半径は140</td><td>かっこの中に数字を入れる　snow(140)</td></tr>
+    <tr><td>次は100</td><td>数字だけを変えて呼ぶ　snow(100)</td></tr>
+    <tr><td>半分にするには？</td><td>140 の半分は 70　snow(70)</td></tr>
+    <tr><td>親子がそろった</td><td>関数は１つ、呼び出しは３回　140  /  100  /  70</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-675">リポジトリの project-675 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>実演と画面の書き出し</td><td>40.343秒</td></tr>
+    <tr><td>本編の合成と圧縮</td><td>9.639秒</td></tr>
+    <tr><td>解説の合成と圧縮</td><td>11.332秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep675-how-095.jpg" alt="第675回の検証フレーム"><figcaption>ep675-how-095</figcaption></figure>
+    <figure><img src="assets/ep675-how-605.jpg" alt="第675回の検証フレーム"><figcaption>ep675-how-605</figcaption></figure>
+    <figure><img src="assets/ep675-main-044.jpg" alt="第675回の検証フレーム"><figcaption>ep675-main-044</figcaption></figure>
+    <figure><img src="assets/ep675-main-193.jpg" alt="第675回の検証フレーム"><figcaption>ep675-main-193</figcaption></figure>
+    <figure><img src="assets/ep675-main-351.jpg" alt="第675回の検証フレーム"><figcaption>ep675-main-351</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>Python標準のturtleで円や線の座標を計算し、Canvasで軌跡を描きました。１つの関数に３つの大きさを順番に渡し、輪郭も飾りも同じ比率で縮むことを確認しています。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    Python 3.13 ／ 2027年1月2日実行。映像は自作のCGと図解です。解説の声はIrodori-TTS 男性B、音楽・効果音は自作です。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>

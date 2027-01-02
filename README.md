@@ -4084,3 +4084,21 @@
 - 完成動画: [Release v0.672.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.672.0)（解説 1080×1920 / 40秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション）
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep672.html
 - 制作過程: [project-672/](project-672/)
+
+## 第673回　150円入れたのに、買えない？
+
+- 完成動画: [Release v0.673.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.673.0)（解説 1080×1920 / 40秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep673.html
+- 制作過程: [project-673/](project-673/)
+
+## 第674回　九九を81回書かずに作れる？
+
+- 完成動画: [Release v0.674.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.674.0)（解説 1080×1920 / 40秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep674.html
+- 制作過程: [project-674/](project-674/)
+
+## 第675回　一度作った雪だるまを親子にする
+
+- 完成動画: [Release v0.675.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.675.0)（解説 1080×1920 / 40秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep675.html
+- 制作過程: [project-675/](project-675/)
