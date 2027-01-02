@@ -3934,3 +3934,15 @@
 - 完成動画: [Release v0.647.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.647.0)（解説 1080×1920 / 40秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション）
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep647.html
 - 制作過程: [project-647/](project-647/)
+
+## 第648回　球が止まっても、布はまだ踊る。
+
+- 完成動画: [Release v0.648.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.648.0)（解説 1080×1920 / 45秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep648.html
+- 制作過程: [project-648/](project-648/)
+
+## 第649回　AI物理演算とBlender標準クロスの対決
+
+- 完成動画: [Release v0.649.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.649.0)（解説 1080×1920 / 45秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep649.html
+- 制作過程: [project-649/](project-649/)

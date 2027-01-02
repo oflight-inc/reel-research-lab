@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 648｜球が止まっても、布はまだ踊る。</title>
+<meta name="description" content="金色の球が止まったあと、赤と白の布はどう動く？
+同じ時刻に２つの角に印をつけ、半秒後の位置を追います。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第648回　球が止まっても、布はまだ踊る。</h1>
+  <p class="sub">金色の球が止まったあと、赤と白の布はどう動く？
+同じ時刻に２つの角に印をつけ、半秒後の位置を追います。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover648.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.648.0/video-ep648.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">解説 1080×1920 / 45秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.648.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep647.html">第647回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>白い布だけの試行に、小さな赤い布を追加。正面では奥行きの差が見えにくいので、斜め横から角の軌跡を追いました。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>球は止まった。</td><td>ボールが止まっても、二枚の布はどう動くでしょう。</td></tr>
+    <tr><td>まずは、白い布</td><td>まずはブレンダーで、白い布をボールの上に落とします。</td></tr>
+    <tr><td>動くのは、球</td><td>ボールを回しながら、右へ四十二センチ動かして止めます。</td></tr>
+    <tr><td>赤を、一枚重ねる</td><td>上に重ねる赤い布は、少し小さくして、絹の設定を選びました。</td></tr>
+    <tr><td>布を網目に分ける</td><td>一枚につき、縦と横に二十五個ずつ、点を並べます。</td></tr>
+    <tr><td>布同士も触れ合う</td><td>二枚の布がすり抜けないように、布どうしの接触も計算します。</td></tr>
+    <tr><td>動きを保存する</td><td>ネドで計算した点の位置を保存して、別の角度からも撮ります。</td></tr>
+    <tr><td>停止の瞬間から</td><td>たまが止まった瞬間に、手前の角に、それぞれ印をつけます。</td></tr>
+    <tr><td>0.5秒後のずれ</td><td>半秒後のずれは、赤がおよそ十二センチ、白は五十一センチでした。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-648">リポジトリの project-648 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>NeDO 2枚 106コマ</td><td>28.091秒</td></tr>
+    <tr><td>NeDO 1枚 106コマ</td><td>14.354秒</td></tr>
+    <tr><td>本編の合成と圧縮</td><td>8.559秒</td></tr>
+    <tr><td>解説の合成と圧縮</td><td>14.892秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep648-how-0674.jpg" alt="第648回の検証フレーム"><figcaption>ep648-how-0674</figcaption></figure>
+    <figure><img src="assets/ep648-how-1101.jpg" alt="第648回の検証フレーム"><figcaption>ep648-how-1101</figcaption></figure>
+    <figure><img src="assets/ep648-main-0026.jpg" alt="第648回の検証フレーム"><figcaption>ep648-main-0026</figcaption></figure>
+    <figure><img src="assets/ep648-main-0222.jpg" alt="第648回の検証フレーム"><figcaption>ep648-main-0222</figcaption></figure>
+    <figure><img src="assets/ep648-main-0501.jpg" alt="第648回の検証フレーム"><figcaption>ep648-main-0501</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>交差検査は計算時の106コマと描画用メッシュの整数・半コマ時点で実施。時刻間の連続的な非交差は保証していません。</li>
+    <li>球が止まって0.5秒後、手前の角は赤が11.8cm、白が51.3cmずれていました。布は１辺が白1.73m、赤1.42m。寸法も素材設定も違うため、色や素材だけの効果を示す比較ではありません。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    NeDOの研究紹介 https://zhoujingyu.com/nedo/
+Blender用拡張 NeDO Neural Physics 1.7.0 https://github.com/Ni-zav/nedo-blender/releases/tag/v1.7.0
+布と球は自作の3DCGです。解説音声はIrodori-TTS 男性B。音楽と効果音はこの映像用に合成しました。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>

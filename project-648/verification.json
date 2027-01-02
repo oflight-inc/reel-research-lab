@@ -1,0 +1,174 @@
+{
+  "video": {
+    "sha256": "18abf68f2ffa52bc39ff38792d7c1425c2f50ac3a022e5ab8f539a993bced01b",
+    "width": 1080,
+    "height": 1920,
+    "codec": "h264",
+    "fps": 30.0,
+    "frames": 540,
+    "video_seconds": 18.0,
+    "container_seconds": 18.0,
+    "audio": "aac",
+    "sample_rate": 48000,
+    "channels": 2,
+    "integrated_lufs": -16.7,
+    "true_peak_dbtp": -6.2,
+    "decode_seconds": 0.866,
+    "bytes": 12007026,
+    "ai_audio": false,
+    "paid_promotion": false
+  },
+  "making": {
+    "sha256": "87dc76c829bdcdbe1e276101a6da719721a363384aa86f2bf1a22972b3a743d7",
+    "width": 1080,
+    "height": 1920,
+    "codec": "h264",
+    "fps": 30.0,
+    "frames": 1350,
+    "video_seconds": 45.0,
+    "container_seconds": 45.0,
+    "audio": "aac",
+    "sample_rate": 48000,
+    "channels": 2,
+    "integrated_lufs": -16.1,
+    "true_peak_dbtp": -5.1,
+    "decode_seconds": 1.799,
+    "bytes": 25972435,
+    "ai_audio": true,
+    "paid_promotion": false
+  },
+  "simulations": {
+    "duo": {
+      "settings": {
+        "backend": [
+          "Native C99 + Win32 ThreadPool + AVX2/FMA GEMM",
+          true,
+          ""
+        ],
+        "checkpoint": "2026-12-05",
+        "steps": 7,
+        "iterations": 7,
+        "contact_m": 0.00800000037997961,
+        "cloth_m": 0.010999999940395355,
+        "engine": "Native C99 + Win32 ThreadPool + AVX2/FMA GEMM"
+      },
+      "initialization_sec": 0.081,
+      "bake_sec": 28.091,
+      "stop_frame_one_based": 61,
+      "first_corner_cm_at_0_5_and_1_sec": [
+        [
+          51.283870697021484,
+          11.806465148925781
+        ],
+        [
+          24.4536075592041,
+          13.361085891723633
+        ]
+      ],
+      "audit": {
+        "actual_mesh_intersections": [],
+        "ideal_sphere_min_gap_mm": -0.6345927715301625,
+        "crossings": [],
+        "half_steps": []
+      },
+      "coarse_overlap_frames": 0
+    },
+    "solo": {
+      "settings": {
+        "backend": [
+          "Native C99 + Win32 ThreadPool + AVX2/FMA GEMM",
+          true,
+          ""
+        ],
+        "checkpoint": "2026-12-05",
+        "steps": 7,
+        "iterations": 7,
+        "contact_m": 0.00800000037997961,
+        "cloth_m": 0.010999999940395355,
+        "engine": "Native C99 + Win32 ThreadPool + AVX2/FMA GEMM"
+      },
+      "initialization_sec": 0.048,
+      "bake_sec": 14.354,
+      "stop_frame_one_based": 61,
+      "first_corner_cm_at_0_5_and_1_sec": [
+        [
+          45.20998001098633
+        ],
+        [
+          27.041711807250977
+        ]
+      ],
+      "audit": {
+        "actual_mesh_intersections": [],
+        "ideal_sphere_min_gap_mm": -0.2998828887939564,
+        "crossings": [],
+        "half_steps": []
+      },
+      "coarse_overlap_frames": 0
+    }
+  },
+  "voice_seconds": [
+    3.68,
+    3.8,
+    3.92,
+    4.2,
+    3.8,
+    4.36,
+    4.36,
+    4.2,
+    4.48
+  ],
+  "loop_mean_abs_diff": 1.1027,
+  "source": {
+    "assemble.py": "dac6c6ffd57600486d4b2e5fba24f7b7d5dd363886933c833db39596576f5ebc",
+    "audit3d.py": "7f6f5134630f1a359f37632ce82ae09b5e6489b2c733ebb9bcd4ead88f5096b1",
+    "bake.py": "08832c844b768a50ecf5131c1ead364ca8ed21e5c16f5ccca122d1adaa8cf065",
+    "duo-screen.json": "90c37aa1db804f8dc590f026d4148d7e6666f9dfd2f57220c1a086442b679c82",
+    "duo.json": "ce3ba97ac508e4b61ddd96dac56c4226bb8793d2954336e1a198fe50ef496d7e",
+    "duo.npz": "7b0570a3722867f5e57058b028e7ffdf93fae615c15152d5041e5e6edeb8745d",
+    "edit.py": "dcd4251323edbb92038499c0c026e046542b972dd02e76fbfdba444c81bbf6e0",
+    "measure.py": "a2d9fe2aa5f3012b3068a5467a2a9cee84acd8e54b0aa055802470ee702524f6",
+    "music.py": "d93298fc8c3bda949ea3d39636d1b1ed51ef726578f7eb515b215b66948b6c0d",
+    "orb.json": "3bddf96df3cb1579daad630eb69a52bca2eefffae5966c05f93563d2a21afafb",
+    "prep.py": "66073eae1cb31bba08ab45a24abceeff549b2cafeb381ddf1379cbd11106776a",
+    "shoot.cjs": "ea1442b4e9f7a3fc64264f43bebfda8df6e88396bdfd28d204e28d71481cc08c",
+    "solo-screen.json": "9b6bdda27855bcbe3397f7a01006c5803d10a2ccb6a9954e8f51c79320e4cef3",
+    "solo.json": "3327e289cdafae1b018a327732b2cb638f1a94b27853e76a8f72bc6237727e3c",
+    "solo.npz": "4572eaafb32c0b8f818ce69dae058d8e3b5c8616d02117ae79f419c2da2c3226",
+    "stage.js": "3d28f60b28697ef2eaddbf5c2d82109a594d28aa0089302fd672aa7fbc58479d",
+    "synth.py": "6e7e5560fdb9d3d74507e3812227707e311cf1d00a930ffd4b610fcac4edc000",
+    "talk.py": "397615e8da0b7d9fc5d7acbb8a8645c738d5b56629b879578009a6ede18bba7f",
+    "typography.py": "ec93dfffe81fb745e6e96b355421f0231f11bf19175029a6882d5c4ba0e5a969",
+    "N1/motion.blend": "d7a7f9495e203accd208703e56fbb74fcf196dd198dabf809b68013e477b4d90",
+    "N1/plan.txt": "3baee40917b1bd03894326c1113b4b6bedc11da154ed884ca3341f198b34db06",
+    "N1/voice/0.wav": "d65a5eef71b7fa69af24f62944aebf8299b16ef394dd3acfee7307838e384de6",
+    "N1/voice/1.wav": "bba311a5bb908171f4bb0e7354ae904e948d931e2d3964ddc9bf85afacbacc15",
+    "N1/voice/2.wav": "0254130e6969d9d265fb442302ea77981d8109ac4dc9bee677d7c2fa87c301bc",
+    "N1/voice/3.wav": "140e772d34f96c5ce36dd01df7eb06f3600720332d8586a63b198f242d981ca1",
+    "N1/voice/4.wav": "db16cc0a559973c452f8f817b7b9664904af6916f98cd5c3d529ac7cfd49e6be",
+    "N1/voice/5.wav": "11c82665d8fc076141d1a3d29f70af8904041a617f85af8e767f608ff67a51a3",
+    "N1/voice/6.wav": "e7b2913eed3c75d252a550213875d0b19e4a55059686231656c9bdc62861996e",
+    "N1/voice/7.wav": "ec39ca120f2e02355a40240895834bee38367ef914c9d8d61b6fb0291b03f21e",
+    "N1/voice/8.wav": "d462e8db9119b6a6fec111648e78ae729aed3ad74b004d4dc466a8a1f64a9956"
+  },
+  "sampled_video_frames": [
+    0,
+    20,
+    54,
+    80,
+    139,
+    140,
+    200,
+    234,
+    275,
+    279,
+    336,
+    350,
+    401,
+    446,
+    470,
+    499,
+    519,
+    539
+  ]
+}

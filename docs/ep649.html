@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リール動画作成研究 649｜AI物理演算とBlender標準クロスの対決</title>
+<meta name="description" content="同じ球に赤と白の布を落とし、NeDOとBlender標準クロスを上下に並べました。
+停止から１秒後、白い布の角はどこにあるでしょう。">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0b0e13; color: #e8ecf1; line-height: 1.8; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.7rem; line-height: 1.4; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 48px 0 12px; border-left: 4px solid #57c7ff; padding-left: 10px; }
+  p, li { font-size: 0.98rem; }
+  .sub { color: #9fb0c3; margin-top: 0; }
+  .player-wrap { display: flex; justify-content: center; margin: 24px 0 8px; }
+  .player { width: min(360px, 92vw); aspect-ratio: 9 / 16; background: #000; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,.5); }
+  .player video { width: 100%; height: 100%; display: block; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+  .links a { color: #0b0e13; background: #57c7ff; text-decoration: none; padding: 6px 14px; border-radius: 999px; font-size: .9rem; font-weight: 600; }
+  .links a.ghost { background: transparent; color: #57c7ff; border: 1px solid #57c7ff; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #2a3444; padding: 6px 10px; text-align: left; }
+  th { background: #141a24; }
+  .frames { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+  .frames img { width: 100%; border-radius: 8px; display: block; }
+  .frames figure { margin: 0; }
+  .frames figcaption { font-size: .8rem; color: #9fb0c3; text-align: center; }
+  code { background: #141a24; padding: 1px 6px; border-radius: 4px; font-size: .88em; }
+  footer { margin-top: 56px; color: #9fb0c3; font-size: .85rem; border-top: 1px solid #2a3444; padding-top: 16px; }
+  a { color: #57c7ff; }
+</style>
+</head>
+<body>
+<main>
+  <p class="sub"><a href="index.html">← 一覧へ戻る</a>　株式会社オブライト｜リール動画作成研究</p>
+  <h1>第649回　AI物理演算とBlender標準クロスの対決</h1>
+  <p class="sub">同じ球に赤と白の布を落とし、NeDOとBlender標準クロスを上下に並べました。
+停止から１秒後、白い布の角はどこにあるでしょう。</p>
+
+  <div class="player-wrap">
+    <div class="player">
+      <video controls playsinline preload="none" poster="assets/cover649.jpg"
+        src="https://github.com/oflight-inc/reel-research-lab/releases/download/v0.649.0/video-ep649.mp4"></video>
+    </div>
+  </div>
+  <p class="sub" style="text-align:center">解説 1080×1920 / 45秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション。動画本体はGitHub Releasesから配信しています。</p>
+
+  <div class="links">
+    <a class="ghost" href="https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.649.0">動画ファイル（Release）</a>
+    <a class="ghost" href="ep648.html">第648回を見る</a>
+  </div>
+
+  <h2>何を変えたか</h2>
+  <p>前回の球の軌道、２枚の寸法、初期配置、重力を共通にして、標準クロスの結果を追加。両方の画面を同じカメラと時刻で同期しました。</p>
+
+  <h2>作り方</h2>
+  <table>
+    <tr><th>工程</th><th>内容</th></tr>
+    <tr><td>同じ布、同じ動き？</td><td>たまの動きは、上下で同じです。布の落ち方を見比べてください。</td></tr>
+    <tr><td>計算する道具は２つ</td><td>上は、学習したモデルを使うネド。下は、ブレンダーの標準クロスです。</td></tr>
+    <tr><td>最初の形をそろえる</td><td>布の大きさと、最初の位置をそろえます。点の数も同じです。</td></tr>
+    <tr><td>球も同じ軌道へ</td><td>たまは同じように回して、右に四十二センチ。重力もそろえます。</td></tr>
+    <tr><td>設定はそれぞれ</td><td>ただし、布の硬さやぶつかり方の設定は、道具ごとに違います。</td></tr>
+    <tr><td>同じ角を追う</td><td>白い布の、同じ角に印をつけます。たまが止まったら、そこが起点です。</td></tr>
+    <tr><td>１秒後のずれ</td><td>一秒後のずれは、上がおよそ二十四センチ、下は四十七センチです。</td></tr>
+    <tr><td>計算にかかった時間</td><td>計算は、このパソコンで一回ずつ。上はおよそ二十八秒、下は七秒でした。</td></tr>
+    <tr><td>どちらの揺れが好き？</td><td>同じ動きでも、裾の返り方が変わります。どちらの揺れが好きですか。</td></tr>
+  </table>
+  <p>ソースコード一式は<a href="https://github.com/oflight-inc/reel-research-lab/tree/main/project-649">リポジトリの project-649 フォルダ</a>にあります。</p>
+
+  <h2>実測した制作時間</h2>
+  <table>
+    <tr><th>項目</th><th>実測</th></tr>
+    <tr><td>NeDO 2枚 106コマ</td><td>28.091秒</td></tr>
+    <tr><td>Blender標準クロス 2枚 106コマ</td><td>7.36秒</td></tr>
+    <tr><td>本編の合成と圧縮</td><td>20.401秒</td></tr>
+    <tr><td>解説の合成と圧縮</td><td>35.634秒</td></tr>
+  </table>
+
+  <h2>検証フレーム</h2>
+  <div class="frames">
+    <figure><img src="assets/ep649-how-0377.jpg" alt="第649回の検証フレーム"><figcaption>ep649-how-0377</figcaption></figure>
+    <figure><img src="assets/ep649-how-1101.jpg" alt="第649回の検証フレーム"><figcaption>ep649-how-1101</figcaption></figure>
+    <figure><img src="assets/ep649-main-0026.jpg" alt="第649回の検証フレーム"><figcaption>ep649-main-0026</figcaption></figure>
+    <figure><img src="assets/ep649-main-0222.jpg" alt="第649回の検証フレーム"><figcaption>ep649-main-0222</figcaption></figure>
+    <figure><img src="assets/ep649-main-0435.jpg" alt="第649回の検証フレーム"><figcaption>ep649-main-0435</figcaption></figure>
+  </div>
+
+  <h2>まだ届いていないところ</h2>
+  <ul>
+    <li>交差検査は計算時の106コマと描画用メッシュの整数・半コマ時点で実施。時刻間の連続的な非交差は保証していません。</li>
+    <li>停止から１秒後の白い角のずれは、上のNeDOで24.5cm、下の標準クロスで46.6cm。106コマの計算時間はそれぞれ28.1秒、7.4秒でした。材質や接触設定は個別で、初期化・描画・検査を除く１回ずつの実測です。一般的な性能の順位を示すものではありません。</li>
+  </ul>
+
+  <footer>
+    <p>制作：株式会社オブライト　／　このページはGitHub Pages、動画はGitHub Releasesで配信しています。
+    NeDOの研究紹介 https://zhoujingyu.com/nedo/
+Blender用拡張 NeDO Neural Physics 1.7.0 https://github.com/Ni-zav/nedo-blender/releases/tag/v1.7.0
+布と球は自作の3DCGです。解説音声はIrodori-TTS 男性B。音楽と効果音はこの映像用に合成しました。<br><br>
+    公式サイト：<a href="https://www.oflight.co.jp/ja">oflight.co.jp</a></p>
+  </footer>
+</main>
+</body>
+</html>
