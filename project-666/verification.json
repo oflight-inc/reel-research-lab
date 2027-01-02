@@ -1,0 +1,134 @@
+{
+  "video": {
+    "sha256": "1014ddc332b8d87831dffccf4a790098989c92d3e06672a77a3a8544452b718b",
+    "width": 1080,
+    "height": 1920,
+    "codec": "h264",
+    "fps": 30.0,
+    "frames": 480,
+    "video_seconds": 16.0,
+    "container_seconds": 16.0,
+    "audio": "aac",
+    "sample_rate": 48000,
+    "channels": 2,
+    "integrated_lufs": -16.0,
+    "true_peak_dbtp": -3.0,
+    "decode_seconds": 0.556,
+    "bytes": 2558819,
+    "ai_audio": false,
+    "paid_promotion": false
+  },
+  "making": {
+    "sha256": "ab8ce7abeaea6b0eddd9bcb7acf6d41061b7876ff50096fffabd92e43c568279",
+    "width": 1080,
+    "height": 1920,
+    "codec": "h264",
+    "fps": 30.0,
+    "frames": 1200,
+    "video_seconds": 40.0,
+    "container_seconds": 40.0,
+    "audio": "aac",
+    "sample_rate": 48000,
+    "channels": 2,
+    "integrated_lufs": -16.0,
+    "true_peak_dbtp": -5.0,
+    "decode_seconds": 1.136,
+    "bytes": 5360391,
+    "ai_audio": true,
+    "paid_promotion": false
+  },
+  "voice_seconds": [
+    4.56,
+    4.16,
+    3.88,
+    4.0,
+    4.0,
+    4.0,
+    4.16,
+    4.0
+  ],
+  "loop_mean_abs_diff": 0.8134,
+  "experiment": {
+    "version": "9.0.2-full_build-www.gyan.dev",
+    "input": 180,
+    "filter": "select=not(mod(n\\,30))",
+    "samples": [
+      {
+        "file": "shot01.png",
+        "frame": 0,
+        "seconds": 0,
+        "rgb_match": true
+      },
+      {
+        "file": "shot02.png",
+        "frame": 30,
+        "seconds": 1,
+        "rgb_match": true
+      },
+      {
+        "file": "shot03.png",
+        "frame": 60,
+        "seconds": 2,
+        "rgb_match": true
+      },
+      {
+        "file": "shot04.png",
+        "frame": 90,
+        "seconds": 3,
+        "rgb_match": true
+      },
+      {
+        "file": "shot05.png",
+        "frame": 120,
+        "seconds": 4,
+        "rgb_match": true
+      },
+      {
+        "file": "shot06.png",
+        "frame": 150,
+        "seconds": 5,
+        "rgb_match": true
+      }
+    ],
+    "ok": true
+  },
+  "source": {
+    "ink.js": "25b98fb2c5dc7c6d195fb0c8aa208ddcfa9f26bbc552a8f3ef2074699830c235",
+    "measure.py": "a2d9fe2aa5f3012b3068a5467a2a9cee84acd8e54b0aa055802470ee702524f6",
+    "reel.py": "99bfc4305dc48807deabdde1fbdfa2302a404c2636dd8a219c52021e453b5ec0",
+    "score.py": "9ded2ce382b3a670acc3304b6f0004f81642989ebf070e66510c0aec127fced5",
+    "shoot.cjs": "0513aadd074b0bc709e43b0c3bb9143373ff297d9ed30a4661480de82c515852",
+    "synth.py": "6e7e5560fdb9d3d74507e3812227707e311cf1d00a930ffd4b610fcac4edc000",
+    "talk.py": "8efeca6f646bcdd4dce3d1f15644050545fb7daf712a4d5ea1b63ba163f40b0c",
+    "typography.py": "ec93dfffe81fb745e6e96b355421f0231f11bf19175029a6882d5c4ba0e5a969",
+    "A19/data.json": "353431dd8802e191dbb825559a10e8923a36bc46ebba2175f14b4129ae7a548e",
+    "A19/flight.mkv": "275a889f7ca00b06dfc948804c4f53ef8ad0882b3e6bb017c56cc669bc7b498d",
+    "A19/media0.png": "17f4cb904bcaa8d20b30cc6635e4a6c99a9c346e32ac37ab2fb1f68fd6cad7b5",
+    "A19/media1.png": "57ae1413d78af7e3cb0c16d37a6796441850f900272ddfe48c50731a1f8afb6c",
+    "A19/media10.png": "472694d8b183d55d16e272b690493c99fc2851b10cd6619882a5d4f58de00517",
+    "A19/media11.png": "039ea7f8a10a5a169fded0e1c6cc8c5525b2402f344f95da7ba3221427d4941f",
+    "A19/media12.png": "fee278006cfbe2ae87a8b6df705b47a23625999d1f0b71f6d1dbbf6c438a6d38",
+    "A19/media2.png": "e978aa8776768aa0c1b2ed3d24a304e38c364cca96bd09b6f5c3abfeb51dca2f",
+    "A19/media3.png": "cf8499697b1632b5996600110cbeae6c84fbd416a891e3c52cd7d91675c9b190",
+    "A19/media4.png": "7cb3f4669810ffdfea20bf26fd69b499d8f5b7b231937db3e46c11daaa3fe320",
+    "A19/media5.png": "d69007f8ac4298bf017799868138a33a664617372fc749ea6a86b9bca90d9aee",
+    "A19/media6.png": "c531236610b86b272d15df7f5919782c0a6f4dbda19ab06b04ec1a5a7812d0a9",
+    "A19/media7.png": "5e9eee5d952c6eaaea68e9d5e66f71f69719c21dbfe72acf6e97a31b4f1faa88",
+    "A19/media8.png": "34cb3959b0c36fd14c29a4f6948132c3a449a13f3158bf9ef936e28dc0f2fdff",
+    "A19/media9.png": "a6ec22baddc276eb137896c0e1fc1ffc42a1a1305cc87e151372f7a0d16b048b",
+    "A19/plan.txt": "798cbb1e9dc5693f4f8cebda49f1503264f5b621353ca5f8dc55bc62717c04c0",
+    "A19/sample.py": "6753dd082cb43d6ca3aeaebc89ca4f35d98979d8a403c3458f30a0000cba8beb",
+    "A19/scene.js": "2509521fa2649d4ce8d9f1b43a6ed38cc93b0eadd0953c9c59355aeabac2cc18",
+    "A19/seconds": "0e11f681284a1bf6ac0ac952b360b48ab61c738d12e626aa8c3bbc5a3cedaeec",
+    "A19/steps.txt": "16ce15c5218a308a3600a78831ed51388bd585925c88382813b5d367e403f941",
+    "A19/test.json": "8034444dcd1bb1f147ddd32f729d50134a4b508da2d0da6ce965079ee53ff00c",
+    "A19/voice/0.wav": "aee13017d77c3182348e71cdfc29fde374615808f38c71a7525b46129bb27c10",
+    "A19/voice/1.wav": "f588d8f0955a74439e81ae9962c74e53f89757f26ce3d26d0b5557fb2dda19dc",
+    "A19/voice/2.wav": "07387a19a07b98c7d87cb117d19f7a234912b053e73eda67d3624c3ed1bf3cb1",
+    "A19/voice/3.wav": "dd8a38408619a61183d51ac918ecb097974d4b507bd7ea9336e2e47ea24740f7",
+    "A19/voice/4.wav": "1fbc2ac2f728063a85b62da918a846212a499c49f7297848f32dc359888fe193",
+    "A19/voice/5.wav": "9fbf63370bfef9e2497fd8f85d5465e0cdc0e6d61e3a916efe310632b37da881",
+    "A19/voice/6.wav": "1610d2d97238e0a6e9898e7ef4a4c08e8126229e92d622eb568cad686ca00d8e",
+    "A19/voice/7.wav": "504803ba8773ea2a780318c4cb55cc3d092d78242a70cc277100b13bb395106c"
+  }
+}
