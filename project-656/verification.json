@@ -1,0 +1,351 @@
+{
+  "video": {
+    "sha256": "f9d8d037560636b8012a1fb8255d3e36e88877eea1591b6a0a2eb9c0bc16dedc",
+    "width": 1080,
+    "height": 1920,
+    "codec": "h264",
+    "fps": 30.0,
+    "frames": 480,
+    "video_seconds": 16.0,
+    "container_seconds": 16.0,
+    "audio": "aac",
+    "sample_rate": 48000,
+    "channels": 2,
+    "integrated_lufs": -16.0,
+    "true_peak_dbtp": -2.2,
+    "decode_seconds": 0.583,
+    "bytes": 3133165,
+    "ai_audio": false,
+    "paid_promotion": false
+  },
+  "making": {
+    "sha256": "799d5008726691708cd7c945aa0069b479c07c4c29789a283508ed1d6775eea3",
+    "width": 1080,
+    "height": 1920,
+    "codec": "h264",
+    "fps": 30.0,
+    "frames": 1200,
+    "video_seconds": 40.0,
+    "container_seconds": 40.0,
+    "audio": "aac",
+    "sample_rate": 48000,
+    "channels": 2,
+    "integrated_lufs": -16.0,
+    "true_peak_dbtp": -5.1,
+    "decode_seconds": 1.149,
+    "bytes": 6488461,
+    "ai_audio": true,
+    "paid_promotion": false
+  },
+  "voice_seconds": [
+    4.0,
+    3.2,
+    3.48,
+    3.6,
+    4.16,
+    3.2,
+    3.6,
+    4.0
+  ],
+  "loop_mean_abs_diff": 0.7914,
+  "experiment": {
+    "unit": "CSS px",
+    "fixed": [
+      {
+        "width": 380,
+        "columns": "repeat(3, 120px)",
+        "count": 3,
+        "overflow": 0,
+        "height": 154,
+        "cells": [
+          {
+            "x": 60,
+            "y": 36,
+            "w": 120,
+            "h": 72
+          },
+          {
+            "x": 190,
+            "y": 36,
+            "w": 120,
+            "h": 72
+          },
+          {
+            "x": 320,
+            "y": 36,
+            "w": 120,
+            "h": 72
+          },
+          {
+            "x": 60,
+            "y": 118,
+            "w": 120,
+            "h": 72
+          },
+          {
+            "x": 190,
+            "y": 118,
+            "w": 120,
+            "h": 72
+          },
+          {
+            "x": 320,
+            "y": 118,
+            "w": 120,
+            "h": 72
+          }
+        ]
+      },
+      {
+        "width": 250,
+        "columns": "repeat(3, 120px)",
+        "count": 3,
+        "overflow": 130,
+        "height": 154,
+        "cells": [
+          {
+            "x": 60,
+            "y": 36,
+            "w": 120,
+            "h": 72
+          },
+          {
+            "x": 190,
+            "y": 36,
+            "w": 120,
+            "h": 72
+          },
+          {
+            "x": 320,
+            "y": 36,
+            "w": 120,
+            "h": 72
+          },
+          {
+            "x": 60,
+            "y": 118,
+            "w": 120,
+            "h": 72
+          },
+          {
+            "x": 190,
+            "y": 118,
+            "w": 120,
+            "h": 72
+          },
+          {
+            "x": 320,
+            "y": 118,
+            "w": 120,
+            "h": 72
+          }
+        ]
+      },
+      {
+        "width": 180,
+        "columns": "repeat(3, 120px)",
+        "count": 3,
+        "overflow": 200,
+        "height": 154,
+        "cells": [
+          {
+            "x": 60,
+            "y": 36,
+            "w": 120,
+            "h": 72
+          },
+          {
+            "x": 190,
+            "y": 36,
+            "w": 120,
+            "h": 72
+          },
+          {
+            "x": 320,
+            "y": 36,
+            "w": 120,
+            "h": 72
+          },
+          {
+            "x": 60,
+            "y": 118,
+            "w": 120,
+            "h": 72
+          },
+          {
+            "x": 190,
+            "y": 118,
+            "w": 120,
+            "h": 72
+          },
+          {
+            "x": 320,
+            "y": 118,
+            "w": 120,
+            "h": 72
+          }
+        ]
+      }
+    ],
+    "auto": [
+      {
+        "width": 380,
+        "columns": "repeat(auto-fit, minmax(120px, 1fr))",
+        "count": 3,
+        "overflow": 0,
+        "height": 154,
+        "cells": [
+          {
+            "x": 60,
+            "y": 36,
+            "w": 120,
+            "h": 72
+          },
+          {
+            "x": 190,
+            "y": 36,
+            "w": 120,
+            "h": 72
+          },
+          {
+            "x": 320,
+            "y": 36,
+            "w": 120,
+            "h": 72
+          },
+          {
+            "x": 60,
+            "y": 118,
+            "w": 120,
+            "h": 72
+          },
+          {
+            "x": 190,
+            "y": 118,
+            "w": 120,
+            "h": 72
+          },
+          {
+            "x": 320,
+            "y": 118,
+            "w": 120,
+            "h": 72
+          }
+        ]
+      },
+      {
+        "width": 250,
+        "columns": "repeat(auto-fit, minmax(120px, 1fr))",
+        "count": 2,
+        "overflow": 0,
+        "height": 236,
+        "cells": [
+          {
+            "x": 60,
+            "y": 36,
+            "w": 120,
+            "h": 72
+          },
+          {
+            "x": 190,
+            "y": 36,
+            "w": 120,
+            "h": 72
+          },
+          {
+            "x": 60,
+            "y": 118,
+            "w": 120,
+            "h": 72
+          },
+          {
+            "x": 190,
+            "y": 118,
+            "w": 120,
+            "h": 72
+          },
+          {
+            "x": 60,
+            "y": 200,
+            "w": 120,
+            "h": 72
+          },
+          {
+            "x": 190,
+            "y": 200,
+            "w": 120,
+            "h": 72
+          }
+        ]
+      },
+      {
+        "width": 180,
+        "columns": "repeat(auto-fit, minmax(120px, 1fr))",
+        "count": 1,
+        "overflow": 0,
+        "height": 482,
+        "cells": [
+          {
+            "x": 90,
+            "y": 36,
+            "w": 180,
+            "h": 72
+          },
+          {
+            "x": 90,
+            "y": 118,
+            "w": 180,
+            "h": 72
+          },
+          {
+            "x": 90,
+            "y": 200,
+            "w": 180,
+            "h": 72
+          },
+          {
+            "x": 90,
+            "y": 282,
+            "w": 180,
+            "h": 72
+          },
+          {
+            "x": 90,
+            "y": 364,
+            "w": 180,
+            "h": 72
+          },
+          {
+            "x": 90,
+            "y": 446,
+            "w": 180,
+            "h": 72
+          }
+        ]
+      }
+    ],
+    "ok": true
+  },
+  "source": {
+    "ink.js": "25b98fb2c5dc7c6d195fb0c8aa208ddcfa9f26bbc552a8f3ef2074699830c235",
+    "measure.py": "a2d9fe2aa5f3012b3068a5467a2a9cee84acd8e54b0aa055802470ee702524f6",
+    "reel.py": "6bdd92c59ee87848d9ed4ab98d6829bf10b7e0a7723edac94c1b67d9a5e3f51a",
+    "score.py": "e17b453c02e969a89ecac140cf0f12bd810efdb43e36b6bb5374679bb3913230",
+    "shoot.cjs": "e6392844dabc49b0d3e0ab63b7a953b9431741f57b47779b950ee4e7ff15c976",
+    "synth.py": "6e7e5560fdb9d3d74507e3812227707e311cf1d00a930ffd4b610fcac4edc000",
+    "talk.py": "dd02e6000f55c6950884680f6759d836091d0f1823574392ef65f964c1c57fba",
+    "typography.py": "ec93dfffe81fb745e6e96b355421f0231f11bf19175029a6882d5c4ba0e5a969",
+    "A09/plan.txt": "5f2dcb7343740bb44b70095c183fceb93ab573ab4645d97eba986690b8b46e1a",
+    "A09/scene.js": "c5b652f832eeb679f43cda2dd6bc3692ca495fce3f5bb9126ad6b8d1ddd04bf8",
+    "A09/seconds": "bc237036b7a17d5f97facf3197242f50ecb9f7f39fb81fd3e4553a1d959ccb78",
+    "A09/test.json": "243458dfb04a72bffc4674d9d304173f9ad3b2fb35204ab6d57f87ae2c51c1da",
+    "A09/voice/0.wav": "34dc4b96e1b5857bf1b3a97a27b5b92f5d560c3090c31deaad16520fb142a757",
+    "A09/voice/1.wav": "1d0d236760db8a3942b7d27055b58af8a136af9d9ecbc9fe4869c71e71e1e76a",
+    "A09/voice/2.wav": "716bd5358ea219a53db89ff8bf608d5e851ec20d8efaf27c3b8a69916dd4b67f",
+    "A09/voice/3.wav": "7a19a140539d379768c494366c0100b9762e35c1f88f933dc066f7d804191c00",
+    "A09/voice/4.wav": "2e16bda90510b937b1597fb27466562737ff5a2c0e825e40f2597037091aa702",
+    "A09/voice/5.wav": "f15f3733bcb5a4d59617bc13794fabc60dab58cd0b79fc80390fe4bf2b3d687f",
+    "A09/voice/6.wav": "afdd77b94d3597bc703ff4783116006c342b83264e9b48e458d93a75fe90589a",
+    "A09/voice/7.wav": "ff852a4d1be0a074e4394d8410bcad02bf73fd9bab139fbae51e377192127e1d"
+  }
+}

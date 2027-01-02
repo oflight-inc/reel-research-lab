@@ -3970,3 +3970,27 @@
 - 完成動画: [Release v0.653.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.653.0)（解説 1080×1920 / 40秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション）
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep653.html
 - 制作過程: [project-653/](project-653/)
+
+## 第654回　パンを１つ選ぶと、なぜ３か所変わる？
+
+- 完成動画: [Release v0.654.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.654.0)（解説 1080×1920 / 40秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep654.html
+- 制作過程: [project-654/](project-654/)
+
+## 第655回　図鑑に「つ」と打つと、魚が消える？
+
+- 完成動画: [Release v0.655.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.655.0)（解説 1080×1920 / 40秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep655.html
+- 制作過程: [project-655/](project-655/)
+
+## 第656回　お弁当が勝手に詰め直される？
+
+- 完成動画: [Release v0.656.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.656.0)（解説 1080×1920 / 40秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep656.html
+- 制作過程: [project-656/](project-656/)
+
+## 第657回　ゼリーのジャンプ、重力を半分にしたら？
+
+- 完成動画: [Release v0.657.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.657.0)（解説 1080×1920 / 40秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep657.html
+- 制作過程: [project-657/](project-657/)

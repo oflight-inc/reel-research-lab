@@ -1,0 +1,181 @@
+{
+  "video": {
+    "sha256": "12d86b5b226298bb40ca0298e85e43b7b835130a0b96a2b61b2c2beb10717df4",
+    "width": 1080,
+    "height": 1920,
+    "codec": "h264",
+    "fps": 30.0,
+    "frames": 480,
+    "video_seconds": 16.0,
+    "container_seconds": 16.0,
+    "audio": "aac",
+    "sample_rate": 48000,
+    "channels": 2,
+    "integrated_lufs": -16.0,
+    "true_peak_dbtp": -3.2,
+    "decode_seconds": 0.577,
+    "bytes": 3735187,
+    "ai_audio": false,
+    "paid_promotion": false
+  },
+  "making": {
+    "sha256": "b96e11b56f1d166b38945452fbe40322014087cbdc70247b2b80dcb3903c9df7",
+    "width": 1080,
+    "height": 1920,
+    "codec": "h264",
+    "fps": 30.0,
+    "frames": 1200,
+    "video_seconds": 40.0,
+    "container_seconds": 40.0,
+    "audio": "aac",
+    "sample_rate": 48000,
+    "channels": 2,
+    "integrated_lufs": -16.0,
+    "true_peak_dbtp": -4.6,
+    "decode_seconds": 1.171,
+    "bytes": 7479096,
+    "ai_audio": true,
+    "paid_promotion": false
+  },
+  "voice_seconds": [
+    3.48,
+    3.36,
+    3.6,
+    3.2,
+    3.88,
+    3.76,
+    3.88,
+    3.76
+  ],
+  "loop_mean_abs_diff": 0.7068,
+  "experiment": {
+    "version": "3.5.13",
+    "shots": [
+      {
+        "q": "",
+        "names": [
+          "つきあかり",
+          "ほしひれ",
+          "うみあめ",
+          "ゆきつばさ",
+          "にじほたる",
+          "つきのわ"
+        ],
+        "ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "size": 6
+      },
+      {
+        "q": "つ",
+        "names": [
+          "つきあかり",
+          "ゆきつばさ",
+          "つきのわ"
+        ],
+        "ids": [
+          0,
+          3,
+          5
+        ],
+        "size": 6
+      },
+      {
+        "q": "つき",
+        "names": [
+          "つきあかり",
+          "つきのわ"
+        ],
+        "ids": [
+          0,
+          5
+        ],
+        "size": 6
+      },
+      {
+        "q": "つきあ",
+        "names": [
+          "つきあかり"
+        ],
+        "ids": [
+          0
+        ],
+        "size": 6
+      },
+      {
+        "q": "",
+        "names": [
+          "つきあかり",
+          "ほしひれ",
+          "うみあめ",
+          "ゆきつばさ",
+          "にじほたる",
+          "つきのわ"
+        ],
+        "ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "size": 6
+      },
+      {
+        "q": "ね",
+        "names": [],
+        "ids": [],
+        "size": 6
+      },
+      {
+        "q": "",
+        "names": [
+          "つきあかり",
+          "ほしひれ",
+          "うみあめ",
+          "ゆきつばさ",
+          "にじほたる",
+          "つきのわ"
+        ],
+        "ids": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "size": 6
+      }
+    ],
+    "ok": true
+  },
+  "source": {
+    "ink.js": "25b98fb2c5dc7c6d195fb0c8aa208ddcfa9f26bbc552a8f3ef2074699830c235",
+    "measure.py": "a2d9fe2aa5f3012b3068a5467a2a9cee84acd8e54b0aa055802470ee702524f6",
+    "reel.py": "6bdd92c59ee87848d9ed4ab98d6829bf10b7e0a7723edac94c1b67d9a5e3f51a",
+    "score.py": "fab275014a9b0a118d6af295180b12250bcf2c278d6a538d0388f9ee7c630c10",
+    "shoot.cjs": "e6392844dabc49b0d3e0ab63b7a953b9431741f57b47779b950ee4e7ff15c976",
+    "synth.py": "6e7e5560fdb9d3d74507e3812227707e311cf1d00a930ffd4b610fcac4edc000",
+    "talk.py": "dd02e6000f55c6950884680f6759d836091d0f1823574392ef65f964c1c57fba",
+    "typography.py": "ec93dfffe81fb745e6e96b355421f0231f11bf19175029a6882d5c4ba0e5a969",
+    "A08/plan.txt": "d7f0b26947954aff265fee3d3ac13caca54b21f1714d95fa208b33086396fdac",
+    "A08/scene.js": "2d4f66ab690ecabb21bb9160004053d168694a87d66476d9f14a127ce3f59f40",
+    "A08/seconds": "1aa05acf50fcbea6711ba41eb3c070868ae5cbddeb738ff4c8ac6d434ce0dce5",
+    "A08/test.json": "4417d3448e995ab16f2281cbed24c60dc4cab770c02c8059be0a8b7af740182d",
+    "A08/voice/0.wav": "e060f65f844b70b866536672196b5fb06ba42c6bb3bfcac6671ec48df0b00932",
+    "A08/voice/1.wav": "6dc8fd76d644668e76509c842030df503e9a0ee4056f47e142a7c74576d45019",
+    "A08/voice/2.wav": "ba68bfaec3f3afec2a224e07c1ff38e0a158f700424d90b2db7f958d2fd25583",
+    "A08/voice/3.wav": "b78812e6f3c55322d3bd54d60f883a603a4a0472fd20ced617fa03f57afe4d61",
+    "A08/voice/4.wav": "9881d31cdc0e5f8861399271b6a52ca69122bd97c621f7f697dbec48834a6d66",
+    "A08/voice/5.wav": "1c8af795efeedf7a16be2a2a03c36f2a0fb4e35feea224d99f873df0f4b26a08",
+    "A08/voice/6.wav": "560674c72ad11a8f2c005177349e7399762adc0e7ac74d31e7b1a5aaf7dadb4b",
+    "A08/voice/7.wav": "aa36433208ed3f159ba7de925515d62ff286511b12912fbde7f9144ea24f3dc6"
+  }
+}
