@@ -3814,3 +3814,21 @@
 - 完成動画: [Release v0.627.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.627.0)（解説 1080×1920 / 30秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション）
 - 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep627.html
 - 制作過程: [project-627/](project-627/)
+
+## 第628回　１クリックで宝箱が３つ開いた
+
+- 完成動画: [Release v0.628.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.628.0)（解説 1080×1920 / 30秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep628.html
+- 制作過程: [project-628/](project-628/)
+
+## 第629回　同じミニカー、片方だけ４倍速？
+
+- 完成動画: [Release v0.629.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.629.0)（解説 1080×1920 / 30秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep629.html
+- 制作過程: [project-629/](project-629/)
+
+## 第630回　１万本の花を、まとめて描ける？
+
+- 完成動画: [Release v0.630.0](https://github.com/oflight-inc/reel-research-lab/releases/tag/v0.630.0)（解説 1080×1920 / 30秒 / 30fps / H.264 + AAC 48kHz / 日本語ナレーション）
+- 紹介ページ: https://oflight-inc.github.io/reel-research-lab/ep630.html
+- 制作過程: [project-630/](project-630/)
